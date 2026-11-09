@@ -1,0 +1,12 @@
+{
+ "date": "2026-11-09",
+ "spent": {
+  "usd": 0.4791,
+  "calls": 55
+ },
+ "errors": [
+  "news:ストリーミングデバイス 新製品: RuntimeError: 40101 Internal SE Server Error.",
+  "app_data/apple/app_info get 11090202-1009-0419-0000-d3ae31ddf581: 40102 No Search Results.",
+  "app_data/apple/app_reviews get 11090202-1009-0425-0000-5c0424b39ea3: 40102 No Search Results."
+ ]
+}
