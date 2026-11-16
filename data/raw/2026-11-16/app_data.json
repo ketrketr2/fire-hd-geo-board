@@ -1,0 +1,3686 @@
+{
+ "apple_info": [],
+ "apple_reviews": [],
+ "google_info": [
+  {
+   "id": "11160232-1009-0419-0000-e2f65e2e7a54",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0289 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "app_data",
+    "google",
+    "app_info",
+    "task_get",
+    "advanced",
+    "11160232-1009-0419-0000-e2f65e2e7a54"
+   ],
+   "data": {
+    "se_type": "app_info",
+    "api": "app_data",
+    "function": "app_info",
+    "se": "google",
+    "app_id": "com.amazon.avod.thirdpartyclient",
+    "location_code": 2392,
+    "language_code": "ja",
+    "device": "desktop",
+    "os": "windows"
+   },
+   "result": [
+    {
+     "app_id": "com.amazon.avod.thirdpartyclient",
+     "se_domain": "play.google.com",
+     "location_code": 2392,
+     "language_code": "ja",
+     "check_url": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient&hl=ja&gl=jp",
+     "datetime": "2026-11-16 02:32:49 +00:00",
+     "se_results_count": 0,
+     "items_count": 1,
+     "items": [
+      {
+       "type": "google_play_info_organic",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "position": "left",
+       "app_id": "com.amazon.avod.thirdpartyclient",
+       "title": "Prime Video",
+       "url": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient&hl=ja&gl=jp",
+       "icon": "https://play-lh.googleusercontent.com/NnoDzfxkvlsAvU8jzoPeK8aaxbcU2sEH_btwgMQ2xI88_qtrNGQuf1vlFkxSiQODyKVFZ3-s71sU1MHyV-vc9Q",
+       "description": "Prime Videoは、話題の映画やドラマ、TV番組、ライブスポーツなどをまとめて楽しめる、オールインワンの動画配信サービスです。SF超大作プロジェクト・ヘイル・メアリーをはじめ、日本発オリジナル作品の日本三國やクロエマ、リアリティ番組で人気のバチェラー・ジャパン、ノワールスリラーのスパイダー・ノワールなど、幅広いラインナップをお楽しみいただけます。話題のアニメから大作映画、野球のライブ中継まで、いつでも見ごたえのある作品が見つかります。パーソナライズされたおすすめ機能で、延々とスクロールすることなく次のお気に入りに出会えます。\n\nPrime Videoなら、話題のTV番組や映画、ライブスポーツもすべて一つのアプリで楽しめます。Primeメンバーシップには、一部のMLB(メジャーリーグベースボール)の試合も含まれます。1つのアプリ、1つのパスワードで、すべてが完結します。\n\nNHKオンデマンドやdアニメストア for Prime Videoなど、100以上のチャンネルから選んで、お気に入りの映画やTV番組、ライブスポーツをもっと楽しめます。すべて1つのアプリで。\n\n動画をダウンロードしてオフラインで視聴したり、TVにキャストしたり、プロフィールを作成してご家族一人ひとりに合わせたパーソナライズ体験をお楽しみいただけます。\n\n1つのアプリで、無限のエンターテインメント。お気に入りの映画やTV番組、野球のライブ中継まで、すべてPrime Videoで。\n\nTV番組・ドラマ\n日本三國やクロエマなど、話題の日本作品をPrime Videoで配信中\nバチェラー・ジャパンやトモダチ100人よべるかな？など、人気のリアリティ番組・アニメ作品\nスパイダー・ノワール、Fallout、The Boysなど、世界的ヒット作を映像化\n\n映画\nSF超大作プロジェクト・ヘイル・メアリーなど、話題の新作映画を視聴\n日本映画やアニメ、受賞歴のあるAmazon Originals作品など、豊富なラインナップをご覧いただけます\n新作映画をデジタル配信解禁日当日にレンタル・購入可能\n動画をダウンロードして、お気に入りの映画をいつでもどこでもオフライン\n\nで視聴\nスポーツ\nMLBレギュラーシーズンやNBAの一部の試合をPrime Videoで配信\n\n利用規約およびご利用ルールについては、amazon.com/videotermsをご覧ください。Amazon、Amazonのロゴ、およびPrime Videoは、Amazon.com, Inc.またはその関連会社の商標です。",
+       "reviews_count": 5820993,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4.3,
+        "votes_count": 5820993,
+        "rating_max": 5
+       },
+       "price": {
+        "current": 0,
+        "regular": null,
+        "max_value": null,
+        "currency": "JPY",
+        "is_price_range": false,
+        "displayed_price": null
+       },
+       "is_free": true,
+       "main_category": "エンタメ",
+       "installs": "500,000,000+",
+       "installs_count": 932834546,
+       "developer": "Amazon Mobile LLC",
+       "developer_id": "Amazon+Mobile+LLC",
+       "developer_url": "https://play.google.com/store/apps/developer?id=Amazon+Mobile+LLC",
+       "developer_email": "amazon-mobile-development@amazon.com",
+       "developer_address": "410 Terry Ave N\nSeattle, WA 98109-5210\nUnited States",
+       "developer_website": "http://www.primevideo.com",
+       "version": null,
+       "minimum_os_version": "9",
+       "size": null,
+       "released_date": "2015-09-23 00:00:00 +00:00",
+       "last_update_date": "2026-11-14 00:00:00 +00:00",
+       "update_notes": "世界中200以上の国・地域でAmazonプライム・ビデオをお楽しみください。\nモバイルネットワークでビデオのダウンロードができます。",
+       "images": [
+        "https://play-lh.googleusercontent.com/OcZpxyWfTgUudphabvszw_jLkCiA-ZwfIh_RRWld9BZPhURyANtxlpkL_cnuE2MIPqdfNWdGDvOXxm8dUO2fAg",
+        "https://play-lh.googleusercontent.com/5BzYISGuAXUOtEgv3b7T1c-6oKJzMNlI5hMm4W2iru0Id7K_p837vUJZJevbJ92lpdjrKejjVAnogPj8nllwWA",
+        "https://play-lh.googleusercontent.com/h0L7bm8c1uwwPpWM4VpQmUnuHAI7qBvTcz2HUngmuBx5Ie_UyxZ9ChpyL_f9IO_fGut3ex1Htl_5ldijzKmP5A",
+        "https://play-lh.googleusercontent.com/XN2MFM-88q4WsrWY1aY3AEQfuJSKLTjapTcoS-Ldiul_HwD7B-6157_Pqk75MwSlRTloZcWu_uWq6ACAgNstQrY",
+        "https://play-lh.googleusercontent.com/uVKPxIN8LGnSY7sr607XVdWuJIsCOkFvCvzacwEilCRuYcdyhEghPpP_wix67tzdqgeD8Dg933Ve7P48R5SZ-g",
+        "https://play-lh.googleusercontent.com/OcZpxyWfTgUudphabvszw_jLkCiA-ZwfIh_RRWld9BZPhURyANtxlpkL_cnuE2MIPqdfNWdGDvOXxm8dUO2fAg",
+        "https://play-lh.googleusercontent.com/5BzYISGuAXUOtEgv3b7T1c-6oKJzMNlI5hMm4W2iru0Id7K_p837vUJZJevbJ92lpdjrKejjVAnogPj8nllwWA",
+        "https://play-lh.googleusercontent.com/h0L7bm8c1uwwPpWM4VpQmUnuHAI7qBvTcz2HUngmuBx5Ie_UyxZ9ChpyL_f9IO_fGut3ex1Htl_5ldijzKmP5A",
+        "https://play-lh.googleusercontent.com/XN2MFM-88q4WsrWY1aY3AEQfuJSKLTjapTcoS-Ldiul_HwD7B-6157_Pqk75MwSlRTloZcWu_uWq6ACAgNstQrY",
+        "https://play-lh.googleusercontent.com/uVKPxIN8LGnSY7sr607XVdWuJIsCOkFvCvzacwEilCRuYcdyhEghPpP_wix67tzdqgeD8Dg933Ve7P48R5SZ-g",
+        "https://play-lh.googleusercontent.com/3Fz9CJxREiCciUJEd06pujjXTkVtZXkKaL_UxXa1a-tF2JfG8DZlNvXa_A4p-Veqc38JJ3A__hD_wvkErjvX",
+        "https://play-lh.googleusercontent.com/5lxqgfxgSg0fU8xv060OYWdRCeY8Ist9ldUWKBkwHSqhF8gkIFPo0g1FXpI0xRhBuXUXAptqGriuxhYqOw5qag",
+        "https://play-lh.googleusercontent.com/YirM0EOuI4lHTnNvF1L2GJFoELwuHQSLpzjv2caqABkDppjeE7mto3TMFmpiLoVq4dtrymSpWgcq4ScTzJY5jw",
+        "https://play-lh.googleusercontent.com/5KQGfqAOiRTF6wHx0PnH6MaoF3AgQ_Tzy5gQ6hTE_0CRm_zej8fr7iHBqZFi3sH4kRAJt_ODZsfcffe0T0Ld",
+        "https://play-lh.googleusercontent.com/Z-pZJqm7tDJiAvrzbKHztp0mIyrcAL69bt3D12xPTksDyqoqfG2fcnfVHFS3ECs9vz3WwgwC_-OhD6tKGflbZvU",
+        "https://play-lh.googleusercontent.com/plKKJxNF9jXExO9vRg0vEB8xxE4jHaRZKzLvOvLJrNjPNo1HJkWSQMM5FvepHuCwMLWY7tuiNHfKoXjTQ5xGRQ",
+        "https://play-lh.googleusercontent.com/jnpNlugrIz8Epbzy2YiTA33DI5GX_sR8O3vaLS541VPHBBt_WY729rPASL5jCenxjBwjSONywAyHLRX_tvcr",
+        "https://play-lh.googleusercontent.com/ppP-uyz_h1TGyjDxMd-2Y0X8-19Cg1CY_VnCXrP3qmuDeZlXj4XhYbhoeoETugDDmaO4ibxaPFmZymDOAzv8",
+        "https://play-lh.googleusercontent.com/fLOHVKVRUMTed0EwTSOVL_cPKkHVTpOK1wgDzJhxpyH92Rbpu4BShlVx7bS6OSaTNW7wKOO0hpTWxXznRz-i"
+       ],
+       "videos": null,
+       "similar_apps": [
+        {
+         "app_id": "com.amazon.mShop.android.shopping",
+         "title": "Amazon ショッピングアプリ",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping"
+        },
+        {
+         "app_id": "com.amazon.mp3",
+         "title": "Amazon Music: 音楽やポッドキャスト",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.mp3"
+        },
+        {
+         "app_id": "com.amazon.kindle",
+         "title": "Amazon Kindle: 電子書籍、マンガ、雑誌",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.kindle"
+        },
+        {
+         "app_id": "com.amazon.storm.lightning.client.aosp",
+         "title": "Amazon Fire TV",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.storm.lightning.client.aosp"
+        },
+        {
+         "app_id": "com.amazon.clouddrive.photos",
+         "title": "Amazon Photos",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.clouddrive.photos"
+        },
+        {
+         "app_id": "com.amazon.dee.app",
+         "title": "Amazon Alexa",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.dee.app"
+        },
+        {
+         "app_id": "com.disney.disneyplus",
+         "title": "Disney+",
+         "url": "https://play.google.com/store/apps/details?id=com.disney.disneyplus"
+        },
+        {
+         "app_id": "com.spotify.music",
+         "title": "Spotify: 最新の音楽や人気のポッドキャストを再生",
+         "url": "https://play.google.com/store/apps/details?id=com.spotify.music"
+        },
+        {
+         "app_id": "com.amazon.clouddrive.photos",
+         "title": "Amazon Photos",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.clouddrive.photos"
+        },
+        {
+         "app_id": "com.netflix.mediaclient",
+         "title": "Netflix",
+         "url": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient"
+        },
+        {
+         "app_id": "com.amazon.tahoe.grownups",
+         "title": "Amazon Kids ペアレントダッシュボード",
+         "url": "https://play.google.com/store/apps/details?id=com.amazon.tahoe.grownups"
+        },
+        {
+         "app_id": "com.codecrayon.shortime",
+         "title": "Shortime - 韓国ドラマと占い",
+         "url": "https://play.google.com/store/apps/details?id=com.codecrayon.shortime"
+        }
+       ],
+       "more_apps_by_developer": null,
+       "genres": [
+        "エンタメ"
+       ],
+       "tags": [
+        "#5 エンタメ 無料ランキング",
+        "エンタメ"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "google_reviews": [
+  {
+   "id": "11160233-1009-0425-0000-a72fb1eb871e",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0324 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "app_data",
+    "google",
+    "app_reviews",
+    "task_get",
+    "advanced",
+    "11160233-1009-0425-0000-a72fb1eb871e"
+   ],
+   "data": {
+    "se_type": "app_reviews",
+    "se": "google",
+    "api": "app_data",
+    "function": "app_reviews",
+    "app_id": "com.amazon.avod.thirdpartyclient",
+    "location_code": 2392,
+    "language_code": "ja",
+    "depth": 150,
+    "sort_by": "newest",
+    "device": "desktop",
+    "os": "windows"
+   },
+   "result": [
+    {
+     "app_id": "com.amazon.avod.thirdpartyclient",
+     "type": "reviews",
+     "se_domain": "play.google.com",
+     "location_code": 2392,
+     "language_code": "ja",
+     "check_url": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient&hl=ja&gl=jp&showAllReviews=true",
+     "datetime": "2026-11-16 02:33:05 +00:00",
+     "title": "Prime Video",
+     "rating": {
+      "rating_type": "Max5",
+      "value": 4.3,
+      "votes_count": 5820993,
+      "rating_max": 5
+     },
+     "reviews_count": 5820993,
+     "items_count": 150,
+     "items": [
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-15 02:28:28 +00:00",
+       "id": "8d022501-4c9a-4792-ac6c-aceb2aefdd31",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "本当にオススメしない。 広告長すぎ。2分近くある。そして1話に３回も広告が入ってくるから集中して観てるのに萎える。 そしてタブレットで観てる時は突然真っ暗な画面になり音しか聴こえなくなり、1回再起動しないと直らないし、しかも1回ではなく何回もなるから家でしか観れなくなりました。今のとこオススメする良いところなし。",
+       "user_profile": {
+        "profile_name": "ゴマちゃん",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLoyq67tRx-5phTsdBPi0NHoGQRVShvDCf5J8fd4UXakrIIGg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 2,
+       "rank_absolute": 2,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-15 00:24:30 +00:00",
+       "id": "a9331377-cb4a-444d-905b-6247b6ee8a47",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "そこそこ楽しいが、別料理取られるのが多すぎる。",
+       "user_profile": {
+        "profile_name": "具志堅有佐",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLaqSjHQbhqLkIVPb-bMRtpZDV9NRnkiNS_E7S35VuCpI0g2Q=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 3,
+       "rank_absolute": 3,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-14 14:28:49 +00:00",
+       "id": "66fcf0b6-2940-4937-a434-32e2de6e987c",
+       "helpful_count": 14,
+       "title": null,
+       "review_text": "半年たっても速度変更はまともに使えない。 他にもエラーばかりで いくら安くてもここまでエラーが多いと困る。 早急に改善してください",
+       "user_profile": {
+        "profile_name": "ユウ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKrZ7mrC_GOE3c-czzGVbTNtV4YnSSEE6tFGTLkKSI5PAmdTA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 4,
+       "rank_absolute": 4,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-14 13:22:19 +00:00",
+       "id": "868a7785-0b5c-4ce1-96b3-f252cb3969f9",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "更新したら、保存しているビデオのエピソード一覧表示で １回見たビデオとまだ見ていないビデオとの見分けがつかなくなった。更新前は１回見たビデオは白いバーで何処まで見たか見分けがついていたのに、なんでやー。 途中まで見ていたビデオが一度終了するとまた、最初から再生されるようになって、めちゃちゃくちゃ不便になった。 アホちゃうか、もとに戻せ。",
+       "user_profile": {
+        "profile_name": "伊丹太郎",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKyuSL3LAhA59poEUUFrWmWJGqFFH7G8GA0-cAMz4ep0p8Edg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 5,
+       "rank_absolute": 5,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-14 09:13:44 +00:00",
+       "id": "9a4f88a9-639d-4767-8794-f0bf8ef848b0",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "インターネットに接続されていないなど虚偽の表示が出て試聴出来ない。 あげく一丁前に広告は流れる。 またゴミアップデートか、使えなくなるならアップデートするな。 不便で仕方ない、NetflixやHuluに人が流れるわけだ。 追記、アプリをアンインストールして再ダウンロードしても不具合は改善されず。 アマゾンプライムは早急に対応しろ。",
+       "user_profile": {
+        "profile_name": "かおラム",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXArtzNIBwLwgcbR_7zVKnfL2_bGPyRv14D_LF7v-vMytzhV5o"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 6,
+       "rank_absolute": 6,
+       "position": "left",
+       "version": "3.0.447.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-14 03:55:48 +00:00",
+       "id": "aabbd415-9f66-46be-9d84-32e39fa3991b",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "たす手たさとダストまた他た",
+       "user_profile": {
+        "profile_name": "k A",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIaAokcfPWqIjBPiZ5A5Em1sXru2HMWptQtsMUknnrVbWjsBQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 7,
+       "rank_absolute": 7,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 23:24:10 +00:00",
+       "id": "290654fd-3b6a-424d-9489-5ced0f5b5ac8",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "良かったです",
+       "user_profile": {
+        "profile_name": "浅海康義",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJxNFwh4_Io7zprDKQgju_L1039-3T_v5HZW4J1siFIr0sUwQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 8,
+       "rank_absolute": 8,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 21:43:08 +00:00",
+       "id": "48348abe-0338-4adc-b5b0-759487467d38",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "最近全然再生出来ません。ぐるぐる回ってばかりです。どうしたのでしょうか?他の人に聞いてもそうだと言ってました。ファイヤースティックではサクサク見られますがスマホでは全然見られません。",
+       "user_profile": {
+        "profile_name": "Googleユーザー",
+        "profile_image_url": "https://play-lh.googleusercontent.com/EGemoI2NTXmTsBVtJqk8jxF9rh8ApRWfsIMQSt2uE4OcpQqbFu7f7NbTK05lx80nuSijCz7sc3a277R67g"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 9,
+       "rank_absolute": 9,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 14:38:32 +00:00",
+       "id": "7680ebd9-6ef4-4213-b399-a941cf8c97d5",
+       "helpful_count": 82,
+       "title": null,
+       "review_text": "アプデせずに使っていたが、強制アプデを食らった。 ほぼコンテンツはダウンロードで見ていて特に問題なかったが、アプデ後はビデオの最後になると本編の画面が小さくなってオススメがデカデカと表示される仕様に変わった。 しかも、再生途中で急にエラーが出てビデオが再生できなくなる始末。 まともに見られないアプリに改変してまでアプデさせる意味は何でしょう。",
+       "user_profile": {
+        "profile_name": "mami sama",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIG9vAAVSXQ3gMJY0yXq0vAOyNCFq1nN8EpAgfhVtpgU-VI2g=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 10,
+       "rank_absolute": 10,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 12:41:42 +00:00",
+       "id": "481cf349-0659-4a64-b2e4-533c38d4bcd1",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "ワイドバインL1の端末(iPlay70E)なのにも関わらず　画質は最低画質のSD アプリでもWEBサイトでもだめ 流石に、対応しないのはどうなのかなと ワイドバインL1なのにも関わらずならないってどうなんですかね? と思います。",
+       "user_profile": {
+        "profile_name": "高宮真部",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLe6_0r4WTun3uzeACUu4M7uhZex7qbDvGbUi2DS_NfSKZzWQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 11,
+       "rank_absolute": 11,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 11:38:39 +00:00",
+       "id": "a824e387-381e-4381-bc4a-1398c4568de2",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "電子タバコのCMがめっちゃ流れてくる それだけで評価0星",
+       "user_profile": {
+        "profile_name": "グンマー大王",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXj3raLxfhHYUhTI1H-3cojWpzcdh5BLCpCXAt4zaNHxff4i-hU"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 12,
+       "rank_absolute": 12,
+       "position": "left",
+       "version": "3.0.462.3047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 03:02:12 +00:00",
+       "id": "8c6dee47-a9f7-4d6d-ad22-1d907af21f77",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "prime会員を辞めても、操作しずらいせいで結局通販のたびに会員に戻るのがキモイ。後、支払い出来てないなら早めに言えよ、遅くてやりずらいとか馬鹿じゃない？不愉快極まりない。",
+       "user_profile": {
+        "profile_name": "かやま（あさま）",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWPJOYxE-Os1aSHz5KIrNIB950A-eEi6rhSz0e4XlWK9OG4y7MM"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 13,
+       "rank_absolute": 13,
+       "position": "left",
+       "version": "3.0.444.1547",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 02:18:11 +00:00",
+       "id": "9182d15c-6d41-4765-b004-a092afeb0051",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "聴覚障害者です。日本のドラマ、アニメに字幕が少なくて本当に困っています。対応をお願いします。",
+       "user_profile": {
+        "profile_name": "kay",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUf-huDF9pvqB2zTcv_ELJtRtPrNWGBZYit3mNRBD4eUOpxOS89"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 14,
+       "rank_absolute": 14,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 01:51:53 +00:00",
+       "id": "c3b6e6e8-5d02-4bb8-a246-050955acb619",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "電池残量激減する",
+       "user_profile": {
+        "profile_name": "幸子",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVWYvu4c4GeAl_OmoHlcRmSo8KZLgNJy-4uXHzbFf_EG9jOtLU"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 15,
+       "rank_absolute": 15,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-13 01:00:05 +00:00",
+       "id": "aa4caace-3480-4e9f-a93b-e4ff147bc953",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "ダウンロード再生でも通常再生でも、途切れてカクカクする netflixやdisney+では起きない現象 イントロスキップボタンでないタイトルもあったり あと画面暗すぎる、音最大値小さすぎる そしてなにより、金払うサービスにグレードつけて広告入れるな 法律で禁止されるべき悪質なエンタメ経験への侮辱 エンディング中に広告流すな",
+       "user_profile": {
+        "profile_name": "Y N",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjV7GKQUKZRffxsmaVNrHZefDrgEsXXO0wN7xFC5p6wBSyUErtXi"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 16,
+       "rank_absolute": 16,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 21:16:33 +00:00",
+       "id": "cd29cc42-d290-48e2-9ff9-d8414bd60b38",
+       "helpful_count": 55,
+       "title": null,
+       "review_text": "CM長すぎだろ！視聴の邪魔して購入すると思う？スポンサーも広告出すとこを少し考えた方がいい。とりあえず某飲料メーカーは絶対買わない。2分の広告見て　連続でまた2分の同じ広告4分は長くないか？同じ600円でも他社はAmazonPrimeで見れない作品もかなり開放している広告も短いAmazonPrimeは良いとこないんだよな。壊れてたり違う物が届いたりむちゃくちゃだが送料が無料なとこだけ良い所です。",
+       "user_profile": {
+        "profile_name": "しゃね",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocInrmkkdz4zTTak0Duh1ZenLu-Q8jFKPDAsOnocpKUddRljyAOH=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 17,
+       "rank_absolute": 17,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 19:29:18 +00:00",
+       "id": "d87848ad-df08-4204-bb71-d617c15b338b",
+       "helpful_count": 8,
+       "title": null,
+       "review_text": "気持ち悪い性的な広告動画を見せるな！ 2026/07/10 性的な広告動画を流すな！ 2025/06/13 いつの間にか改悪されてました。映画を見る前に広告が表示され、映画を見てる最中にも広告が表示されるようになり見る気無くしました。 映画の作品数も少ないし検索しても無関係な作品ばかり出てきて使い道がほとんどなく、需要ないアプリです。 アンインストールします。",
+       "user_profile": {
+        "profile_name": "googleユーザー",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJXmyLWDrlzzyZhTvcp48iw6pCVAJNdau_nVPA6_BYRJlffvQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 18,
+       "rank_absolute": 18,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 15:15:14 +00:00",
+       "id": "a1ca3d29-45f5-4556-a4f7-b4146c2eca91",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "満足しています。",
+       "user_profile": {
+        "profile_name": "大槻靖浩",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocL7ib3v41qa4LZ5rM6pQ4ZkMlouq_7yx95f58sggWx99mDjBg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 19,
+       "rank_absolute": 19,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 14:48:06 +00:00",
+       "id": "e14df45b-5906-4fc1-b003-6e95928386b5",
+       "helpful_count": 4,
+       "title": null,
+       "review_text": "字幕が大きくならない 小さすぎる",
+       "user_profile": {
+        "profile_name": "aya",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLYhAQiP_BESYQhY0bSShCWSdGNU0I0gjuxE0O9LazuNQFjJA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 20,
+       "rank_absolute": 20,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 14:06:49 +00:00",
+       "id": "e5e46e01-0bfd-4eeb-a792-ce23553fab29",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "プライム買っても広告あるから無駄",
+       "user_profile": {
+        "profile_name": "太郎",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVUGoxk_p3FdBSHHvxTf_q-L_PByXR3q4C288xhz6P6paUKXlGS"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 21,
+       "rank_absolute": 21,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 13:54:49 +00:00",
+       "id": "76a0d76d-51d6-429a-bfb8-d5dac6f5d277",
+       "helpful_count": 11,
+       "title": null,
+       "review_text": "バージョン3.0.477.1147 ダウンロードした動画のレジューム再生ができなくなる 自動ダウンロードもできない バージョン3.0.480.847 レジューム再生は可能になったがサムネ下にバーは表示されず 自動ダウンロードもされるようになった",
+       "user_profile": {
+        "profile_name": "野良",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUVG8rz7KXLHTRBr6YioSXbmHFtVjPlx-A7K909AoDe3TiComQ"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 22,
+       "rank_absolute": 22,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 06:34:42 +00:00",
+       "id": "ff349034-ad8d-448c-8a16-3faa462efd72",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "レジューム再生なくなったの?すげぇ不便なんですけーど？",
+       "user_profile": {
+        "profile_name": "sigrock T",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocI36InnsOT1bWH1bL3Ll103eMtcA1yK2m3DvF052jq2Tbg5YQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 23,
+       "rank_absolute": 23,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-12 05:25:47 +00:00",
+       "id": "6ff8cb44-99b5-416e-a79e-0f11885c0089",
+       "helpful_count": 4,
+       "title": null,
+       "review_text": "アプリを更新する度に広告が長くなる。1分以上も見せられる。ギガ買って、Amazonの会費払って、ギガまで無駄に奪われる。お陰であんまり見なくなった🤣",
+       "user_profile": {
+        "profile_name": "ブヒブヒ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWIfBd5YYaIgNKJ5k9ORJSMmJy_mONbwD3KhqgBIcuYCak_C35T0w"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 24,
+       "rank_absolute": 24,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-11 23:33:49 +00:00",
+       "id": "d1fee9c5-ca36-455c-b616-b8f9a1d9e1bc",
+       "helpful_count": 4,
+       "title": null,
+       "review_text": "2026/11ダウンロードしたものを視聴したいだけなのに強制的に更新させないでほしい。質の割に容量をくうアプリという印象。2025/9動きが悪いと思って何度か開き直していたら突然更新の表示が出て無視したらアプリが使えない仕組みになっている。開発者のひねくれた性格が手に取るように分かる。ネトフリにあらゆる面で負けている。",
+       "user_profile": {
+        "profile_name": "M",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKxvwUKrS87sBg3HELx4IyOvzfs2pAdMn9EUctKQTSymMobMA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 25,
+       "rank_absolute": 25,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-11 22:59:38 +00:00",
+       "id": "47c699ec-6e20-4881-b361-e9c1c5bb2076",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "とても良い感じです!!",
+       "user_profile": {
+        "profile_name": "セツジ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWu3_7kDxPpRJe0XbbU1veIJAQYBvWk6pcDh8pJhvYcjrF-WsN5"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 26,
+       "rank_absolute": 26,
+       "position": "left",
+       "version": "3.0.480.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-11 20:21:50 +00:00",
+       "id": "cec016ca-7ec4-4326-9ea8-77596073adc9",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "面白いです",
+       "user_profile": {
+        "profile_name": "keiko kaida",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocI7n1jFALv7GKl3-PKbcN8i6ZOW4nQ5dKyZmE-FDpUpeYuYTQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 27,
+       "rank_absolute": 27,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-11 14:37:41 +00:00",
+       "id": "07c38c9b-6cc9-499c-9f12-262263e68e71",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "更新が遅い",
+       "user_profile": {
+        "profile_name": "Commitment Awakening Japan",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWo4vVlg4FvRGlnWWGXVFJyA74PS2G5LOo0G20Q-U5R2Ucf8VXg"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 28,
+       "rank_absolute": 28,
+       "position": "left",
+       "version": "3.0.442.1647",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-11 10:30:16 +00:00",
+       "id": "cf0e2260-d3eb-4b22-a9a8-bf58651979d4",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "しょーもないアップデートが多い。別に必然性がないことならアップデートせずに使わせて欲しいのにアプリを開けない。スマホが重くなるから凄く迷惑。",
+       "user_profile": {
+        "profile_name": "野音‐non‐",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjV_J9yk9TEHTLyqxtRi2IacyY92rGtRei0oUOy1ScQffamsrtrP1g"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 29,
+       "rank_absolute": 29,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-11 09:01:36 +00:00",
+       "id": "05537705-2bab-4882-bcd9-85c5fc9c2eb8",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "最近広告多くてウザい",
+       "user_profile": {
+        "profile_name": "阿島息吹",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJ6w9nNt4ZqrdlcHVaH47eYfWMNynsiSK0_6W_RT9TFgEczBA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 30,
+       "rank_absolute": 30,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-11 08:52:00 +00:00",
+       "id": "a2cbcd42-dd59-441d-b224-17b658ab53d2",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "日頃ストレス解消",
+       "user_profile": {
+        "profile_name": "三田康浩",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKpIlv7vgIVJjorDc_gxeZ6ZXlTuiPrGv0OXiD4H2X5zeo3KA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 31,
+       "rank_absolute": 31,
+       "position": "left",
+       "version": "3.0.480.747",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-10 22:22:43 +00:00",
+       "id": "09c9a9c9-1973-434f-8e4c-97633d861870",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "毎日使っていますが、最近のアップデートで、中断したところから再生できない、字幕のフォントが小さくなることがある、字幕にルビがあると最後の行が表示されないなど不具合が多い。",
+       "user_profile": {
+        "profile_name": "辻田幸生",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLoP4ohoL7yyJHLwQpHRmovaSzH69H_sQYEiS2AjAcxvzDF1B0=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 32,
+       "rank_absolute": 32,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-10 17:27:29 +00:00",
+       "id": "16e29133-fb21-497b-bb06-c8e3ed957938",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "繋がり悪い",
+       "user_profile": {
+        "profile_name": "中山勝曉",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJ0b5SDrlT_CbhD8dg14xLHPbxvgB_KDX8S61f898-F01XMeQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 33,
+       "rank_absolute": 33,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-10 17:04:58 +00:00",
+       "id": "561589de-c064-4738-a09d-8c53bbbd1e19",
+       "helpful_count": 36,
+       "title": null,
+       "review_text": "改悪しかしないからずっと更新しないでいたら今日強制更新させられた。 ダウンロードしたものを見た後にダウンロード画面のどこまで見たかを示す白いバー更新されなくなった。 何話まで見たのか分からなくなり非常に不便。 改悪するくらいならほっといてくれ シリーズまとめてダウンロードするボタンも消えとるやんけ どうせまとめてダウンロードしたら上限超えた時に変なエラーでる事あったからその対処やろうけど、臭い物に蓋するだけの対処とかアホなん？ ほんで1個ずつ押してってるのに結局ダウンロード数上限ですって出すの遅くて結局エラーだしとるやん意味が分からん",
+       "user_profile": {
+        "profile_name": "まさと",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUKSir-0MKwh0e7Dc-2UXiR8iddBY3fA_SFwrBcMS9igBI50kjz"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 34,
+       "rank_absolute": 34,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-10 11:43:23 +00:00",
+       "id": "4be40884-89af-4769-b667-4fe9b8b4f8ed",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "アップデート後から字幕の字体が大きくなりはみ出てるようになってしまった。かと思ったら何もしていないのに小さくなった。とても困ってます。",
+       "user_profile": {
+        "profile_name": "あゆ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJs9Ax3v-GIulFqTuNt6D8SIAk7sJMeQZyWlRVdBFove5V9-A=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 35,
+       "rank_absolute": 35,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-10 11:39:42 +00:00",
+       "id": "03e157d6-3bab-49fd-8ce6-c8892d0efc09",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "観たいやつの殆どは有料。 どうでもいいような作品は観られるよ。 例えば、タイタニックを観たいと検索したら有料だったけど、パイパニックみたいなパロディ物は無料でみれます。みたいなのが多すぎる。 てか無料ちゃうけどな！月額払ってるけどな！ こんなんに月額払うくらいならHuluとかネトフリとかにしろ。",
+       "user_profile": {
+        "profile_name": "J M",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXgLLbEGX3yHNX6EDaDAuXNHTMAGtgufPaqkgWqMQVQ6s-9rPYu"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 36,
+       "rank_absolute": 36,
+       "position": "left",
+       "version": "3.0.480.747",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-10 10:45:24 +00:00",
+       "id": "5c6cfd5a-8c97-429f-9f53-40db08ec58de",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "サブスク有りでも広告が流れるのが理解出来ない。 稼ぐためとしか言い訳できない改悪でもう全然使ってません。 今は色んな動画サブスクがありますし、Amazonをあまり利用しない人はアマプラ解約が良いと思います。",
+       "user_profile": {
+        "profile_name": "北田貴志",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJZxPzxM_O9ujE6EjrxNIAjdCQ6CXNnoXcGEIST-oHTyNqOtA0=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 37,
+       "rank_absolute": 37,
+       "position": "left",
+       "version": "3.0.480.747",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 21:14:37 +00:00",
+       "id": "42a08d45-3bdd-417d-a50b-021ab1ab8712",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "ＣＭありと言う実質の値上げ。それプラスＥＤテーマになると勝手に画面が縮小される仕様を無くすなり、設定出来る様にして欲しい。",
+       "user_profile": {
+        "profile_name": "Hayato Watanabe",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIr5D18RWX1p9eW1mZhBYhotLPxaQinB9qJUquLjMX2jsT-ofM=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 38,
+       "rank_absolute": 38,
+       "position": "left",
+       "version": "3.0.444.1547",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 16:42:07 +00:00",
+       "id": "e2093c1d-c0d8-4fb8-840c-9587e780a408",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "結論・安いだけのゴミ 品揃え悪い癖に広告は多い、しかも長い、UIがゴミだから映画を観ててイライラする。オフラインに保存した映画は謎言語になってて台無し、Windows版も不具合とエラー多発で使い物にならない、映画体験をするならNetflixに加入しよう",
+       "user_profile": {
+        "profile_name": "軽機関銃担当リキヤ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVAprQw1d37rkGubYqasKB6xneSoWxlqYIwC3c3_hz4EBkXLKU"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 39,
+       "rank_absolute": 39,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 14:56:25 +00:00",
+       "id": "2eccfd17-7f27-4aa3-9252-7b8b16c8bb9a",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "広告無しが課金になってしまったのが、残念。 2026/11　再生位置が残らなくて、再開するたび続きを探すのが面倒",
+       "user_profile": {
+        "profile_name": "森の人々",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXTAnak9mA8J1cCEfsTtnDPGbZOHU4tNAfSgB48awDKLhBLwz2T"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 40,
+       "rank_absolute": 40,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 13:23:39 +00:00",
+       "id": "66cdd799-c599-4763-a4e3-d4181bc04067",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "もはやゴミ。 金払ってるのに広告は入るし、分かりにくい表示で3話しか見れず他のアプリへ誘導。 詐欺と変わらない。",
+       "user_profile": {
+        "profile_name": "Yusuke",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWESkoP7gRwf8XdQF4iyriRT5qetBrsuqVutgermYMNNIcZ7Vpqzg"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 41,
+       "rank_absolute": 41,
+       "position": "left",
+       "version": "3.0.432.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 10:27:58 +00:00",
+       "id": "09c1988a-0b6e-4224-8e6e-47edff6c1877",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "端末にDLした番組を見てる時、途中で再生を停止して同じ番組を再生すると、レジューム位置を忘れて先頭から再生される。これ仕様じゃないよね？バグが酷すぎる。",
+       "user_profile": {
+        "profile_name": "na Na",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXm_scp7QBPZooHyBDjvVN9qyaV2O014uzQDfoDmUh1xeEz9c4"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 42,
+       "rank_absolute": 42,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 04:25:48 +00:00",
+       "id": "fe3f0a68-e7ba-42ee-863a-48d8e7a2d83a",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "字幕の文字が背景から少し上にズレるようになったのは11/4の更新のせいな気がする。 画面の縦横変えると字幕再表示しないと文字サイズおかしい。再生箇所を記憶しなくなった。 いいねでなく星を付けたいなら作品はウェブからでないと評価できません。",
+       "user_profile": {
+        "profile_name": "Thank You",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXSuV7QREwlseKvN2ryFbFDcXSegqncIYjVkOqoGncOLVhZiNE"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 43,
+       "rank_absolute": 43,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 01:49:21 +00:00",
+       "id": "2e137c61-a7f4-4ff9-bf52-ad2e67b92997",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "過去に放映されたアニメを一気にみており、おっさんの寝る前の楽しみになってます。ただ、見てみたいアニメの中に有料があるので、その点だけが残念。",
+       "user_profile": {
+        "profile_name": "みのえもん（アルパカ）",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKm7uxluX2HLmOKJ_teR7SCxX-AzJk_1vGsQaczS_MMG2EE7g=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 44,
+       "rank_absolute": 44,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-09 00:27:10 +00:00",
+       "id": "dc1d8e02-cc1f-4025-b6b8-988dd371278f",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "抑えるべきモノを抑えてあり良き",
+       "user_profile": {
+        "profile_name": "奥野雅俊",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU-LWyTfhmrz0qG8Lsog5FEPY20G5Qns8oO32sXoq6EgPTTr4g"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 45,
+       "rank_absolute": 45,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-08 14:27:12 +00:00",
+       "id": "de5da536-3dea-4caf-8b15-adf86eb15e09",
+       "helpful_count": 22,
+       "title": null,
+       "review_text": "都合が悪くなればコメントをしなくなる。 いい会社だね〜 どこの規約にプライム会員に通信費を負担させてくだらないCMを見せていいと書いてますか？ 答えないじゃなく答えられない？w",
+       "user_profile": {
+        "profile_name": "Ma Saka (まさか)",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXh51nRyxcxthnMNuU4ka4_8grx65_bV-y4lrpHdWQqQVY5RHzg"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 46,
+       "rank_absolute": 46,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-08 13:39:42 +00:00",
+       "id": "922535c0-bb37-4d1f-a648-41b372956e8e",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "次のエピーソードボタンがなくなり使いづらくなった。",
+       "user_profile": {
+        "profile_name": "M Arutopia",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocL-O8PcV1hyBXAGwQG9NhrmiyK0f0gbb-JSajoqTFd5OXSkuA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 47,
+       "rank_absolute": 47,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-08 13:18:04 +00:00",
+       "id": "a2c0039a-8fda-427d-b6c2-3a13045410cc",
+       "helpful_count": 9,
+       "title": null,
+       "review_text": "続きから再生されない問題が他の人にもある事を知りました。 本当にめんどくさいすぐに改善してください！",
+       "user_profile": {
+        "profile_name": "Suga",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU3OZCnXySHYUO_M8GtLTd4BuwO59Hwg3Am7CVprk-cXgUg7Jnc"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 48,
+       "rank_absolute": 48,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-08 11:31:37 +00:00",
+       "id": "b6aca7e9-3e4c-4bc4-b6e2-84c80a260cf3",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "宣伝見せられるなら他のサービスに乗り換えます",
+       "user_profile": {
+        "profile_name": "西大路龍三郎",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJAtTVX_obEKLN5Cee76jS1-aidPsJMA6ej3MQXOWN8GUSRJw=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 49,
+       "rank_absolute": 49,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-08 07:40:27 +00:00",
+       "id": "a966a19a-f52d-42a2-89ae-277f112a4883",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "有料なのが最近増えてきてるような😭 有料なら最初から有料にしてくれたらいいのに… 2期からとかはまだ解るけども『新しいエピソード』な13話目から有料とか萎える😓 まぁ無料もたくさんあるので文句も言えないけども。",
+       "user_profile": {
+        "profile_name": "チムリ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKTHg2mKVfJv3bTA0MP432Jrk-Hhv5uK9nA70jNTZqCnyCYIA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 50,
+       "rank_absolute": 50,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-08 04:36:57 +00:00",
+       "id": "fd1f99ca-f508-46cd-8e6e-7ca7e6f90f03",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "最近、アプリが開けない。 アップデートしてからだと思います。 改善願います。",
+       "user_profile": {
+        "profile_name": "絢子酒井",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIePckvtG5MnCdP84Wh18KAWMa4GmkfJ7GlGgYCUVauJToL9A=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 51,
+       "rank_absolute": 51,
+       "position": "left",
+       "version": "3.0.479.847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-07 15:41:10 +00:00",
+       "id": "a6ad73f8-f8ed-4088-a27d-abc7871ff5c3",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "今ずっとぐるぐるします",
+       "user_profile": {
+        "profile_name": "まこと。",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocI7ulqbuX0YVMxN4IaJmP-upuT4bb7DQJNWpd1nHCb5t1DbEg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 52,
+       "rank_absolute": 52,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-07 14:54:11 +00:00",
+       "id": "aebef862-3138-49f3-b24d-d21a888747f4",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "アニメ、ドラマ観る分なら、カード情報いらないのでしょうか？分けたら？配達版と、アニメ、ドラマだけ版と個人情報抜き取れまくりですよ! ネトフリ、ABEMA、Uネクスト見習えば？",
+       "user_profile": {
+        "profile_name": "イケ“、狂魔回帰、好き”めん好き!!",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVf3DJQghU28-O-j5Q6Zll9IGAVQBr5sxvwqRbnttB3gl8_C8wV"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 53,
+       "rank_absolute": 53,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-06 12:02:24 +00:00",
+       "id": "c8a1ebda-3d73-457d-9438-69905d080362",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "使い易い",
+       "user_profile": {
+        "profile_name": "kyouneru asita",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVRExrAnBlPMrDhLU4RyuOT6gT4yg-QATc3gOcpVEwzQQU_LReI"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 54,
+       "rank_absolute": 54,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-06 12:01:56 +00:00",
+       "id": "3b7789a6-5b49-4d3a-b542-87636860df0e",
+       "helpful_count": 26,
+       "title": null,
+       "review_text": "ダウンロードした動画を途中で止めて再度観ようとすると最初からしか観れません。",
+       "user_profile": {
+        "profile_name": "aki",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXwBgiqX2U9iypC_rfn7n5Fm4UYA2u3ZSOVY78QKwVlMDzTxSj-"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 55,
+       "rank_absolute": 55,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-06 09:06:51 +00:00",
+       "id": "58b45adf-b6d0-437c-94fb-ce5167610a71",
+       "helpful_count": 19,
+       "title": null,
+       "review_text": "TV番組自動ダウロード・自動削除が機能しなくなった。ダウンロードした動画が前回見たところから再生されなくなった。何度も何度も何度も何度も同じ不具合を出す。同じ誤りを繰り返す最低の無能をクビにしてください。",
+       "user_profile": {
+        "profile_name": "Hiroshi",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXPOxQd7gYvE-tkdlQym9wquoMlDyumTyfcf7-PLYgwX4zqug6lPg"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 56,
+       "rank_absolute": 56,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-05 15:22:54 +00:00",
+       "id": "09cb44b2-398c-4911-ac97-304644519a05",
+       "helpful_count": 7,
+       "title": null,
+       "review_text": "字幕が突然小さくなって、どんな方法を使っても大きくできない。 改善してください。",
+       "user_profile": {
+        "profile_name": "HAPPY -M",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJsYXqIq9yCDN7dirCqGPuvN_Mfw8rFb9re8yy9j_hYXK3SbA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 57,
+       "rank_absolute": 57,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-05 10:57:12 +00:00",
+       "id": "3a2008e3-d12e-47bf-82fb-0ca3ba508eb6",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "広告多すぎ、配信動画の品数少い",
+       "user_profile": {
+        "profile_name": "川本悟",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWU0OVCwXsOwiELAqB2cI5FpU1UmfTKNY5o0kyHNAVOYUNgCw8"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 58,
+       "rank_absolute": 58,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-05 08:11:37 +00:00",
+       "id": "e147fbc2-e6c5-4ab2-b058-e71ef2ced737",
+       "helpful_count": 16,
+       "title": null,
+       "review_text": "レビューが星表示のみで、感想が読めなくなったのは改悪の極み。 アプリで視聴すると再生位置が記録されず、毎回最初からの再生になる。",
+       "user_profile": {
+        "profile_name": "Shiro Kan",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXR3ZaCnlsMTRrTyNWb_MUeEdxoxT6zqBpTWQpNeiRzRZLlB9H3vQ"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 59,
+       "rank_absolute": 59,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-05 07:59:07 +00:00",
+       "id": "a8cb5f0b-038f-4a2f-9e18-d65883562fd6",
+       "helpful_count": 5,
+       "title": null,
+       "review_text": "途中で中止すると変なところから再生される。そもそも観ていた動画が何処かに消えてる。ウォッチリストとかよく分からないで反映されてる。時々動画再生が不安定になる。",
+       "user_profile": {
+        "profile_name": "紫雲のジュウザ（No-garage）",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU-cBispGNPDC1hLhyarQ13Huh1W9pd41frDWCeNIQdYkcxNJfG"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 60,
+       "rank_absolute": 60,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-05 01:47:42 +00:00",
+       "id": "f6851645-73db-4768-8d9a-ab0afb33e9f1",
+       "helpful_count": 19,
+       "title": null,
+       "review_text": "最後まで見れなくて別のサブスクへ誘導される作品があまりにも多い　改悪も多いしどこまで成り下がってしまうのか",
+       "user_profile": {
+        "profile_name": "user mt",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXq63vGuyI4dY3KO5BJckE7nsc6kAWApM3G19t2TrvSdZ5Cz-Q"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 61,
+       "rank_absolute": 61,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-05 00:26:13 +00:00",
+       "id": "690755f6-20a1-47e2-8c43-cd415c70977f",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "接続が悪い…",
+       "user_profile": {
+        "profile_name": "研二菱木",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLxA7xiLpiihl0OrZLxFcPxbgwnZOIjSrskkCDJ-gAe-Yn5mQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 62,
+       "rank_absolute": 62,
+       "position": "left",
+       "version": "3.0.479.647",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 22:46:10 +00:00",
+       "id": "054c0054-2ebb-48b0-8be6-1c161022c062",
+       "helpful_count": 37,
+       "title": null,
+       "review_text": "他の方もずっと書かれていますが、数カ月前からダウンロードした動画の視聴を途中でやめて、再開すると全部最初からになってしまいます。致命的なエラーなので、早く改善してください。",
+       "user_profile": {
+        "profile_name": "01HARU03",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJ4SN8wr2G9PxVRWitQYb_kUMJmIi6dFVHNASnur6NCZaqwew=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 63,
+       "rank_absolute": 63,
+       "position": "left",
+       "version": "3.0.434.2147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 22:34:21 +00:00",
+       "id": "4449d4b1-7550-472a-ae3a-c41210e616f5",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "使いづらい。視聴履歴も見当たらないし、分類もされてない。 見たやつをウォッチリストに入れてない時、探すのにめっちゃ苦労する。",
+       "user_profile": {
+        "profile_name": "七海かい",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjV-Ip2H8maH-RinM17kBUE6ywdlMxKzWNAdORKog1NNsD6I3tGu"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 64,
+       "rank_absolute": 64,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 20:29:17 +00:00",
+       "id": "c7ed9bec-751c-479c-8db9-ace141aa0147",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "高画質で観ていました 機種変更してからフリーズしがちになって 標準画面に変えたらきちんと観られるように",
+       "user_profile": {
+        "profile_name": "ひよこまめ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjViHL1lDPT3u51h1hXXB5PBXcPpDKCq1S1UMT5s1M7CSlP9EgcR"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 65,
+       "rank_absolute": 65,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 15:51:39 +00:00",
+       "id": "18dbdfbb-ac16-4a6d-ba31-557f2ec4fa73",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "動画の終わりになると勝手に縮小表示になる上、次のエピソードへのボタンが消せない状態でデカデカと表示され邪魔。単話なので次とかないが。ユーザーの操作を妨害する迷惑機能",
+       "user_profile": {
+        "profile_name": "K",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUIJygUbm7pEGtxvbi8PZyiUJDNKfmHPaK8ycxX0eL_rRMjSG1I4Q"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 66,
+       "rank_absolute": 66,
+       "position": "left",
+       "version": "3.0.471.547",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 13:27:22 +00:00",
+       "id": "a14de106-39f7-441c-8669-06a8a1f2f28a",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "お金を払って広告を見るアプリです、2分間、広告を見て5分動画をみたら、また広告を2分見る",
+       "user_profile": {
+        "profile_name": "大戦",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXSXaH-eX6tiUz3Rz8VU377YDySIIz40TBcK9AQoNX0KrIGRco"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 67,
+       "rank_absolute": 67,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 08:58:24 +00:00",
+       "id": "fb8cd3e8-c7a7-4507-98d8-19e5d596a6f8",
+       "helpful_count": 7,
+       "title": null,
+       "review_text": "アマプラのスマホのアプリでビデオを見た所を記憶してくれない。毎回最初っからになる。設定からアプリでキャッシュを削除しても直らない。後横画面にするにはボタン押さなきゃいけないとか、前のほうがよかったな。せめて、その項目を作ってくれてもいいのに",
+       "user_profile": {
+        "profile_name": "Takahiro Gou",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIYlIiyYO9i0mwTtBKCAmtc0u-0QNmxjzzIcfBUSGo6p7xDTg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 68,
+       "rank_absolute": 68,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 05:25:27 +00:00",
+       "id": "62cb8316-5f79-4c68-8a5f-3c2c12f61ed8",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "視聴したとすぐに反映されない。料金システムが分かりづらい。有料なのにCMが流れる作品も多く更に課金させたい感が強く感じる。",
+       "user_profile": {
+        "profile_name": "アルファサービス",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUGFig9WKutZCjtvMwby9LymnarLgU42Dw-Hj13zQIamtGWr7uuwQ"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 69,
+       "rank_absolute": 69,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 05:06:04 +00:00",
+       "id": "32c24ee0-2ba5-41c9-9f0a-96ff7916d25b",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "お金を払ってプランに入ってるのに、公告無しにする為に更に課金なんてあり得ない！ ★１つも付けたくない！ 消費者をバカにしているとしか思えない！",
+       "user_profile": {
+        "profile_name": "夏野菜スペシャル",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUoHIWHCoMvUndujgRD3tCtLqXW9WeZSeZ4Fu3UxfPggoSz_lHk"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 70,
+       "rank_absolute": 70,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-04 02:13:59 +00:00",
+       "id": "8d2d667e-2463-45ec-930a-4246dd69fa0a",
+       "helpful_count": 27,
+       "title": null,
+       "review_text": "アップデートするたび使いづらくなってる。ストレスしかない。",
+       "user_profile": {
+        "profile_name": "カンダタロト",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocId1WVFEmaGSJi4OdU-vVrq7sd0DuEmVk_W_WwMrFTV4bCJVw=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 71,
+       "rank_absolute": 71,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-03 22:16:26 +00:00",
+       "id": "90114b4e-950e-4678-b661-6fcb616d2976",
+       "helpful_count": 7,
+       "title": null,
+       "review_text": "ピクチャーインピクチャーで連続再生できなくなって最悪。Netflixは問題なくできるのに！！バックグラウンド再生できるようにしてほしい！！！ 電車でスマホにて視聴中に乗り換えの時とか画面消したら止まるのは不便！！！",
+       "user_profile": {
+        "profile_name": "あんころもちもち",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocI7FN1NeXX8yqV3jZJGiExoKPC-LygUsytOLJGP-K9fh-Zq9bW7=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 72,
+       "rank_absolute": 72,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-03 14:25:43 +00:00",
+       "id": "9e836287-7a32-4fed-8964-3dd8ea00107b",
+       "helpful_count": 18,
+       "title": null,
+       "review_text": "好きなアニメシリーズが多く概ね満足しているのですが、２点だけ気になる箇所が…。①自動再生をオフにしていても表示される「次のエピソードへ」ボタンが、毎エピソード終盤で画面左下を占有しています。こういった邪魔なく１話ずつ観るため自動再生をオフにしている意味が半減しますし、次を観たければ視聴を終えた後すぐに出来るので、この表示は本当にやめてほしいなと感じます。　②BG起動の他アプリで音楽を再生しながらアマプラの作品選びをしている際、１つの作品ページを開くとBG再生の音楽が止まってしまいます。作品ページを開いた時に一瞬だけ何か動画を再生しているような挙動なのですが、余計な動作のせいで他アプリに影響が出るのは避けたいので、可能であればこの仕様をチェック･修正してもらいたいです。",
+       "user_profile": {
+        "profile_name": "chaos coffee",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU0klE7-tQXhXsr--LrWTVrgnRft3eze0a8DQ6nQExOJiW92_y-"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 73,
+       "rank_absolute": 73,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-03 13:19:27 +00:00",
+       "id": "93e5487f-18e8-4328-9211-41d078b3b664",
+       "helpful_count": 5,
+       "title": null,
+       "review_text": "広告が長すぎてうんざりします",
+       "user_profile": {
+        "profile_name": "前田佑樹",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJi_VOYt1eQlACXvUpN42SHjEPPWssiTEB8wdlnBVgdEiEecQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 74,
+       "rank_absolute": 74,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-03 02:11:10 +00:00",
+       "id": "9bd31bb6-a46c-427b-89f4-aa9b54855f32",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "悪改、エンドロール中に別の作品を再生始めようとするし、見ていたものを縮小 棒ネズミのパクりゴミ機能 せめてオンオフぐらいできるようにしてほしい やはり国産のABEMAが最強説",
+       "user_profile": {
+        "profile_name": "宇仁田功介",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUnKhTFpe5Bqt_OAmPzZSuBvZeryTu65KKfyFBwLxBvEo7lgmc"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 75,
+       "rank_absolute": 75,
+       "position": "left",
+       "version": "3.0.412.2447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-02 15:58:44 +00:00",
+       "id": "cc59724a-78f0-47fd-9873-f589665df3dd",
+       "helpful_count": 18,
+       "title": null,
+       "review_text": "字幕が今までと違い小さすぎる。",
+       "user_profile": {
+        "profile_name": "おうちゃん",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWIlxcEyXJZUxUjgj7jndCHqIX7_KjnxocVmKY9JUEwEnehSSlk"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 76,
+       "rank_absolute": 76,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-02 11:27:40 +00:00",
+       "id": "0ea77d45-a163-4c87-b249-24d4a9331b40",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "これにお金払うなんて意味不明。ほぼ詐欺。　見放題でもなんでもない。お金を払ってそこでも更に広告広告で嫌になる。　",
+       "user_profile": {
+        "profile_name": "みわっち",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJKwXcdU5suZKQ6DYToFK3RC11Yd3Lr1pCXWyCGqGDpMONuZQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 77,
+       "rank_absolute": 77,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-02 10:29:45 +00:00",
+       "id": "b1c7859f-d243-4701-bb6a-07c2a7c981f1",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "見たい映画が沢山です✨ 之からも期待してます。",
+       "user_profile": {
+        "profile_name": "mari Imayoshi",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIrETXqLNTHKHicYHAvqriG3vaR0ZRSRtfC4D533vlnIPSh2AKS=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 78,
+       "rank_absolute": 78,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-02 08:31:04 +00:00",
+       "id": "0980867e-f464-4d40-8f25-8662f6c7c3a4",
+       "helpful_count": 42,
+       "title": null,
+       "review_text": "ずっと言っているが、続きから再生ができない。",
+       "user_profile": {
+        "profile_name": "hiro ｋ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJel6UEBis8WVrrKwsJJUs7k2E4_UTGcLU3Sb4wX-iOjbZVzQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 79,
+       "rank_absolute": 79,
+       "position": "left",
+       "version": "3.0.471.447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-01 15:26:51 +00:00",
+       "id": "30437c15-ec63-4c15-9dc8-2922eef6fe3f",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "動画が途中で飛ぶことが増えてきた。字幕に、文字コードがのこったままで文字化けしているものがある",
+       "user_profile": {
+        "profile_name": "takayuki Konishi",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocL8x0SvnIPKnRKq5JhXVFeHBpBZ-Lb3NgArg7jKFD812jaJYQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 80,
+       "rank_absolute": 80,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-01 03:09:53 +00:00",
+       "id": "5227a1b7-cab1-47a0-ab9b-235392b5eb1f",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "宣伝が長過ぎて見る気が失せる",
+       "user_profile": {
+        "profile_name": "ishi chan",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUY0RuGTTfpRadNJEZhFZzl8yQ_QbLvx74vn2I4AQ1ZxeIdTBkZ"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 81,
+       "rank_absolute": 81,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-01 01:43:36 +00:00",
+       "id": "8e60b564-cfc8-49a1-8c66-fbd7557cd03a",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "スポーツコンテンツも視聴中に表示して",
+       "user_profile": {
+        "profile_name": "2個",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXUTvWCPqfdpDSAVEQvgy2R6auicCaJ4iQgjw_dirToNm62ffM"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 82,
+       "rank_absolute": 82,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-11-01 00:25:35 +00:00",
+       "id": "6ea5a5e2-a3a5-4bff-a325-cc4af1b33342",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "オールドキューブのiplay70eですが、アプリでは全く見れません。ブラウザで見てます。",
+       "user_profile": {
+        "profile_name": "naoki",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjX_-Rpfq3rcemZSc_gNGcDKWaNO1Li2RZM8tNfNEFO8-xjgdzA"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 83,
+       "rank_absolute": 83,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-31 18:17:43 +00:00",
+       "id": "9a4975be-dd06-48de-9230-10ee98ecf022",
+       "helpful_count": 5,
+       "title": null,
+       "review_text": "最初になぜか縦画面用の配置になり、いちいち拡大ボタンを押さなければならず、少し面倒です　できればですが、そこを直してほしいです",
+       "user_profile": {
+        "profile_name": "勝平翔大",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocK3P8S685ORm3oQXcmbFA9vO_DG5fMsgx8q9LWXOwu2O4m6Qg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 84,
+       "rank_absolute": 84,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-31 05:16:47 +00:00",
+       "id": "a90ed6ff-0dec-4f0a-b9b9-42c4389b072a",
+       "helpful_count": 9,
+       "title": null,
+       "review_text": "ダウンロードした動画も突然再生不可になるし、音質は悪い",
+       "user_profile": {
+        "profile_name": "V- B3",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU3U_-2qMqyhD49lLGsl9qJBtYlsbn1AhteFs4jVWa0DSPyYqmffA"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 85,
+       "rank_absolute": 85,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-30 12:08:31 +00:00",
+       "id": "606c4d50-dfd7-41bd-af70-01a89f8741fc",
+       "helpful_count": 17,
+       "title": null,
+       "review_text": "途中からの再生が出来なくなり毎回最初からになる",
+       "user_profile": {
+        "profile_name": "繁野孝次（Temsan）",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocII75lp9ptlZRUpEHE_HybFhHCfjGYUZeljTpdJxBAyAZJ68A=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 86,
+       "rank_absolute": 86,
+       "position": "left",
+       "version": "3.0.369.2447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-30 10:47:08 +00:00",
+       "id": "58174c39-7810-4498-a84b-dbab8790707d",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "いいね",
+       "user_profile": {
+        "profile_name": "まい、ミキ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjW6UBdo_YKyhmhEaL2AAYS2hTM8VCEe6FamYTE_KsFJy0bIUFjOhg"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 87,
+       "rank_absolute": 87,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-30 03:47:55 +00:00",
+       "id": "c6b635d8-edd4-4fb6-8b53-8990d26d7e57",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "観たい番組が探しやすい",
+       "user_profile": {
+        "profile_name": "イヴママ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjV5srCeKW2fp1cxObh-813EXqlEKT6tWBkvzqKFkMrpIbeaY_Km"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 88,
+       "rank_absolute": 88,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-29 19:03:33 +00:00",
+       "id": "e1398203-61a3-4f47-a837-8392390f1300",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "ドラマなど連続再生すると字幕が前話のものも表示されてしまって困ります",
+       "user_profile": {
+        "profile_name": "Mちゃま",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUjUb4Nf8cVnqDsQDmXtfOagGfK8b4PLUVXDLX-cyZnJcJD5-0"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 89,
+       "rank_absolute": 89,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-29 04:20:44 +00:00",
+       "id": "607b5cc6-244d-449f-a857-c56e0271074e",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "広告やばすぎ。映画見ると3、4回広告が入り1つにつき2分以上です それで金を取るんじゃねー 詐欺アプリです",
+       "user_profile": {
+        "profile_name": "。やー（やー。）",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXUATGQRhUGzFNCwZsp3Eu1WCfPCyAFVVJ78Pvp9HiL7k0WH2mA"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 90,
+       "rank_absolute": 90,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-28 22:06:56 +00:00",
+       "id": "804323ca-504d-4f1f-9a02-f81a4530af58",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "たくさん見れるのがあって嬉しい。 古いものも見たい。",
+       "user_profile": {
+        "profile_name": "suzue Inami",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKF847mFs_vscptsOUn8N90VPZ7oo2Rb86kjU62sQuljBKLxg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 91,
+       "rank_absolute": 91,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-28 11:28:47 +00:00",
+       "id": "6b9afe76-41bd-4d86-9e0f-b0f39c77130c",
+       "helpful_count": 5,
+       "title": null,
+       "review_text": "画面が真っ暗で見ることができなくなっちゃった、音声と字幕だけでは解約するしかない。",
+       "user_profile": {
+        "profile_name": "ショコラ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXHLohPg707maS13UtQKhhZjTLHBfcfv9pUoK2jyMrSvbweygo8"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 92,
+       "rank_absolute": 92,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-28 10:50:22 +00:00",
+       "id": "4c08315b-564a-4833-98f4-0824d67c2040",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "色々見れて楽しみ",
+       "user_profile": {
+        "profile_name": "熊谷勝彦",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXtKZpURaaRKEiXphbp7iV5KFKa0boS5VUM-UgWjlsOlpOI_gdZ"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 93,
+       "rank_absolute": 93,
+       "position": "left",
+       "version": "3.0.478.1057",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-28 08:53:08 +00:00",
+       "id": "1bcbcf59-3cae-43e6-b674-c131375ae75e",
+       "helpful_count": 19,
+       "title": null,
+       "review_text": "字幕が2行になると二行目が表示されません。Androidは難しいのかね。■以下以前のコメント 連続再生してくれない(-_-#。12話あったりするとかなり面倒、前バージョンが永遠に連続再生してくれていたので、そっちに戻してほしいわ。アプリでやってるのかサーバ側でやってるのか知らんけど。",
+       "user_profile": {
+        "profile_name": "* Miya *",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU4kITuAGHLhUi6rkLQOcxrl-tiEKzjedo_biQD9rcOJU49Q0U"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 94,
+       "rank_absolute": 94,
+       "position": "left",
+       "version": "3.0.477.1447",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-28 02:55:16 +00:00",
+       "id": "1529b595-ffaf-4cb2-8e29-c828dc2215d5",
+       "helpful_count": 8,
+       "title": null,
+       "review_text": "字幕が小さすぎる。アプリだとサイズ変更ができない。 スマホでは使えない。仕方なくブラウザでみている。",
+       "user_profile": {
+        "profile_name": "leon3 napo",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjW7XvARkf7ujHPkhLzEbKRVmWWSG5Onwi18u5wJCqFhCSXY5DCDLg"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 95,
+       "rank_absolute": 95,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 22:02:03 +00:00",
+       "id": "7bb07518-fc56-4ca8-b738-e3f204c8b103",
+       "helpful_count": 22,
+       "title": null,
+       "review_text": "ダウンロード動画が続きから再生されなくなり毎回初めから再生されるようになった。タブレットにダウンロードした動画をオフライン視聴しているが、以前までは動画視聴を中断した場面から「続きから再生」できていたのに初めから再生されるようになった。端末再起動してもアプリを再インストールしても、オンライン視聴してもこの現象は改善されす、いちいち視聴中断したところまで手動で早送りしなければならずマジで面倒くさい、最低最悪の改悪。それとクソ長い広告動画は微塵も興味無いしとても不快なので音量OFFにして広告終わるまで別のことしてる。いい加減、視聴を邪魔する広告動画は逆効果で広告費の無駄だと気づくべき",
+       "user_profile": {
+        "profile_name": "Y H",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWsRpOc4Z_RaJGEBOf39EZBTfVEtHBEYwk9pSoDAWskZl7NddE1"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 96,
+       "rank_absolute": 96,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 15:03:44 +00:00",
+       "id": "b22525e5-b8ad-41ba-8476-7062d74767fa",
+       "helpful_count": 111,
+       "title": null,
+       "review_text": "広告が変なタイミングで入るのが気になります。テレビ放送の様に場面が変わるタイミングではなく喋っている途中で入ることがあって気が削がれます。 あと、以前は一度視聴した作品は再生の所が「もう一度観る」だったのに、最近は「続きを観る」になっていて最後まで観てなかったのかと思って再生すると最初からで、よく見たら残り時間の表示の有無で判断できそうですが、作品によっては残り0秒まで観ても「続きを見る・残り1秒」になっていて、些細なことですがパッと見たときの判断がしづらいので「もう一度観る」に戻してほしいです。 テレビで視聴しているときのNetflixみたいなエンドロールの小窓表示もやめてほしいです。",
+       "user_profile": {
+        "profile_name": "Mi Ya",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLwGNltbcpL9vDcnoa9u57TvVgkngCzRq8WApaNwgzQMsg9xQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 97,
+       "rank_absolute": 97,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 14:56:12 +00:00",
+       "id": "d361548a-d178-48c1-9609-e88d09e78ea0",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "映画もLIVEも楽しんでます",
+       "user_profile": {
+        "profile_name": "樋口陽子",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIV1ewK3cQBHnpkj_3SC6VM5O2PQ9FMII8SuA2lSGD8HOq3fQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 98,
+       "rank_absolute": 98,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 14:19:41 +00:00",
+       "id": "a23bcd31-5ec6-4f76-8bca-9aa32ff4c8ff",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "言語に関して大変無知‼️",
+       "user_profile": {
+        "profile_name": "明居眞由美",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVNC2ibxe94_duN-wckWu9Ta6dhPIuKBdfGzHnC9G2hv9Olcjep"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 99,
+       "rank_absolute": 99,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 13:04:07 +00:00",
+       "id": "9f4e975e-0fff-4a79-aa7d-8669f00b1ae0",
+       "helpful_count": 10,
+       "title": null,
+       "review_text": "ダウンロードした動画が途中再生できない",
+       "user_profile": {
+        "profile_name": "aaa",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKTyxLty23BqNRPt91z-EyGSpEEkaxlW9Sxum-S97oTpUKjAQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 100,
+       "rank_absolute": 100,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 11:45:32 +00:00",
+       "id": "28b23769-8934-4d3d-bd06-95ae268d0793",
+       "helpful_count": 7,
+       "title": null,
+       "review_text": "字幕が急に小さくなる 設定し直してもまた暫くすると小さくなってしまう。 アンインストールしインストールし直してもまた暫くすると小さくなってしまう。 正直困っています。 誰か原因、直し方教え ていただきたいです。",
+       "user_profile": {
+        "profile_name": "Sho",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJgT98SkKXKiaDbN7R3RlLVQ0DjZGNQOOTmF009kp9rK_AxHw=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 101,
+       "rank_absolute": 101,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 09:50:59 +00:00",
+       "id": "8e6172d8-743b-404d-8201-3229b27aa053",
+       "helpful_count": 14,
+       "title": null,
+       "review_text": "続きから見たいのに表示されません。以前はしていてたのですけど。スキップボタンも押しにくい。スキップしたら倍速もできなくなる。",
+       "user_profile": {
+        "profile_name": "リールリール",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIvKT_L9VSbQwtVXEjSiy5IBfKC9ka--yNnxBFV1gEdgI9EGQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 102,
+       "rank_absolute": 102,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-27 05:22:11 +00:00",
+       "id": "661ed015-386c-499c-823f-c62b3334bb11",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "おもしろい",
+       "user_profile": {
+        "profile_name": "川村茂",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocI4WoLZa7RHjqLZx2xDqWEopH7u1_HjOYz4WPleSh-cNsH8Kg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 103,
+       "rank_absolute": 103,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-26 20:59:45 +00:00",
+       "id": "ba8f32a5-0b7f-4635-9214-cc0718250fd7",
+       "helpful_count": 11,
+       "title": null,
+       "review_text": "9/25のアップデート以降、ダウンロードした作品が、1回アプリを閉じると再ダウンロードしないと観れなくなったり、WiFi環境のみのダウンロード・ストリーミングに設定しているが、WiFi環境ではない状態でもダウンロードしようとする為、モバイル通信を使用し、ダウンロード作品しか観てないが、このアプリが一番データ使用している状態です。 自分だけかと思いましたが、他の人の評価でも書かれているので、そういう訳ではなさそうです。 9/25以降、何回かアップデートされているが、一向に直りません。 早く元に戻して下さい。 ※10/10の更新でも、ダウンロード作品の不具合は全く直りませんでした。 ※ストリーミングとダウンロードはWiFi接続のみの設定になっているが、10/1〜10/26のモバイルデータの通信量が1.89GBで、アプリの中で一番使用している。 バックグラウンドでの使用は無効にしているので、ダウンロード作品を観ていても、データ通信をしているとしか考えられない。 1ヶ月前からおかしくなって、それから何回もアップデートされているが、一向に元には戻らない。",
+       "user_profile": {
+        "profile_name": "チャンピスマン",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKQp16WOiY1fDlaDhSlAPdtw1FvaV0MO3I959TyZUVs_Cgi4w=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 104,
+       "rank_absolute": 104,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-26 17:42:51 +00:00",
+       "id": "f53cf368-3b49-49dc-8f84-20b6539e0014",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "基本の価格が安いのは良いけど見たい物が少ないと感じる 特に海外ドラマなどは少なくて有ったと思ったら別料金が多いですね YouTubeなんかで面白そうな切り抜き見てアマプラで探すと殆ど無いか有料なので多少高くても 他のサブスク入る方が安定かな",
+       "user_profile": {
+        "profile_name": "浜田和則",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJ1ss4PflIgbQw39-gXhMpPJurL55pIHjh1UwWwiyWIFHGLbQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 105,
+       "rank_absolute": 105,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-26 12:57:49 +00:00",
+       "id": "0e10d01f-6796-4124-8c8a-8bec8a82a5e1",
+       "helpful_count": 9,
+       "title": null,
+       "review_text": "アップデートしてから、ダウンロードした動画の再生が毎回始めからになるようになった。これはバグ？それとも仕様になった？",
+       "user_profile": {
+        "profile_name": "ヌ・ミキタカゾンシ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjW2OfsbVp71c8ne9XNzzaSpM_3wvukogoMCrL6pA-K9V07KFyO_"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 106,
+       "rank_absolute": 106,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-26 12:30:27 +00:00",
+       "id": "475c9d9f-5636-4f70-9fe1-ce36095d7620",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "ラグい",
+       "user_profile": {
+        "profile_name": "Kazuki Yoshimura",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLFzsLwgg8l49mxw-sXLKJRGbp_TVPe8IB8QJ3eTNXRDgJ8qQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 107,
+       "rank_absolute": 107,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-26 10:03:02 +00:00",
+       "id": "bcac4ef8-f7bc-4387-b426-72653229bab7",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "広告がね〜💦",
+       "user_profile": {
+        "profile_name": "ひろっぺ51",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXq6mlRPaM5fS0fmHh3tv7XMslGdm3MAkR5VcH-EHWd-lig7O2v"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 108,
+       "rank_absolute": 108,
+       "position": "left",
+       "version": "3.0.309.6847",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-26 09:49:29 +00:00",
+       "id": "2b342b06-2dab-49a0-8068-97476f50e6d7",
+       "helpful_count": 26,
+       "title": null,
+       "review_text": "　「次に見る」のせいでアマゾンビデオは次回予告やエンディング、本編終了後の展開などの体験が著しく低下した劣化版になってしまっている。3秒後に別の作品に飛ぶな。なんで誰も指摘しない？見終わった後よくわからない別の作品に飛ばされたら見返したりできないのでかなり困るが、アマゾンにはなにか利益があるのだろう。→広告をいっぱい見せるためだった　他の人の評価を見ると厳しすぎるかもしれない…",
+       "user_profile": {
+        "profile_name": "x p",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKtVT6FOaQ8g93IlW6Rl6fCLE3CuNggC5zYjI8x5kfDHwQXr20=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 109,
+       "rank_absolute": 109,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-26 06:10:34 +00:00",
+       "id": "18c5cdf5-8f40-4e89-9312-83df4eb8f55f",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "エンディングの際に出る「次のエピソード」表示が邪魔で仕方ない。自動再生をオフにしても消えないため、画面に表示されたまま視聴することになる糞仕様。 ネトフリのほうがいいかも。",
+       "user_profile": {
+        "profile_name": "K.K",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVu-2XsIBvDTaf58A9TBKQfqjihcmGWkoTgB-iLqBegGBuM7jV3"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 110,
+       "rank_absolute": 110,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-25 23:51:28 +00:00",
+       "id": "1b6da78c-a687-43d7-a633-c53a1e3f6a7a",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "アマゾン会員なだけで安く見れるしネトxリとかより作品の数も多くて素晴らしい。できれば1.5倍速、0.75倍速あたりを実装してくれると嬉しい←これから5年たち広告が多く長くなり実質見れたものではなくなったな。ま高くなるよりはいいのかな",
+       "user_profile": {
+        "profile_name": "空条承太郎",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVdAt6qqwH-_jSH6V1-rxRqJnvvHYMmstatcHDXQzxcZo2vodweZw"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 111,
+       "rank_absolute": 111,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-25 23:11:43 +00:00",
+       "id": "5273ee0a-d794-4771-a8dd-ffe1a6892029",
+       "helpful_count": 44,
+       "title": null,
+       "review_text": "前よりはましになりました。 ですがプライム加入者に広告を見せるのは少しおかしいかなと思います。他の方法を考えてほしいです。また、ダウンロード作品が途中から見れない仕様も直してほしいです",
+       "user_profile": {
+        "profile_name": "天使と悪魔",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWunX6nuHRwaS2lcJ23FJODLpgy3hBFjqFKbkWc5Upk4IIyqKOn"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 112,
+       "rank_absolute": 112,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-25 15:22:28 +00:00",
+       "id": "14645013-5201-46eb-96a7-723015f117c2",
+       "helpful_count": 14,
+       "title": null,
+       "review_text": "クレカでしか広告フリー支払いできない 携帯決済でもできるようにしてほしい",
+       "user_profile": {
+        "profile_name": "ヒロビン",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU2_nzBVGfON5zwAvZhbmVuDkimm_UC5XuOou2NSjyhnAP-KT4"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 113,
+       "rank_absolute": 113,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-25 10:17:14 +00:00",
+       "id": "3ffd98c4-6691-4be4-bf6e-f3278352932d",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "ほとんどU-NEXTの後追いです。 たまに限定が出るだけ。",
+       "user_profile": {
+        "profile_name": "K S",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLaL8iOIfZ-17c6mGO5kTSn8N-1eG4Rd9RpEBa2mkIuKJ5emQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 114,
+       "rank_absolute": 114,
+       "position": "left",
+       "version": "3.0.477.1347",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-25 03:30:12 +00:00",
+       "id": "a1784dbe-59c9-4ca8-b5a3-e95dc38c085d",
+       "helpful_count": 21,
+       "title": null,
+       "review_text": "広告が邪魔でしかない あと更新が多すぎるわ アップデートも不具合ばかりだし　途中まで見ても記録されず次また最初から開始って・・ もう少しマトモな更新できないものか・・",
+       "user_profile": {
+        "profile_name": "Googleユーザー",
+        "profile_image_url": "https://play-lh.googleusercontent.com/EGemoI2NTXmTsBVtJqk8jxF9rh8ApRWfsIMQSt2uE4OcpQqbFu7f7NbTK05lx80nuSijCz7sc3a277R67g"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 115,
+       "rank_absolute": 115,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-24 20:29:29 +00:00",
+       "id": "4132f97f-24c0-45d2-a0cd-acb19ccd83e0",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "日本語吹替を有料にしてるから字幕版見たら日本語字幕なし 使えなさすぎる",
+       "user_profile": {
+        "profile_name": "健斗",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVzuQ50I0LgXvo13LrVToHmlc7oJ-kpv6MRUd_yDJKyghHDgD4"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 116,
+       "rank_absolute": 116,
+       "position": "left",
+       "version": "3.0.407.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-24 19:28:05 +00:00",
+       "id": "5ea9eff9-497b-4ac4-8446-8b6b48edad3f",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "起動が、アプリ重すぎてできないことがよくある",
+       "user_profile": {
+        "profile_name": "田中のりお",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIiBYYSFAEIvOSSb-Vou6UsMISX6pdFqn2zwkQfIRLuoxXHZg=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 117,
+       "rank_absolute": 117,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-24 16:22:35 +00:00",
+       "id": "b020f95f-c8dc-4357-b71d-eb8f09f4160e",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "客舐めた商売しないで欲しい",
+       "user_profile": {
+        "profile_name": "あさひ。",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKvyi18jJOhy8IVq3T0KWPLhxr8DRZbPQBXBnyHvOKxr8zhoA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 118,
+       "rank_absolute": 118,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-24 10:48:24 +00:00",
+       "id": "6ac79146-5dbb-4285-9e6a-037b86837e43",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "倍速機能無くなってるよ",
+       "user_profile": {
+        "profile_name": "はやと",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXOGqq9Uk9dDrq93tio1e0fAapuW73toNP2kmi_433fgVOxR4l9Zw"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 119,
+       "rank_absolute": 119,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-24 08:25:07 +00:00",
+       "id": "969e2800-388a-43cd-a9ba-58f1d8e6fa82",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "とても良い",
+       "user_profile": {
+        "profile_name": "佐久間光",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocL8Ab98RMRkwmYMRNFCYupB-LsA8r1FpXFv43NF-9TXOIbJiA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 120,
+       "rank_absolute": 120,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-24 05:02:06 +00:00",
+       "id": "d5d79b9f-a472-4964-8e26-4d0f51e2f717",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "アプデ後、さらに告知が多くなった。しかもどれも長い。",
+       "user_profile": {
+        "profile_name": "まりもまりも",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLRrLaLHfV8V_VsUYiBmP-8ff_GFvi4VDsAZf17YFtImQO6_A=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 121,
+       "rank_absolute": 121,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-24 03:07:23 +00:00",
+       "id": "34899a68-bc19-41ea-aec6-25c805c47adb",
+       "helpful_count": 21,
+       "title": null,
+       "review_text": "30秒位なら許せるが、それ以上の広告を使うなら、送料無料だけのプランを300円位で出してくれ。広告が長過るだけじゃなく、一作品に何度も出すなら利用者にプランの選択をさせろよ。TVCMで使ってる不快なブサイク共もなんとかしてくれ、嫌なら観ないができないから。",
+       "user_profile": {
+        "profile_name": "googleユーザー",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocK-F8rRnLjrWfUuLeERMjpj3NbuESKhr_1ETSmhW6Oy6BZ5_g=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 122,
+       "rank_absolute": 122,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 18:04:12 +00:00",
+       "id": "863450bd-7f0d-442a-8067-5738c98d7f50",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "重い なぜ倍速無くした",
+       "user_profile": {
+        "profile_name": "朱染亞愛",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocL7PQDLTBh8_eIl8vnHzyg8ljYYqYkXI_ejM_oGezvS_XT1YA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 123,
+       "rank_absolute": 123,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 15:58:55 +00:00",
+       "id": "a6c2a22f-e720-4a2a-bd77-b7c324bdd5aa",
+       "helpful_count": 4,
+       "title": null,
+       "review_text": "途中から課金になり見れなくなるという詐欺まがい腹が立つ 昨日まで月額フリーだったのに追加課金とかアホらしいわ ネタバレ見るからもういいですわ 因果応報な時代ですよね",
+       "user_profile": {
+        "profile_name": "黒澤零",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocJIDw3qnlIonKPnx9YkboYG8GFxii23zcO8zjPw-_rvb3OyOw=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 124,
+       "rank_absolute": 124,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 13:39:40 +00:00",
+       "id": "833e3d1e-935b-4199-ad78-a8b88dad1f77",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "cmが不快なので、他のサブスクにします。",
+       "user_profile": {
+        "profile_name": "tkt",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIcn-QnWyYkqGb-hKpty4KabGip_3KPcU4jfjWaH-Lw8d6sNw=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 125,
+       "rank_absolute": 125,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 13:20:17 +00:00",
+       "id": "6b9749b7-4649-41d8-960b-180536e4a4d4",
+       "helpful_count": 17,
+       "title": null,
+       "review_text": "続き再生しない さっさと直せ 金払ってんのにCMを入れる 金の亡者の運営",
+       "user_profile": {
+        "profile_name": "座間三井",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWzNlD-SZ7e8HBPbKLcNVGAyKNGtUvXok0LXjbeBQfGaOzKZamm"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 126,
+       "rank_absolute": 126,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 12:22:53 +00:00",
+       "id": "691bb8ea-1771-405a-8286-36e4c0ae8a7a",
+       "helpful_count": 5,
+       "title": null,
+       "review_text": "ダウンロードしたビデオは途中まで見た後、続きから視聴出来ない",
+       "user_profile": {
+        "profile_name": "ちえちゃん",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocLND4F1KIUM8PV0GVBukrdG9CzkzI-L8qBMR_bMsiNFMua96Q=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 127,
+       "rank_absolute": 127,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 07:25:46 +00:00",
+       "id": "24862239-b6ea-43c7-ac42-b83fb310eda3",
+       "helpful_count": 18,
+       "title": null,
+       "review_text": "最近になって、動画を途中まで視聴したときの挙動がおかしい。以前は、ちゃんとどこまで見たかを記憶していたのだが、最近は覚えておらず自分で探す羽目になっている。",
+       "user_profile": {
+        "profile_name": "H Sa",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUblTkM83vczZ2rZzAiRwEpPveGsBpBiQrctfc6BnwF3XxM9YxXyg"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 128,
+       "rank_absolute": 128,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 05:17:32 +00:00",
+       "id": "b5908239-ed3e-43eb-b00d-811688bc4753",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "アプリはいいんだけど、音質が少し悪い気がする。使ってるイヤホンと相性が悪いのかもだけど。特に高音質が悪い",
+       "user_profile": {
+        "profile_name": "夕神楽",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUIPcdJkSlgqok5CPc4jzg0NFpeus5z_j_g4IjIWWyssVrjElRX"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 129,
+       "rank_absolute": 129,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-23 03:19:25 +00:00",
+       "id": "bf56b33c-9da1-4ba0-9ac6-e989e691a278",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "買った後に勝手にお届け日を後ろ倒しにするのやめろ。マジで。 届くのにそんなにかかるなら買わねーよ。",
+       "user_profile": {
+        "profile_name": "Hiroki Wada",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUsvrLqs4qnE8WwpygVGcV2EwF7qm-Wf-xXfcORz6DlzSFjrX4"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 130,
+       "rank_absolute": 130,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-22 22:32:26 +00:00",
+       "id": "3a54e450-fe65-4df4-8faf-73575ad5da8c",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "いいね。",
+       "user_profile": {
+        "profile_name": "銘苅朝也",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIJLXgNlWjAhizUlxoEX4gzEX4dQLGG5N2awYdJdidykwNruQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 131,
+       "rank_absolute": 131,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-22 08:34:08 +00:00",
+       "id": "d8410d69-3c59-4a46-b851-ff9854d19637",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "アニメをよく視聴すらが、作品によって「イントロをスキップ」の表示が映像上に表示され続けて映像全体が観られない時があるから鬱陶しい。エンディング部分が再生されると自動で勝手に次回にスキップするからエンディング後のアニメーションが観られない。スキップしないで1話全部を視聴すると次回に移行しないから不便だ。そのくせ最終話を見ると問答無用で別作品を自動で再生させるから意味が解らない。 視聴出来なかった作品を見られらのは良いが、機能が不便すぎる。 他のサブスクを利用したことが無いから別サブスクもこんなモノなのかと気になる。",
+       "user_profile": {
+        "profile_name": "大多広辞",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjV4a1rw1e9LeWPTiw0_hO8UToB8kos_d4c6rQUAwV8dVatxoGw"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 132,
+       "rank_absolute": 132,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-22 07:55:33 +00:00",
+       "id": "2f3c0127-2027-42fc-bc2a-e7b7ebe070ca",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "仕方ないとは思うのですが、PR-CM が多すぎるので、他のサブスクの選択のほうが良いのかも？…？…？",
+       "user_profile": {
+        "profile_name": "K I",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocIQvgPYW9SVYqObBEHpDJPyxC-IKFjVCx5DjKg0sqETivd5zQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 133,
+       "rank_absolute": 133,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-21 14:33:29 +00:00",
+       "id": "acadec7f-332a-4969-b6bb-6957d5372265",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "1期と2期のサムネが同じになっていてわかりません直してください",
+       "user_profile": {
+        "profile_name": "大杉直美",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU5Sn7wh6iARnj1_ix-cY82DIDyF1FKQrXpD9MBr5F6at0Ox_bI4Q"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 134,
+       "rank_absolute": 134,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-21 12:05:44 +00:00",
+       "id": "c01daace-54f6-4216-8068-ab09078239fe",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "「次のエピソードを自動再生」をONにすると最後まで再生せずに次のエピソードになる 最新版では途中で終ると次に再生するとき初めからになってしまう",
+       "user_profile": {
+        "profile_name": "浜野真一",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKvLPrkwqiX57ftS8MXIHT-k2bU_7GjtpDRvOFW116mCgc3rQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 135,
+       "rank_absolute": 135,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 5,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-21 07:58:13 +00:00",
+       "id": "b3a9a085-ae13-4628-9328-219aa9e21a12",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "毎回つかせてもらってます。たまにエラーもでますが普通に使えます。指輪物語が好きで登録してますが、他にも新作映画（ゴジラ他）も見ています。 ドラマも面白いです😊",
+       "user_profile": {
+        "profile_name": "Tasa Tomo",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjWRv7pes6HAlB9xM2GIhG8jMgdI9iNugNXb1EmPDYOF2BHQwcj3"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 136,
+       "rank_absolute": 136,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-21 00:02:21 +00:00",
+       "id": "2d19acb9-3ee9-4cb6-b3a1-825957802260",
+       "helpful_count": 1,
+       "title": null,
+       "review_text": "スパイダー・ノワールを続きから視聴しようとするとほぼ毎回最初からの再生になるしその度に一分前後の広告を観ることになる。 作品自体は良いのに残念",
+       "user_profile": {
+        "profile_name": "クリスピーチキン",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVHvM1DjVoHmkIo3tDvZENnvlkcfqYTxoPLrucv4JieK7NShOY"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 137,
+       "rank_absolute": 137,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-20 20:24:17 +00:00",
+       "id": "c615ced0-1585-4413-83dc-212cde418dbc",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "スーパーマンが５秒に１回くらいでフリーズして、非常に見づらいんですけど💢",
+       "user_profile": {
+        "profile_name": "ジュン",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjU9h1ou3FY_U_Lr8bWEBDXi2eLP4_evnHpmDRySBxxvDjeTeVAb"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 138,
+       "rank_absolute": 138,
+       "position": "left",
+       "version": "3.0.477.1147",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-20 15:25:34 +00:00",
+       "id": "8ef0f009-475b-4471-89a1-a6ab1f748c75",
+       "helpful_count": 40,
+       "title": null,
+       "review_text": "10/17のアップデート後から前回の場所から再生出来ない",
+       "user_profile": {
+        "profile_name": "Googleユーザー",
+        "profile_image_url": "https://play-lh.googleusercontent.com/EGemoI2NTXmTsBVtJqk8jxF9rh8ApRWfsIMQSt2uE4OcpQqbFu7f7NbTK05lx80nuSijCz7sc3a277R67g"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 139,
+       "rank_absolute": 139,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-20 14:59:56 +00:00",
+       "id": "e36af278-a514-47ff-833f-79808fb1abd9",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "アニメの画像がブレてる 画面が一瞬暗くなるのが何度も起こる 字幕が小さすぎになってる 途中のコマーシャルの入れ方がおかしい 前が星5だとしたら今が星1.5 とにかくあやしい・・・",
+       "user_profile": {
+        "profile_name": "雑草",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKCumcT2UoNKp4xJ_l7dXpIzIVu86bOpkTisTInYLDhPIs6jw=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 140,
+       "rank_absolute": 140,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-20 12:46:27 +00:00",
+       "id": "eb086287-a3c3-41e4-acdb-f14f804a69a7",
+       "helpful_count": 5,
+       "title": null,
+       "review_text": "急に字幕が小さくなりました。 改善お願いします。",
+       "user_profile": {
+        "profile_name": "アキラ先輩",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKnJ3kT5fbCrEZFiXdiGBquCO-pXnW2sPbDbTyBJht0lS-6=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 141,
+       "rank_absolute": 141,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-20 04:59:06 +00:00",
+       "id": "ca4142f5-afc8-49f8-9687-8594dc743fe3",
+       "helpful_count": 4,
+       "title": null,
+       "review_text": "追課金しなければ扱いが酷すぎる。映画の途中のCMだけは勘弁してくれ。",
+       "user_profile": {
+        "profile_name": "K T",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXriTYPgm3S7bHUlKz9NXM9Pfoj6zY6X8u3sBlZzECBuNSjwuQ"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 142,
+       "rank_absolute": 142,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-19 19:08:12 +00:00",
+       "id": "0dff6f3b-24af-4698-bdfc-3a851cfc5215",
+       "helpful_count": 6,
+       "title": null,
+       "review_text": "Androidスマホで観てるのですが最近、字幕が勝手に小さくなります。 アンインストールすれば直りますが、翌日また小さく… いちいちアンインストールするのめんどう！アプデで直るかな？",
+       "user_profile": {
+        "profile_name": "おにらっこ",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVWzscxJxi7M7EC9QLrc4arnftGMQz32Te_Sw4KBxNLNh9T0Xfe"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 143,
+       "rank_absolute": 143,
+       "position": "left",
+       "version": null,
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-18 23:57:20 +00:00",
+       "id": "11147a17-e06e-437d-b709-914c8d5796d8",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "音声しか流れなくなった",
+       "user_profile": {
+        "profile_name": "JP rara",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKOgCv_Qmku0oGt71fPXWrOGZ5PDNV--5ozqaAoTvrBGeVNLQ=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 144,
+       "rank_absolute": 144,
+       "position": "left",
+       "version": "3.0.474.2247",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 4,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-18 14:23:20 +00:00",
+       "id": "916e70e2-9c84-40d7-924b-8979198114fc",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "CM多すぎ",
+       "user_profile": {
+        "profile_name": "ナパえもん",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjXh6erCPd2_IcLfFlhoZL-Zt4PwX4yX2FlpE2S4LYqOlY18gNEZ"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 145,
+       "rank_absolute": 145,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-18 12:10:59 +00:00",
+       "id": "7999c703-4296-48ee-97f2-a3f0c0d1d749",
+       "helpful_count": 4,
+       "title": null,
+       "review_text": "広告が多い、宣伝時間が長い",
+       "user_profile": {
+        "profile_name": "Hiro Nori",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKyOibzQT3V7UlPFeAkX3XcR2CcOw9swpky74BbJ64u-8RXUA=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 146,
+       "rank_absolute": 146,
+       "position": "left",
+       "version": "3.0.465.1747",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 3,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-18 07:56:12 +00:00",
+       "id": "d8e823d3-6891-4202-9a3e-46414074b431",
+       "helpful_count": null,
+       "title": null,
+       "review_text": "視聴の仕方についてのメールとやらが、全然届かない。",
+       "user_profile": {
+        "profile_name": "麗友理",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjV4iJKtyWLQ1F1SEtqSk8eKpiwOxuc9iNAAgSZtkeZHLgympGs"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 147,
+       "rank_absolute": 147,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-18 04:58:27 +00:00",
+       "id": "4d9c563d-a320-4cc9-b6ae-91fa6c8367c9",
+       "helpful_count": 20,
+       "title": null,
+       "review_text": "まだストーリー終わって無いのに次のエピソードって枠が邪魔(笑)",
+       "user_profile": {
+        "profile_name": "かちゅ（かちゅ）",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjUcHR600qMuDWAny0fhI5j6LGVVr604vbBRO17shx-wQB9IP_eN"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 148,
+       "rank_absolute": 148,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-18 00:19:10 +00:00",
+       "id": "df6d4b8d-aff0-4f6d-8ffc-4d356c3360cf",
+       "helpful_count": 5,
+       "title": null,
+       "review_text": "最近まで問題なく観れていた映画の字幕選択肢から日本語が消えるというのが増えてきた。購入作品なので詐欺にあった気持ちです。1本や2本じゃない。",
+       "user_profile": {
+        "profile_name": "chi",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a/ACg8ocKjKs-H62tavcV2Vrlw7Dx49cPxkAT224UQmHvjl3sIs5XUAw=mo"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 149,
+       "rank_absolute": 149,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 2,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-17 21:15:53 +00:00",
+       "id": "ad6d39dc-b94f-46bf-abc6-d5970e2c7691",
+       "helpful_count": 3,
+       "title": null,
+       "review_text": "アマプラ契約していれば使える点はありがたい。 ただ、追加でサブスク契約しないと見られない動画を新着としてホーム画面に持ってくるため非常に分かりにくい。 右下の小さなマークが何なのかを確認しながら、自分の契約で見られる新着動画なのかを判断する必要がある。 新しい動画が出たのかと思ってよく見ずに開くと、追加契約が必要な場合が多く、使い勝手の悪さを感じる。 元のコストが安いため、CMを流すようになったのは仕方ないかなと理解できるが その上まだ追加課金させることを前提にするようなUIには辟易する。 また、動画も正常に再生されないことが結構ある。 そもそもの動画再生アプリとして完成度が低い。 アマプラに入ってればおまけで使える、ということにのみ価値があるサービスだと思う。 もし仮にこれが個別サービスだとしたら、このために別で金を払おうとは思えない。 その価値はない。 まぁ、所詮はアマプラのおまけだからね。と割り切る必要がある。",
+       "user_profile": {
+        "profile_name": "ad iem",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjX11xCW00rwhoiVRCUfXelRvPA0byHKn_EHD4WX_ksusOVGow"
+       },
+       "responses": null
+      },
+      {
+       "type": "google_play_reviews_search",
+       "rank_group": 150,
+       "rank_absolute": 150,
+       "position": "left",
+       "version": "3.0.476.1047",
+       "rating": {
+        "rating_type": "Max5",
+        "value": 1,
+        "votes_count": null,
+        "rating_max": 5
+       },
+       "timestamp": "2026-10-17 21:10:17 +00:00",
+       "id": "1fef189c-d56f-45df-82d2-3899b018a4c2",
+       "helpful_count": 2,
+       "title": null,
+       "review_text": "ジェイソン・ステイサム主演のシェルターをレンタル視聴して字幕で視聴。途中から字幕が遅れて表示される不具合。んでしばらくしたら直って、また別場面で今度は字幕が早く表示され映像だけが流れる不具合。他の作品は今まで不具合なかったが、この作品だけ不具合なる！どーにかしろ！",
+       "user_profile": {
+        "profile_name": "遠藤聖奈",
+        "profile_image_url": "https://play-lh.googleusercontent.com/a-/ALV-UjVoZ9cNJV_iKaVgHRfcE4B-sDJkvey9pcrez8etqtsug5C95Rnjtg"
+       },
+       "responses": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
