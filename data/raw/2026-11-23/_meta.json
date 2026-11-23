@@ -1,0 +1,11 @@
+{
+ "date": "2026-11-23",
+ "spent": {
+  "usd": 0.4831,
+  "calls": 55
+ },
+ "errors": [
+  "app_data/apple/app_info get 11230303-1009-0419-0000-c95c58cda889: 40102 No Search Results.",
+  "app_data/apple/app_reviews get 11230303-1009-0425-0000-645021c3c7bc: 40102 No Search Results."
+ ]
+}
