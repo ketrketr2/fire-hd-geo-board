@@ -1,0 +1,12 @@
+{
+ "date": "2026-11-30",
+ "spent": {
+  "usd": 0.472,
+  "calls": 54
+ },
+ "errors": [
+  "trends:self_queries: RuntimeError: HTTP 500 {\"version\":\"0.1.20261117\",\"status_code\":20000,\"status_message\":\"Ok.\",\"time\":\"0 sec.\",\"cost\":0,\"tasks_count\":1,\"tasks_error\":1,\"tasks\":[{\"id\":\"11300338-1009-0173-0000-490bb25e3dd5\",\"status_code\":50401,\"status_message\":\"Internal Error - Timeout.\",\"time\":\"0 s",
+  "app_data/apple/app_info get 11300341-1009-0419-0000-d695df96d627: 40102 No Search Results.",
+  "app_data/apple/app_reviews get 11300341-1009-0425-0000-579fb8507b2b: 40102 No Search Results."
+ ]
+}
