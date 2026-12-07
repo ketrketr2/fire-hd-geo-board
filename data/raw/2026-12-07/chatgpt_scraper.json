@@ -1,0 +1,2662 @@
+{
+ "t001": {
+  "text": "テレビでYouTubeやNetflixを見るにはどうすればいいですか？",
+  "result": [
+   {
+    "keyword": "テレビでYouTubeやNetflixを見るにはどうすればいいですか？",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7YouTube%E3%82%84Netflix%E3%82%92%E8%A6%8B%E3%82%8B%E3%81%AB%E3%81%AF%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F",
+    "datetime": "2026-12-07 03:40:46 +00:00",
+    "markdown": "テレビでYouTubeやNetflixを見る方法はいくつかあります。今お使いのテレビによって、一番簡単な方法が違います。\n\n## テレビで見る主な4つの方法\n\n![ProCaster 32tm Smart LED TV 32SL900H (Android) HDR10 - 1585 DKK](https://images.openai.com/static-rsc-4/SOHxGtRzX13q7o_h0rgfaQxquiVrPQd13fk0x677NQ2BuycGOa4Vp7_HpmNIQwwiCrHGQA2xK3w0mH2wvfwwdeGsT_sdi3HerGIg6rUvQwAWzpt8p3b4a1zC438LzMM_4MX56EYJo4Tz76sZ9pa35kIdvGZupLEVjkDjwVvSa69N8bNZHhZPaMn8DcggszSO?purpose=fullsize)\n\n**① スマートテレビを使う**\n\nテレビにYouTubeやNetflixのアプリが入っていれば、そのまま見られます。リモコンのホームボタンからアプリを選びます。\n\n(一番簡単)\n\n---\n\n![How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor](https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize)\n\n**② Fire TV Stickを使う**\n\nテレビのHDMI端子に挿してWi-Fiにつなげば、YouTubeやNetflixが見られます。\n\n---\n\n![Google Chromecast 4K with Google TV White](https://images.openai.com/static-rsc-4/xACqAwluFXCAdshHqM08nQSuX16rV621aHOEbmMw12jTJC2hbvmNOanaVG7OGvaNvDS2LV53zDNtceMsUjHPdHXAPu4EEhQzlzRWX-rNeXcInjmz1xhOx-bWKsv9leKsyDYBPTSSRn4LcKnG4XuSK_3ariQYWBUPMn8Qjyyb4fBNrN41eEVe-72H3nV4Gc_S?purpose=fullsize)\n\n**③ Google TVなどの機器を使う**\n\nテレビに接続するだけで、動画配信サービスを楽しめます。\n\n---\n\n![Laptop mit Fernseher verbinden | Schritt-für-Schritt-Anleitung  – ACEMAGIC EU](https://images.openai.com/static-rsc-4/uqChqvGd4LNFKuELm2u0O2GbjPoocc_esTWtdHF2uEyVi4cAM-XofuAMRBPGW-sLr_ROMf6kRbm5EWjAjWkE22No5uACJWNgEXl8zkDRmaT3-xDnDRsyE7RDIb3FX027KOAeEUqzJ6sHvkJ-ZldSO51X3UNiUfQ1-8TwbbQsTUVGwuZ_Y-JcEW9OpEPLhSG9?purpose=fullsize)\n\n**④ パソコンをテレビにつなぐ**\n\nHDMIケーブルで接続すれば、パソコンの画面をテレビに映せます。\n\n## まず2つ教えてください\n\n**① お使いのテレビのメーカーはどこですか？**\n\n---\n\n**② テレビは何年くらい前に購入しましたか？**\n\n---\n\n**③ ご自宅にWi-Fi（無線インターネット）はありますか？**\n\nある\n\nない\n\nわからない\n\n[回答する]\n\n教えていただければ、**なるべくお金をかけずに、テレビでYouTubeとNetflixを見る方法**をわかりやすく順番に説明します。",
+    "search_results": null,
+    "sources": null,
+    "fan_out_queries": null,
+    "brand_entities": null,
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_images"
+    ],
+    "items_count": 9,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "テレビでYouTubeやNetflixを見る方法はいくつかあります。今お使いのテレビによって、一番簡単な方法が違います。\n\n## テレビで見る主な4つの方法\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "markdown": "![ProCaster 32tm Smart LED TV 32SL900H (Android) HDR10 - 1585 DKK](https://images.openai.com/static-rsc-4/SOHxGtRzX13q7o_h0rgfaQxquiVrPQd13fk0x677NQ2BuycGOa4Vp7_HpmNIQwwiCrHGQA2xK3w0mH2wvfwwdeGsT_sdi3HerGIg6rUvQwAWzpt8p3b4a1zC438LzMM_4MX56EYJo4Tz76sZ9pa35kIdvGZupLEVjkDjwVvSa69N8bNZHhZPaMn8DcggszSO?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.avxperten.dk/tv/procaster-32tm-smart-led-tv-32sl900h-android-hdr10.asp",
+        "alt": "ProCaster 32tm Smart LED TV 32SL900H (Android) HDR10 - 1585 DKK",
+        "image_url": "https://images.openai.com/static-rsc-4/SOHxGtRzX13q7o_h0rgfaQxquiVrPQd13fk0x677NQ2BuycGOa4Vp7_HpmNIQwwiCrHGQA2xK3w0mH2wvfwwdeGsT_sdi3HerGIg6rUvQwAWzpt8p3b4a1zC438LzMM_4MX56EYJo4Tz76sZ9pa35kIdvGZupLEVjkDjwVvSa69N8bNZHhZPaMn8DcggszSO?purpose=fullsize",
+        "markdown": "![ProCaster 32tm Smart LED TV 32SL900H (Android) HDR10 - 1585 DKK](https://images.openai.com/static-rsc-4/SOHxGtRzX13q7o_h0rgfaQxquiVrPQd13fk0x677NQ2BuycGOa4Vp7_HpmNIQwwiCrHGQA2xK3w0mH2wvfwwdeGsT_sdi3HerGIg6rUvQwAWzpt8p3b4a1zC438LzMM_4MX56EYJo4Tz76sZ9pa35kIdvGZupLEVjkDjwVvSa69N8bNZHhZPaMn8DcggszSO?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n\n**① スマートテレビを使う**\n\nテレビにYouTubeやNetflixのアプリが入っていれば、そのまま見られます。リモコンのホームボタンからアプリを選びます。\n\n(一番簡単)\n\n---\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 2,
+      "rank_absolute": 4,
+      "markdown": "![How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor](https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.techadvisor.com/article/730575/how-to-use-an-amazon-fire-tv-stick.html",
+        "alt": "How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor",
+        "image_url": "https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize",
+        "markdown": "![How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor](https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\n\n**② Fire TV Stickを使う**\n\nテレビのHDMI端子に挿してWi-Fiにつなげば、YouTubeやNetflixが見られます。\n\n---\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 3,
+      "rank_absolute": 6,
+      "markdown": "![Google Chromecast 4K with Google TV White](https://images.openai.com/static-rsc-4/xACqAwluFXCAdshHqM08nQSuX16rV621aHOEbmMw12jTJC2hbvmNOanaVG7OGvaNvDS2LV53zDNtceMsUjHPdHXAPu4EEhQzlzRWX-rNeXcInjmz1xhOx-bWKsv9leKsyDYBPTSSRn4LcKnG4XuSK_3ariQYWBUPMn8Qjyyb4fBNrN41eEVe-72H3nV4Gc_S?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.websupplies.gr/google-chromecast-4k-with-google-tv-white",
+        "alt": "Google Chromecast 4K with Google TV White",
+        "image_url": "https://images.openai.com/static-rsc-4/xACqAwluFXCAdshHqM08nQSuX16rV621aHOEbmMw12jTJC2hbvmNOanaVG7OGvaNvDS2LV53zDNtceMsUjHPdHXAPu4EEhQzlzRWX-rNeXcInjmz1xhOx-bWKsv9leKsyDYBPTSSRn4LcKnG4XuSK_3ariQYWBUPMn8Qjyyb4fBNrN41eEVe-72H3nV4Gc_S?purpose=fullsize",
+        "markdown": "![Google Chromecast 4K with Google TV White](https://images.openai.com/static-rsc-4/xACqAwluFXCAdshHqM08nQSuX16rV621aHOEbmMw12jTJC2hbvmNOanaVG7OGvaNvDS2LV53zDNtceMsUjHPdHXAPu4EEhQzlzRWX-rNeXcInjmz1xhOx-bWKsv9leKsyDYBPTSSRn4LcKnG4XuSK_3ariQYWBUPMn8Qjyyb4fBNrN41eEVe-72H3nV4Gc_S?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 4,
+      "rank_absolute": 7,
+      "markdown": "\n\n**③ Google TVなどの機器を使う**\n\nテレビに接続するだけで、動画配信サービスを楽しめます。\n\n---\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 4,
+      "rank_absolute": 8,
+      "markdown": "![Laptop mit Fernseher verbinden | Schritt-für-Schritt-Anleitung  – ACEMAGIC EU](https://images.openai.com/static-rsc-4/uqChqvGd4LNFKuELm2u0O2GbjPoocc_esTWtdHF2uEyVi4cAM-XofuAMRBPGW-sLr_ROMf6kRbm5EWjAjWkE22No5uACJWNgEXl8zkDRmaT3-xDnDRsyE7RDIb3FX027KOAeEUqzJ6sHvkJ-ZldSO51X3UNiUfQ1-8TwbbQsTUVGwuZ_Y-JcEW9OpEPLhSG9?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://acemagic.eu/blogs/tutorials-und-tipps/how-to-connect-laptop-to-tv",
+        "alt": "Laptop mit Fernseher verbinden | Schritt-für-Schritt-Anleitung  – ACEMAGIC EU",
+        "image_url": "https://images.openai.com/static-rsc-4/uqChqvGd4LNFKuELm2u0O2GbjPoocc_esTWtdHF2uEyVi4cAM-XofuAMRBPGW-sLr_ROMf6kRbm5EWjAjWkE22No5uACJWNgEXl8zkDRmaT3-xDnDRsyE7RDIb3FX027KOAeEUqzJ6sHvkJ-ZldSO51X3UNiUfQ1-8TwbbQsTUVGwuZ_Y-JcEW9OpEPLhSG9?purpose=fullsize",
+        "markdown": "![Laptop mit Fernseher verbinden | Schritt-für-Schritt-Anleitung  – ACEMAGIC EU](https://images.openai.com/static-rsc-4/uqChqvGd4LNFKuELm2u0O2GbjPoocc_esTWtdHF2uEyVi4cAM-XofuAMRBPGW-sLr_ROMf6kRbm5EWjAjWkE22No5uACJWNgEXl8zkDRmaT3-xDnDRsyE7RDIb3FX027KOAeEUqzJ6sHvkJ-ZldSO51X3UNiUfQ1-8TwbbQsTUVGwuZ_Y-JcEW9OpEPLhSG9?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 5,
+      "rank_absolute": 9,
+      "markdown": "\n\n**④ パソコンをテレビにつなぐ**\n\nHDMIケーブルで接続すれば、パソコンの画面をテレビに映せます。\n\n## まず2つ教えてください\n\n**① お使いのテレビのメーカーはどこですか？**\n\n---\n\n**② テレビは何年くらい前に購入しましたか？**\n\n---\n\n**③ ご自宅にWi-Fi（無線インターネット）はありますか？**\n\nある\n\nない\n\nわからない\n\n[回答する]\n\n教えていただければ、**なるべくお金をかけずに、テレビでYouTubeとNetflixを見る方法**をわかりやすく順番に説明します。",
+      "sources": null,
+      "brand_entities": null
+     }
+    ]
+   }
+  ],
+  "error": null
+ },
+ "t002": {
+  "text": "テレビのHDMIに挿すストリーミング端末のおすすめを教えてください",
+  "result": [
+   {
+    "keyword": "テレビのHDMIに挿すストリーミング端末のおすすめを教えてください",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=%E3%83%86%E3%83%AC%E3%83%93%E3%81%AEHDMI%E3%81%AB%E6%8C%BF%E3%81%99%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E7%AB%AF%E6%9C%AB%E3%81%AE%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "datetime": "2026-12-07 03:41:05 +00:00",
+    "markdown": "テレビのHDMI端子に挿して、Netflix・YouTube・Amazon Prime Video・TVer・Disney+などを見るなら、**AmazonのFire TV Stickシリーズが最もおすすめです。**\n\n2026年12月現在の製品を中心に、用途別におすすめを紹介します。\n\n## おすすめストリーミング端末 4選\n\n\n\n(総合おすすめ)\n\n**Fire TV Stick 4K Plus**\n\n# ￥6,980\n\nソフマップ・ドットコム + その他・評価 4.8/5（260件）\n\n- 4K対応\n- 動画配信サービスが充実\n- 性能と価格のバランスが良い\n\n---\n\n\n\n**Fire TV Stick 4K Select**\n\n# ￥4,980\n\nソフマップ・ドットコム + その他・評価 4.7/5（1522件）\n\n- 4K対応\n- 価格を抑えたい人向け\n- 基本的な動画視聴に十分\n\n---\n\n\n\n**Fire TV Stick 4K Max 第2世代**\n\n# ￥8,980\n\nソフマップ・ドットコム + その他・評価 4.8/5（481件）\n\n- Wi-Fi 6E対応\n- ストレージ16GB\n- 動作の快適さを重視する人向け\n\n---\n\n\n\n**Fire TV Stick HD**\n\n# ￥3,980\n\nソフマップ・ドットコム + その他・評価 4.6/5（629件）\n\n- フルHD（1080p）対応\n- 価格が安い\n- 4Kテレビでなければ十分\n\n## どれを選ぶべき？\n\n| 使い方 | おすすめ |\n|--------|--------|\n| 普通に動画を楽しみたい | 4K Select |\n| 4K画質・快適さ重視 | 4K Plus |\n| 高性能・容量重視 | 4K Max |\n| 安さ重視 | HD |\n\n\nなお、Googleのサービスやスマホからのキャストを重視するなら、Google TV Streamer (4K) も候補です。Apple製品との連携を重視するなら Apple TV 4K もあります。\n\n## もう少し条件を教えてください\n\nテレビに合った機種を絞り込みたいので、1つ教えてください。\n\n**お使いのテレビは4K対応ですか？**\n\n**① テレビの画質**\n\n4K対応テレビ\n\nフルHD（2K）テレビ\n\nわからない\n\n---\n\n**② 主に見たい動画サービス**\n\nNetflix・YouTube・Prime Videoなど\n\nTVer・ABEMA・YouTubeなど\n\nDisney+・Netflixなど\n\nいろいろな動画サービス\n\n---\n\n**③ 予算**\n\n5,000円以内\n\n5,000〜8,000円\n\n10,000円前後\n\n予算より性能重視\n\n[この条件でおすすめを絞る]\n\n条件に合わせて、無駄な出費をせず長く使える1台をおすすめします。",
+    "search_results": [
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://mihoudai-erabi.com/tv-douga-haishin-mikata/?utm_source=chatgpt.com",
+      "domain": "mihoudai-erabi.com",
+      "title": "テレビで動画配信サービスを見る方法｜Fire TV Stick・Google TV・Apple TVを比較〖2026年10月〗 | 見放題えらび",
+      "description": "方法1：ストリーミング端末をHDMI端子に挿す  主な配信アプリがそろい、専用リモコンで操作できるので家族のだれでも使えます。公式に確認できた主な端末は次の4つです。  端末  | 価格（税込）  | 最大画質  | 特徴 --- | --- | --- | --- Fire TV Stick 4K Select  | 7,980円（Amazon発表のプレスリリース）  | 4K（HDR10+対応...",
+      "breadcrumb": "mihoudai-erabi.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.livingtech.or.jp/column/firetv-stick-recommend/?utm_source=chatgpt.com",
+      "domain": "www.livingtech.or.jp",
+      "title": "Fire TV Stickのおすすめはどれ？2026年最新機種の実機を比較した上でまとめ | 一般社団法人 LIVING TECH 協会 | 人々の暮らしを、テクノロジーで豊かにする。",
+      "description": "FIRE TV STICKのおすすめはどれ？2026年最新機種の実機を比較した上でまとめ  2026 7/01  ガジェット  2026年7月1日  当ページのリンクには広告が含まれています。  Image  Fire TVシリーズは、テレビのHDMI端子に挿すだけでPrime Video、YouTube、Netflix、TVer、Disney+、U-NEXTなどを大画面で楽しめる、Amazon...",
+      "breadcrumb": "livingtech.or.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://hikakulog.net/life/streaming-device/for/s-cast/?utm_source=chatgpt.com",
+      "domain": "hikakulog.net",
+      "title": "スマホから映したい（Androidの動画をテレビに）のストリーミング端末比較｜参考価格の安い順｜ヒカクログ",
+      "description": "ヒカクログ ／ ストリーミング端末（Fire TV Stickなど）比較 ／ スマホから映したい  スマホから映したい（ANDROIDの動画をテレビに）のストリーミング端末をくらべる  スマホから映したい（Androidの動画をテレビに）の条件で、1社の参考価格を安い順にならべました。いちばん安いのはGoogle TV Streamerで、21,300円です。  広告でおすすめを変えない（PRあ...",
+      "breadcrumb": "hikakulog.net"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://yoripita.com/streaming-device/?utm_source=chatgpt.com",
+      "domain": "yoripita.com",
+      "title": "〖ストリーミング端末〗テレビで配信動画を大画面で楽しみたいときに。おすすめ6選と選び方｜画質・ホーム画面で選ぶ | ヨリピタ",
+      "description": "〖ストリーミング端末〗テレビで配信動画を大画面で楽しみたいときに。おすすめ6選と選び方｜画質・ホーム画面で選ぶ  Image: テレビのHDMI端子につないだストリーミング端末とリモコン ストリーミング端末  2026.11.30  1. ホーム 2. 家電 3. ストリーミング端末 4. 〖ストリーミング端末〗テレビで配信動画を大画面で楽しみたいときに。おすすめ6選と選び方｜画質・ホーム画面で...",
+      "breadcrumb": "yoripita.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://hakattekara.com/articles/tv-streaming-stick-selector/?utm_source=chatgpt.com",
+      "domain": "hakattekara.com",
+      "title": "テレビ用ストリーミング端末の選び方｜Fire TV・Google TV・Apple TV比較 | ハカッテカラ",
+      "description": "テレビ用ストリーミング端末の選び方｜FIRE TV・GOOGLE TV・APPLE TV比較  公開: 2026-11-23  更新: 2026-11-23  PR この記事にはアフィリエイト広告（PR）を含みます。数値は、公式情報（出典は記事の最後）と運営者のPCでの計測記録にもとづいています。  IMAGE結論  テレビで見たい動画配信を楽しむために、内蔵アプリと外付け機器のどちらが必要かを...",
+      "breadcrumb": "hakattekara.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://my-best.com/5466?utm_source=chatgpt.com",
+      "domain": "my-best.com",
+      "title": "ストリーミングデバイスのおすすめ人気ランキング〖Fire TV・Google TV・Apple TVをまとめて徹底比較！2026年12月〗 | マイベスト",
+      "description": "ストリーミングデバイスとは？使うメリットは？  ストリーミングデバイスは、テレビのHDMI端子に挿してWi-Fiにつなぐだけで、Netflix・YouTube・TVerなどの動画配信サービスを大画面で見られるようにする機器です。最大のメリットは、インターネット機能のない古いテレビでも、これ1つでスマートテレビのように使えること。月額料金は不要で、かかるのは各動画サービスの利用料だけなので、無料のY...",
+      "breadcrumb": "my-best.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://my-best.com/5466?sa_ra=63&sa_t=1793279799019&utm_source=chatgpt.com",
+      "domain": "my-best.com",
+      "title": "ストリーミングデバイスのおすすめ人気ランキング〖Fire TV・Google TV・Apple TVをまとめて徹底比較！2026年12月〗 | マイベスト",
+      "description": "ストリーミングデバイスのおすすめ人気ランキング〖FIRE TV・GOOGLE TV・APPLE TVをまとめて徹底比較！2026年12月〗  テレビに接続するだけで、NetflixやPrime Videoなどの動画配信サービスを大画面で楽しめるストリーミングデバイス。ミラーリングや音声操作に対応したモデルも多く、使い勝手のよさも魅力です。Fire TVシリーズ・クロームキャストシリーズ・Appl...",
+      "breadcrumb": "my-best.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://kurabe-data.com/streaming-stick/osusume/?utm_source=chatgpt.com",
+      "domain": "kurabe-data.com",
+      "title": "ストリーミング端末のおすすめと選び方｜6商品を価格で比較",
+      "description": "ストリーミング端末のおすすめと選び方  Amazon・Google・Appleのストリーミング端末 6商品を、定期的に記録している楽天市場のいちばん安い価格で比べています。下の6商品は、記録期間の高値からの値下がり幅が大きい順です。  2026年12月6日時点、ストリーミング端末 6商品のうち記録期間の高値からの値下がり幅が最も大きいのはGoogle TV Streamer(4K)（高値比−35...",
+      "breadcrumb": "kurabe-data.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://e-okaimono.jp/articles/streaming-device-tv/?utm_source=chatgpt.com",
+      "domain": "e-okaimono.jp",
+      "title": "動画視聴用ストリーミング端末おすすめ10選｜4K・リモコン・Wi-Fiで選ぶ | e-OKAIMONO.jp",
+      "description": "商品候補を先に見る  10商品を、用途や条件ごとに整理しています。  商品候補へ進む ↓  1. Fire TVで手軽に動画を始めるモデル 5商品 * Amazon Amazon Fire TV Stick HD * Amazon Amazon Fire TV Stick 4K Select * Amazon Amazon Fire TV Stick 4K Max * Amazon Amazon...",
+      "breadcrumb": "e-okaimono.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://coresignal.jp/gadget/streaming-guide/?utm_source=chatgpt.com",
+      "domain": "coresignal.jp",
+      "title": "ストリーミングデバイスの選び方｜Fire TV Stick・Google TV Streamer・Apple TV 4Kの4タイプを公式仕様で整理した | CoreSignal",
+      "description": "ストリーミングデバイスの選び方｜FIRE TV STICK・GOOGLE TV STREAMER・APPLE TV 4Kの4タイプを公式仕様で整理した  公開: 2026-10-16  #選び方 #FIRE TV STICK #GOOGLE TV STREAMER #APPLE TV 4K  ストリーミングデバイスは、テレビのHDMI端子に接続して動画配信サービスを視聴するための小型端末である。...",
+      "breadcrumb": "coresignal.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.developer.amazon.com/ja/docs/device-specs/device-specifications-comparison-table.html?utm_source=chatgpt.com",
+      "domain": "www.developer.amazon.com",
+      "title": "各種Fire TVデバイスの比較表 | Amazon Fireデバイスの仕様",
+      "description": "デバイス仕様の比較表 機能  | Fire TV Stick 4K - 第3世代（2026）  | Fire TV Stick HD（2026）  | Amazon Ember Artline（2026、日本未対応）  | Hisense U7（2026、日本未対応）  | TCL QM64L Premium QD-Mini LED TV (2026、日本未対応)  | Onida 4K Sma...",
+      "breadcrumb": "amazon.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.vodnav.com/tv-setsuzoku/?utm_source=chatgpt.com",
+      "domain": "www.vodnav.com",
+      "title": "動画配信サービスをテレビで見る方法｜テレビのアプリ・Fire TV・Google TV Streamer・Apple TV・HDMI接続の条件（2026年10月） | VODナビ｜動画配信サービスの比較・選び方ガイド",
+      "description": "テレビにつなぐ機器の価格と性能  各社の公式ストアに載っている価格と主な性能は次のとおりです（2026年10月4日に確認。Amazon の価格は Fire TV シリーズの比較表の表示）。  機器  | 価格（税込）  | 画質・規格  | 通信 --- | --- | --- | --- Fire TV Stick HD  | 9,980円  | フルHD（1080p）、HDR10・HDR10...",
+      "breadcrumb": "vodnav.com"
+     }
+    ],
+    "sources": null,
+    "fan_out_queries": [
+     "日本 おすすめ HDMI ストリーミング端末 2026 Fire TV Stick Google TV Streamer Xiaomi TV Stick 比較"
+    ],
+    "brand_entities": [
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Fire TV Stick 4K Plus",
+      "category": "product",
+      "markdown": "Fire TV Stick 4K Plus",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Fire TV Stick 4K Select",
+      "category": "product",
+      "markdown": "Fire TV Stick 4K Select",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Fire TV Stick 4K Max 第2世代",
+      "category": "product",
+      "markdown": "Fire TV Stick 4K Max 第2世代",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Fire TV Stick HD",
+      "category": "product",
+      "markdown": "Fire TV Stick HD",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Google TV Streamer (4K)",
+      "category": "product",
+      "markdown": "Google TV Streamer (4K)",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Apple TV 4K",
+      "category": "product",
+      "markdown": "Apple TV 4K",
+      "urls": null
+     }
+    ],
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_images",
+     "chat_gpt_products",
+     "chat_gpt_table"
+    ],
+    "items_count": 13,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "テレビのHDMI端子に挿して、Netflix・YouTube・Amazon Prime Video・TVer・Disney+などを見るなら、**AmazonのFire TV Stickシリーズが最もおすすめです。**\n\n2026年12月現在の製品を中心に、用途別におすすめを紹介します。\n\n## おすすめストリーミング端末 4選\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n\n(総合おすすめ)\n\n**Fire TV Stick 4K Plus**\n\n# ￥6,980\n\nソフマップ・ドットコム + その他・評価 4.8/5（260件）\n\n- 4K対応\n- 動画配信サービスが充実\n- 性能と価格のバランスが良い\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Fire TV Stick 4K Plus",
+        "category": "product",
+        "markdown": "Fire TV Stick 4K Plus",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 2,
+      "rank_absolute": 4,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\n\n**Fire TV Stick 4K Select**\n\n# ￥4,980\n\nソフマップ・ドットコム + その他・評価 4.7/5（1522件）\n\n- 4K対応\n- 価格を抑えたい人向け\n- 基本的な動画視聴に十分\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Fire TV Stick 4K Select",
+        "category": "product",
+        "markdown": "Fire TV Stick 4K Select",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 3,
+      "rank_absolute": 6,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 4,
+      "rank_absolute": 7,
+      "markdown": "\n\n**Fire TV Stick 4K Max 第2世代**\n\n# ￥8,980\n\nソフマップ・ドットコム + その他・評価 4.8/5（481件）\n\n- Wi-Fi 6E対応\n- ストレージ16GB\n- 動作の快適さを重視する人向け\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Fire TV Stick 4K Max 第2世代",
+        "category": "product",
+        "markdown": "Fire TV Stick 4K Max 第2世代",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 4,
+      "rank_absolute": 8,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 5,
+      "rank_absolute": 9,
+      "markdown": "\n\n**Fire TV Stick HD**\n\n# ￥3,980\n\nソフマップ・ドットコム + その他・評価 4.6/5（629件）\n\n- フルHD（1080p）対応\n- 価格が安い\n- 4Kテレビでなければ十分\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Fire TV Stick HD",
+        "category": "product",
+        "markdown": "Fire TV Stick HD",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_products",
+      "rank_group": 1,
+      "rank_absolute": 10,
+      "items": [
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "9961318439044340600",
+        "merchants": "ソフマップ・ドットコム + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:VIfJic_CAWvSotsiO4pMknE5LwAoJKDbNQq_eg9vzMU5A8qCr20fWRF1aC-NH5Z9mrL5miM4Oo8wfaSr6ZL9IdnCJK2PSJRscNgF_JrLPQhF0h5jeJorqfyKkK7m9kfe_iOrjGNHmuM7jNEXkV3eaaUuxU3MAuNXl_5zhhxK2wZ5ivkUFXAICyMnBKAojTlQOgAOuAjFskwArNO0RgSspyK8uBlRjDTBywu8tL6YoxhwJ_YByHVaSLtlr4IiRvFJ7U15CDgSaw9Ken6b2qqVLk6wok8QQ9LFTmd_Zc4k8d-heH07eKJh_B3kPfPWPp682pILR5YIljR2aye7CmzFCuIVcjh4v77rr7f9p4_CnNAelroMb6hIRqgxmO4dHL3BE4jITUdWJFJXzVQ7D_AF9jb4Aa-tBjmcfPQsdPdMMoZXqA2ZqGbYH8QWpd4x8DxPlYLeC0Ph7iCkr2lHWzRHyGAj6lE16a2ZPg2dAmpX-1nYsh8oJ3xaPhU8PYwBypY7AEmpgsMRoa_U2kMf8HDXz68GdJXI6OU4_jq3q6qbWlUnGUG8f7GErFsOORoN_mdP5D3Ng6R-0dt-kEIjVmqN412DXqUSN1oqcLAacxs5Ojs9nx10rIJydswsgA3o31UqYbVI1Pv769gCQ6Qaa_XOVX7XwvZsP0ssWUF2o3h3-M4Wx1EWYA9_AM4nXnYhlFZsnUSaTpme_auJYsou1u-oCFcLFl-ON0dFMaZojfPnt4UdHGLAGWjdJE4-026rY_U4amzZM0-Lmx3KoSsVFLruVqGa8E0w9o_k3ZBU2l8qTm-OBfO9M_mQFlvdFpt4C_Ki2DKwbe7W0km3AdyIBjUUfJ0MMP9edhYtvvL55FhU_EaloKJ2jZ8seV1W-8N8uSRo5X0OjqJdtmsBN2NuPJd_dn_2zKfzYzUUXnNxNBlttDCpov10dPTJmNgPBw_wnXlTxS-YCnpHV8d8-22QeNQlhEjt6uVZ1NT64poN-G3ukphMTPha-5J-WfK6F7MmXzo5lqMPAeCaEXgyPisKilfFCqDM8jaSumWpT33ps4oBpoecLeSVK0cDli8ZlHoZnwa2BWTglTxUPh-RwWKns88NPnfdpiqM6e_o_dtjHBOO7u0POgH1OpECT2fHZ-fnHg6TYUF-ZHhZkBMTHY7ojFJuPZ83dpwtyqUH2-k0QZ1V18n6FyPpwdR-PAIsf0oPgJYJ7r76kznBbU3l0StfUIS-z4En2y1eH-30zAmeKwe9sBFObmgkORSg71GlleMNG9-o9W9HN_kFa3GAN9xDQuIFNmGrVUW1HG5QjINPrC6Uh4vn-TG8YkhPloBQeFyQixus-qYUTHUnC_ukSaH5i6UluDbayZL-EWjKgQsSjgnQSqcOwXTyASwmXZ2SzGn8rNMV7vi2xvj4smB2e6uQR5gjSJ47L2KZ_lqx3DXi8ZwmOWuCrgTagr-5v_-kbE95S-KzsYnf49UYdPPI-0huKBikwsaOvVfCOHSJ5bXPsdiViGbTvdL7v0H1MjF9yyJO5C4F0U6_xCPkl3W5TRPVCNP1RZBai9xoGFLbq_O392q5uw4PPz4su55Op2G-rArXgaUA3Mt3VU48m9YgX9mfuMp2iE-RaEVZcoD9VTTjlAd8ke3ZG3v7YtFEQHuDp4jAMTvnt2M-4gZ6yU75NL70A5XBnw-nbHZ_hUsPQcKVuvoSzIeK1YuhDL-MVrz8ujgAG6a6spPjSA1VeiK6LEA3DUF6SuVfe_Y4h6bgfc3rgrA1BZHK8rJmDQpTiNgktXVHq97YmyA5t-LmO5AfZTuU-JXsI7ZEopGhgR3Zm2NqwqpcF44zHN9XHXRK5ND_O5tSdO3NQeeahG5_d-Kzn3slu7IB9xjfqSMm34Nk9lP63Z1nkiUkZ7KJjlxOEcrhIeiK4I2GOkQckVfGp595GQBcFbczPybsloRNTeg-g_ppw0T8R_O32TnyTQglIIXVNJ6D-paMzFiYbYbZc4bxYQybjxRGLrSFFkto3me0z8ZmV6pTYAjtN-fSzBh8JaFcGf5gWM9Ng8gbd33qeqB_23puZ_zHXXav5XPOcaunK0-YQSNWiThG3PcJfAKDn-_Wr09N0keunG0nQpWMmIFIJJ5xzB6VV8CsLuRyww62mhECZnG1lyb7NWAeqXA2rycAMNpLcoN7AJSyjNxIil-cNRB15l9ITo-x_z941pLRQB4AbuLTR_I2q0YAbhMrzj_rmJ0vMGzVzMl62B5w0WQPty0X2P0mCOIlg-hFl9edQAIPSfdOmiIZEcbfWIBilhWV4sw6fBiLw0YM1noUwQ4gN9Rf0in3LhufQXCInSYhHHlxQJNCW0wS4ghkALRnqwQPE_iqrjz1bDEpsoJGs0Za_906GhMwOiI-vQ6td2Y7b2nvJ9BBdh40NivzUdH9csvd0UV6bycEz_xr9XuaLroMeNK0X8ndjVej5YOT59TFgzVz2cHPDNyavxowb-FM7UVwpDA30ZILhNp3WbB4GF0mx5qsxb6qSN57eMMEQ8CvdelA_PkKdhfQewhzgUsWHYFlNTU2IzYKw8c_C0wnF_AWjgX1TL9RmkO_Fd7G796VR7-jXkQ4wi0RP3ezATS_IwmJCAcp9hFOKuStqxYSQ6_LaDmv_9hu4F_ezKZH7IeHmo_BXCmelPz3z632FD1FUkLM3KMp3U7ll2CFqdvjYptwylteSOrKfJLXUdQRRvlM_x3ciXsFfKba8uDdCZEiSZXQIaqHsQ_PSb0SS-YvkgJ_8wtudwhwpC5tF5Q748_HvGd-180yp28R5C9VG-7RyREGaB8IqjtH3gjqY7eUbOPwq112tVz_Zm8vhjc",
+        "title": "Fire TV Stick 4K Plus",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.8,
+         "votes_count": 260,
+         "rating_max": 5
+        },
+        "price": 6980,
+        "currency": "JPY",
+        "tag": "総合おすすめ",
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/thumbnails/url/u-qjEXicDclbCoJAFADQFamRkg-IUFPJUNFK80sc36-Zsbkm7qSttZs6v-f7aQEo0wShwsVro1CVHCAs8g2DHLqCL8gksJZQ2uHmNB__p-l-qTrFjUkuOm_y1G9ZYHnvFRl7xcsbo3dxYK4DvjwSa_RN5XrYIfseSZyUqJ45poEIKYS1k4dzzDL_KRn9wpZKNGo9lgfi2mGESNr8APwgNhQ"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "12047416148784029497",
+        "merchants": "ソフマップ・ドットコム + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:BxaTcZq7-z6Tb_pDMXGH6fOhQB9U6CPsNj_uvVwKDtGb9jPdQ0t8w0jHCr-RCZme-fcN-jPSlf1TksazVLOuUJEcZykxjA1n0mrXXtrU3O7P7FOPaaETeJWafxl2GV1QCfDnvkoii9E2FLAOm09majy0oZHOxclWSa0zufJdK0gqupi9m0fPOtg3qnFJTvJMrBeCESisad4fPFx7N5KiJoFvUr68326F4ffNcSXDqyvvBmWliH5kslMpXJXp3AoTi4GnJbBI7u1MtFUX4IvJ-7QgWqRty_lrwm_5ikIOrqTdlRsHfXeWodN4Khu1afOWsmBCIkcosEVYhsf8fUP9KtQPmoddtwe4d71Hrd7MHjDVejk4B_ee_50Vg5eRrOIxW7U2ow8V_ZXEsAifMXoFOZb2Nv3aubYMdT02b2xdzqTOmigYpQwB9ZBVZ8j3UeFM0VC-pOpq1GPtb-du-p6-cqQX8nJhuNUQhLtw7TvqnNMAV-MysWMx7ojJijaFXXB5LR0dD9VDK3ZQBU-4_FZ33_-waJznVA1GYyu32pWMasCBYfBxMRvLYKIFTRDN3_2iLEhDEiA-KMbStOo4BK6xRVTGJmyIeILaaoCMZaVFivhP1jCqr4hjIjnz-XHwJu3WY9gQDgfAw7NasQ8U28fsvoUJAaXtWcNHAN_83ifAo1yyKhk1AJ8g9-a7qWXSxVwPS_mje_7NSx1Kv1jgHfdBSAJ-q9u0XY1ZDblvEwE2iVDuqNa_lYPuNRuetLg7_N8jErfdrvIvCDcdIfIxAW6iQx7jRYIBKvQB8_jPFCfQ26uUM8G5OFKum2bGHaRkZfnjKT51j1kKx59-46peM7WsFwzp5Ot6k3IJQ-3_HYVRC9j_I9VpPZnP2xuJjQbVJ6yvNvEQVTXofekZSTFgTW7u8gOXW_RhwngyvvjKDgzUr2N600F2tVa7i6gfWWtbFlQ5BghjLFtXGeIIn-dREQM4FsRw5y979EYFolP5-QOkGfiv2Zju0PYk4RinbHyV_6ZUmo-nFg-YwwCLMqIw1Mpg1fvtwG3ifrQukMwPzCiGlwXbzQNhnv1Zs9RfhU5ETXh85Q4tSwH6g5uUNgrZC_xW1DMyB5Yi70G4nqLanH8HvtaWBvo7rMcPDuf6CtNSYup3N_76n3NP35nsz3t6Nn2gF6qQnkM70sdtdBlTJeeH_1N2smV1ko5ghFgo3l1z5Ku5ueLig33DCwKY8FX9nElB2BnuJRRkbTANfUN57w720H87TRMFRkfQOwnYtDCb1F-EC6BsxLOpomcF9D8bndqsAvdhIuFsCC17f338Aofw1DHD5LRknwPeN657f-wCuCLjqFpFDuknG0GlMhP-OdhgbxmVXDCzl4OgunHgr9LJNBIXysIeqamBcoH4yveNDo8HkMCC5HMDz5PnYhSTdb5J5meovCTyRYNNPuZV_29iGo1GtSUfGBP5Y2ZYrbTUMxPCWgtFTcPqxd_sJJtJhTuiemEvi2Gcz6FnLOk_oKJQc8cOuEn-DSMD7hVbNuRoDdUVHLQR7Abft7Q6dGKtWbtMJNSEPzevsFQ_DGAPk8AQugChGA7d3NfXprkcCetnafEZra2zabtWIsmoVSPJka5caMDDSHcHRumkuizgeWnJ5kTIACFRYPasywOQPd6NnnjqGAh4atY4kop8NNkWpFNQDuoRSvIXTAt8004wgSQHEgc81z2oQtvvDsNgo-qM-_oNay8wpq8fFmbx5nZrxZ054fGJt4WuqGf0MUHlWZcenLKQzjxbFxUEG_XBf45ffkZW0sw2KsIveSv9xE3dfrdcfJ8n2aO9CrBRXbI2u4_mlb3GVtesVz6pEmwOiZY14ih0AQf-8omzpW2HsSD5vkap-ANjb0yi8oCMXqmwBDZt5bktcbyTf_QaD4Had-EakL5k2N7QVNscqVJn0wEcMR2eyXtlfofcktoXMJ14C7kv1YZG9FFxkC9CrB5M3nmE8Gy0nR4xxjLZPYiPnBT8ee5aFSGloBGyXqtPpQsQqYpl9dXLep5Q55VAMsC71XMItTWUqMCDx-Ebz1bF2zVuQWycLaxUfjHEoo0pwu-S-Gh7Q9tjcMoz_jyYct8Of4aL2yq1LuxrFyiAXVyIDJil7dWK-T8aqm7h4QjM1SbQzrRN2R6tK5KDa9RTztkajkFoRBk8Sb2_RkAODlvwGklCRbFmk4uH8ats50cB9eAjaw_aJ4-enezfEp6YB671EtWsAFNkWT040Od7jiqrfZp9XRv47qPKO6XCc4XIC84NnKaWszWd6kCd7-McY4i7GfrCqewx4ygTRvJvrhDV_-eNDw-A34oXuGg_n52M_yqHAjBM6sv7WYt270bd5yiz0X_k5nGDIhujrPIAMWU2asvG6OPV7HZj_1JqUfOYsOgLAcB9pyESYPjfG1lLoGqHeyiLwOp21_EsLWhDBsYKxpTi7UwvY1cxgQC2C4xXqA_J7jrWNcOOt4zVWQxelmm3WAwAnv1paoQfvuqIZ5wTmwnjGweKQ-iFXsP42dC5E9NJ2EOtqLOpOjnTj8jmh-CSnooPi0sILAWFBUZlc_caFq143dyDqDZ7gk2hT8WDNs8HwRfmsCLslNi0UmTHSS1Yb7p4wO3eMljqzLzCQpU42sCR9Ce7l_LpOSokei9Ao7lXDttyaedPhrLn1KgMiAqRZwJkzgxtKBnTn_JWjSGnxq3dkZ-Yvbg1lgHCaiZelqBkymvGPSSONYMEt90ZP9bm2crE2KJtp2SRgZCURMJ2VdCtnTm2DNrwohcSnZsFndaN1_uam4wrYCkrDDdZXQzL51KLFrfYB-upwBPf9zdVd4R5FzLdHc22",
+        "title": "Fire TV Stick 4K Select",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.7,
+         "votes_count": 1522,
+         "rating_max": 5
+        },
+        "price": 4980,
+        "currency": "JPY",
+        "tag": null,
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/thumbnails/url/lQ6x0XicDcltCoIwAADQE6kZSSlEZJqWKOZk-k_a_FrlnG5L9CDdrdvU-_u-n1YIxi1NqygeZyaqUhGIrtSGi7sgWMV9p_G2Z4zQ5jDs_2cdo9L0cGKbr_OYh8YmdwAcQNCaXeyGuUuXusLpCZIJ-7BMr1xHSUwMJyyWyn-iPpePtx4BFiy7zGu2QzHNI3eUdX27QJlBJIFnyx-sEDZ7"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "5136838859626479500",
+        "merchants": "ソフマップ・ドットコム + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:AdwKV8ykFQ0oUZK0lUQantKyGJrgnfu96H385J_IgL7DsDXr2--vZ9W_YC1_MXf_wKTpJddXgpN7RqJ6JFiRiRHEBcxcB1ErroOTEqOjiW68cbiY3xeghN7peUNhrD1u8adByORfdfuhv4t7mF46xWdihE1ymt1xlsegbZOQrPrJpoJKiXhKKXNfK9yX_7s4kzaMaLQC2kM_xttzTRT3c6S0xgreZStH33cAdfOCCe1Tx1AviSczWYb297cE_7ilZ9Trvbn7NUmFYvpOi-aWBCQVzZMXyAaMjsNDX3YjY44Ri6tEo9-RnZ7x_7Wknk40AKQ8LndGNjVjLAYaX8q0MP5yVfmRW6h5Y9nyp6E0ABPXv_z2RKlrMWpb5K7UymkuFQFRJ_ShpAMmidNAsCjICIZBzlF-aGn8S7epUxw7M2Kk4jXNRTczJnASw6zxOao7vW0cwLkuHGeMSF1ETLpfiGoJ1pI4eNaxo71Ke9BF6v6V2MhrUjvi7XD4OrhI0qSOobd92AII5hkM8b48iiZY-eg9odEadqDaHa7um7-bO-D6JJTYAJvtRpzWrhlLJX15EKZ_e8fSptkS_mUdhoPf2Ns2J2BLuP_ZwKYIDkjScnlmujJk-nDeqHsc1np-3dvnaE0CTEcjSdyTicbMZ3f8QhcT26cZC-fa87odC7qr3ky8k1qnizlTGBqh8qw-kTnQgG3EWYS0OB--o69yUMlJknhcji5cV0sgdtPSK6UNMPb7U1NtNLnivYb3SD6TSvr7YINsSIUAQ8wQlzI8z14YqWAgzccQh_B3MohsPt_7yRSBGlZIRDMAgrpp_SOPhE1VwlyypB9sAlJWNHS8-b_GVP9ltc8p-fh5rTFpXsEoIsZCyIGKlpQ2mHSFyyzNzeg4SYcjyF0OPHx9O-B2O_t4_9tcwMhB2YOaHkPjfdoX0ijor6kGO5B_f-9tQ9jlhP75J8oAyhdzXk8fYq_xO9JDgDS9D-z2HSVJL22AZHRRjlSzBKK13y2vaknzYzSusvI_p2A2mNZZLVx5KLIukFu8ump70qnASQ2XXwo3E3A-ZCWw1oSAtF_m0DEBbpU2COqI6Zn0uH_2nlijyFVzZdQRVpJgKfwF7LI5ratYoawE_Cmzh_-9kG9c8JNg0fn8S2YsbdPsVZ4aOxIIuMPQ4VGuO8sVuBiX9ncrxPJn0yji0Dq3QLsdbym5YC6EdAisMn9ZNm9wIF0lngfUpxyFBktsPSPos9bB2RFYLssqn2LcdaNv_7PHTbKZdL1iwSQyrb_SZxbNZF5Cl8ESiV9CEUDjY-GbDLzdzJm7pHnqrjyVPMGqQBDVeOcuSEwl3ZYgeAARBTpKtFoYlYUEBrr0vjvJbamfH5whuVeaXSsFJSEuwSLgNX4DPO7hgiIonFJGIkgYlOd06WlVnCMAeb40C6DnLoAg9zF2PBRFqNg8JmGvhR0XiVmiRCf2T77una6sgdm4Pod2dSlfSQEuiqWld3BDjzIuXOY-m26bIJcoot_fDFwTsZdpQiSrat5A_LfC3IBYLeXtQ-bkI1LPE7WaBrmwsLdIaFhK5yhIXuRwPdhmcWp8LojUBLTAojx3ROT5H-2Hu9oAsbZKa0VnSFObjC4GCO3clXHKp5IM2AED29gdny7iPiu-LqHSjQGqg1F0YZWdtIUyEEaZt0bbjDAKAMwv9uryKB5mQZ3HphzIrdwvrNB0KFw0qkweNmN1EFccyJTvLB379w1PfR_sDRB3F1LNbv17VDwz9LJTiy_mukBbQVd2fkDbrCk7wC4bbPK1R1A25i9Dy_igjy9UfPRa3paIosYM5n5MtU8i3GnhoskJ7IlAiJ_UNhReYz9MKVPrPVys2bxXbiMTbrHS2847kiBgj_hmU_IMXzfrlqz2i6F0mWl60lPSx8CWqDetTLkIF3w1eSY8_Lp5KqVFjgmumx4Uk_OQ5Ty_DK0BAEGTl819N9JJyp6uFJJANcLXMtpXX4yjEVyorJI-PEKWf0xLODXZ3YOWwySq0CeDt6WhtMB7A9z0E0HIrjP9aQlqHI2rGHvMPU0cGx5-hXAe69ma-32TDNG9HYrfYJD78z4RuhLqd7qTgYn0OInmk3-ERAQTGxdxqwjInsjt2Xic3J9Jpyh6qR5qtU8HNIEuyt6_Ax8016-ZqgM_SarANza85lhJpGmb9VGnJdbFoeZgnxH9mQAdSCs_VbCJmet786uTTXUspbLVyrWssTbDRrtP69IxeImA1tE5SoTdqq3VX_Jb8h4GTr-n4MksjI0JwMOorhCCHbW40ZubA3JNGh1PMpjft4tpUUQaMf2nVIt6Clbp4u_czYBEW3pO0XZ7yShXJkWT7SDs4z2muxKF3jQfKLB-giuzndOf-3Iu3mqG-iu8WSHLEszXiA40RTXBtu7R-4kaOjVMRg44RcCSJwCsGOLJGpsdXs22bT0tas0UwG5vQ587Ve2lF5eIdjl8a3UH-adWkJBvXcX5k7zfaPItAcdv3ipW4eVCb8_KmOQyLePJnq5xSLBuVwTYTTF12xjLl5j4gU_Tux-cHrm1TmOIbiIzql9n-P3aJcdrXYYUmY5Pq_ahhpe8bT2NCTzaY2Da8czpVgzdKJ7Nie1cXmn2TX-8EUU2JsQWKrtKNwNjflM_TN23z53hR1kKmVGfPHa7PFxShTQt--GzSY_FFSwKuE0vYtqfC8aArdBUXycPV35Q8RCzh0GFEcUp4uZ-mgP8YjzJes5gMpXxtJR3Y4RRWSZC8u38_2UTkti1Mn9a-JW1oa7AK_9ArJ5aNzAwePY_yKiUjPB_rt_OZ7CTf5OH6gTI0vRSav77VAIMjkKDRkDaFKe6pR9UJtjf2VcPTIo",
+        "title": "Fire TV Stick 4K Max 第2世代",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.8,
+         "votes_count": 481,
+         "rating_max": 5
+        },
+        "price": 8980,
+        "currency": "JPY",
+        "tag": null,
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/thumbnails/url/cEYhTHicDcltCoIwAADQE6mJhChEWLPMQWp-0p_Qbeg055bD1JN0tW5T7-_7fhop-WhrGmHotXBJsCIrZqj1KEtJkYqGXhubgXPK6r3Y_c92rtg6ozg1Mp28G88PqNnOJstOl_vgTzQEocJzoEdBKYSwRPHM3LwzJkirvHCnqOsfhdHydN2CI25XDonHNrADSbLcYN3PNMa-c3B-J203Iw"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "140087501272990619",
+        "merchants": "ソフマップ・ドットコム + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:NxvtD8VSCc2x-OxhKyQNN6IlfKiUDkElGxzFLbbEWpN-Sd_lb-haYU5ZXK-_2Zk9D9dYKEJto0Dl3PEQHQLFLN-5jxkEtPgGdzDqSVMxRp7L2QPkpxgJGhf0w4_BikWs447OEwOaNvvxsEZYw_Jk_SM8i_Y8lqt7Dblja68Kp7zqG-EaJNWXprzczZicg_2z-8x-FlHbyEJgir4WHXv42EpE95ZMpLA1Ehd2EBmQGlz2ucDy3V9NBt4h_p3gdSDjS3BXjqrzQngJrgZKdYFvfnnrUKXyVML-9yO-DBbd_PqOBzooUiUPtqsqn9kuVa4L2ZVF8HtKFOuBBXV5EQWa8JW_0kMXEtt9f2XgSmP_FqCsEiKgA_GMn5ms_C9OrWq58EFopoJJqGgosFaKTe4vE-WG3wi5CiSGU8kq74DfT4-BCDenr6uyT25bqI48NEtuk4hZTVTH_JG-XVxqLx7uSR3F1yxvOYxsJMN9LsK0ljbi80IzPvkXelFLLiBQR29eAPxwlVDmut338CGT9417vGpEQlDPjf50u12o1FCvGhWVCCIApAMj-t3gkISn4h0ebmdScJrlBax2CMthHE2vsi_xM6KxmwDszJxdIE_7KAYWexSCG4SDS7Uv5YyCX-QSk9rMZTrcDs-Ooq8-IzO1iYTnr8_wyED46-fJkkClYZ-kgqvWSwXLEG8c5jpLT4ugCVwulR91ERmcvESHC9uTfERmBOgwzcc9i_ydDbQDETMEVQnVqEG3UTW4b6SL39q9BkX9Phv4OK9BKGg6eSrRsVE7BgEVBQh2I1m2ZDmG4OtK0q-2OWWksNZJiMc_zU0J5WSqCIn-AOGL5nq3dudN2PnaREO1THv7VCHCozJ7QFdA11vX_FJE2tla7RN42ZgC4tKWzYezdu9DZpjkxOO50YuuL7TmbgdbHPJDFtaNZtJsNFV4nMpH7UgpzU-EevQS8qGyu2beQzvX7wRf-zWqmZlhURGVnnos78486_GVhuaIhv9UAZsz9a2sPzz6OGMP1j5eUuxqe55jqXpBnz9lHJV9-vDMLeg7fVTX7SdIfi7ubhxYp5nbOnc7TLMyhSVXUukLIrVOvR8ZairblQWq9Wrk5jVXQyY4rc2AG6QixoEsQ0I_IiGG4tBJMxfR3nGLyeaFaE9OlSTeN6uoh6vNHu_FfWk2LiPoiAeeAnzvLGoJ198Qik0Cct0baAHd9TRUeJvmDrqizb5pYA7e4V1P2SXEOjmr3DF84hlm3xw4tm5TY6dUg5oioRNVpLYbI0DXt8mu_vpR9CVQIVsvPTpVCqecsiao0NEPd3E5xheVHPhQ1vjeupQoONUWLdpzBbsw4Qh4dZmg0HnogJQ8a-sb7_6RUM-UxAbyjqzTQqCG_f0iOE1sd0lLfzOrHTg1CNBGsRLUJwI7efmXCVVbDOXUWP7rldrNv7g7RjaJF_sha455U-KGFtgpnxwBPlV-9ad7YCyvl_BpB4Gh3sRjXXxlqHmX9eXPgQniloOe-CRe54znYmvyLsCiBsoX2jMv77dBY0SkQVlKfaje2dJ7sL2DXXGsmypZSE5oY-V86ovMlaxcVGhknwdARsNFbfvaMNaWCmW7XVyXNlHZB0CzPhBbw32aA-Keq2XZL6tmbJJTTFHpuWlwVTbn1bWsoiJuroQO2CPV0W10GXsnpsIajuqGMXcFTzyi_dLyDtwWA_cz2RY10Pne0Farax6ROL7_2NBPIFSnjuBuKgLCq4nVrsm_bxDIdrp9R7fgN6uFZhCyIHKqahdFnKCYoaQB-x7bSz501mSaP2zkVMgSgoJ9J60BIfuHhR6YMDVMn7X7ssfn8U99gzZILQuFm5Bdx2_DWju8V6fzurQBmE7dKA0k1P7ZpYYM3OyfqdC1z1fM-0HUaRWD0Su8NtmP8XkHqsH6xRRCKL5YBoPsZaHlEIEQDsIsv5kT3FJ_5kt-0WRlF04TQbbcgpHeqC8fY9YUG1nRcUoox6ZjyKSW5ySl3mzstF7SZQzQ5mBjsZlHKdNSPyv2SjSznTgSp5SwuiGSz7LCxbgHXIDyNv6DWJ0DRIzgWqj9CVWXeUJtyNWhoF-fgz9gSgNUPBfVQ-Jc2MNNpx1rDAiAABwJr9YcO3ZTW8uTyOIwKxOaS7Cnp6ybhLsEtax_mTymfiHgK8l_uQN88cGdr3OHMAdA947Xb24bjMK-hNkdGZlup9DPkRl9Xd8KQIv56QuP1rqvST6eGRvysHUMSPVfiNQc4a2p85fN5hMRyrsu641OW_1hqmnui1Z5v7_hSvacCM1u2A_0epXX5qI68ax00jtxr2CGzYc2p4uQNmH62AXRw1twcosdfQBKKfXI4ZlkjyrKbu_h5ZFceSHZdVIx7wVCawRIgJ-eNS_Yu9ZD7o3pg4lUOcQQ5AiZMTlnTvOynGxa9XXYqrnobXZ8mh9U_cCsqUpNabev771hGxps7d6GA9KEE67spu7sbdpu5KpuZiJhmJo1T9JrGfwaqRy6axICwZJW9440_FCloEb5Mbkbmt-e4WWEM6g4kj5HU90gpFlZmlYocRwMgaC8UerdTC2ajLkba9bTW0Yt8Bs4rtzv-rQH29y-KlA158oOvhMI_NVWX3Cx33MpAsI3ROTCSbpeq0OG-Bd9MHLhZffcinH7ujKNBEe7YTLMPK13p2YbbXPTXFMqoCQxDWu6gbOuYtI2otT2WPyGpuBC9VJTdrQiqaMPAJ2tmNdvConTnHMfSooXCkEgui_E9CrdibKiaqjaoyTYf2LUgHFO4gJ72ibCILkAoGYtWgEoez4ZLO4",
+        "title": "Fire TV Stick HD",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.6,
+         "votes_count": 629,
+         "rating_max": 5
+        },
+        "price": 3980,
+        "currency": "JPY",
+        "tag": null,
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/thumbnails/url/AOO2hnicDclZCoJAAADQE7mipkLEILgQGSVpfYmOOho6js7S5Em6Wrep9_u-n54xQn1NazFc34S1jcJqrKuIsooNUIXzpNF-JmTA6LDs_-eDtPEimD1jWQXQxkgqhWGb1MmTCx9D0yj0yhHFoMyJBfPNSMcjHm_C9TK2uJSfrl3kPUC6O4clCrDcwJ3HOgR2uVqi5hOSoqtG5fUD6ws2gw"
+        ],
+        "product_ids": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 6,
+      "rank_absolute": 11,
+      "markdown": "## どれを選ぶべき？\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_table",
+      "rank_group": 1,
+      "rank_absolute": 12,
+      "text": null,
+      "markdown": "| 使い方 | おすすめ |\n|--------|--------|\n| 普通に動画を楽しみたい | 4K Select |\n| 4K画質・快適さ重視 | 4K Plus |\n| 高性能・容量重視 | 4K Max |\n| 安さ重視 | HD |\n\n",
+      "table": {
+       "table_header": [
+        "使い方",
+        "おすすめ"
+       ],
+       "table_content": [
+        [
+         "普通に動画を楽しみたい",
+         "4K Select"
+        ],
+        [
+         "4K画質・快適さ重視",
+         "4K Plus"
+        ],
+        [
+         "高性能・容量重視",
+         "4K Max"
+        ],
+        [
+         "安さ重視",
+         "HD"
+        ]
+       ]
+      },
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 7,
+      "rank_absolute": 13,
+      "markdown": "\nなお、Googleのサービスやスマホからのキャストを重視するなら、Google TV Streamer (4K) も候補です。Apple製品との連携を重視するなら Apple TV 4K もあります。\n\n## もう少し条件を教えてください\n\nテレビに合った機種を絞り込みたいので、1つ教えてください。\n\n**お使いのテレビは4K対応ですか？**\n\n**① テレビの画質**\n\n4K対応テレビ\n\nフルHD（2K）テレビ\n\nわからない\n\n---\n\n**② 主に見たい動画サービス**\n\nNetflix・YouTube・Prime Videoなど\n\nTVer・ABEMA・YouTubeなど\n\nDisney+・Netflixなど\n\nいろいろな動画サービス\n\n---\n\n**③ 予算**\n\n5,000円以内\n\n5,000〜8,000円\n\n10,000円前後\n\n予算より性能重視\n\n[この条件でおすすめを絞る]\n\n条件に合わせて、無駄な出費をせず長く使える1台をおすすめします。",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Google TV Streamer (4K)",
+        "category": "product",
+        "markdown": "Google TV Streamer (4K)",
+        "urls": null
+       },
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Apple TV 4K",
+        "category": "product",
+        "markdown": "Apple TV 4K",
+        "urls": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "error": null
+ },
+ "t007": {
+  "text": "テレビでTVerを見る方法を教えてください",
+  "result": [
+   {
+    "keyword": "テレビでTVerを見る方法を教えてください",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7TVer%E3%82%92%E8%A6%8B%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "datetime": "2026-12-07 03:41:21 +00:00",
+    "markdown": "テレビで「TVer（ティーバー）」を見る方法は、主に3つあります。\n\n一番簡単なのは、**テレビがインターネットに接続できる場合、テレビにTVerアプリを入れる方法**です。\n\nテレビの種類によって接続方法が違うので、順番に説明しますね。\n\n## ① スマートテレビで見る方法\n![[TVer] コネクテッドTVでの視聴がさらに便利に！ テレビ向け「Gガイド」の番組表連携がパナソニック4Kテレビに対応！ レグザ「C350X・V34シリーズ」でのTVer視聴が可能に！ | TVer INC.](https://images.openai.com/static-rsc-4/fU8-Pd2gTGXcyJtos20cgNmeyfOTFAiOmbb85JcszMOr35i0BWvbK2BvStkraSxgP-iI1mKDeaZ20Y0RUk-Qn7uPKMYMw3Va9BcUwxjvTJmhisE-eghsD5UAxVrHG-GTNcvUZxIst47ulBP65ESY7_q7XDv40RyEuqUD-t97PHfVvce83fpb346bp3B2fpoB?purpose=fullsize)![���i.com - �w�\\���L�[�̉E�������ĕ\\�����ꂽTVer��I�����Č��邱�Ƃ��o���܂��x���� REGZA 32V34 [32�C���`] GetBackBeat����̃��r���[�E�]�����e�摜�E�ʐ^�u�����铮��T�C�g�������ăR�X�p���ǂ��v[706468]](https://images.openai.com/static-rsc-4/qStk7q7isu2NvDYqKpD_MxrNBU0BL9IEnOS26q-S-BRPgx63O-iVmU883YLvkn_yZp8BD_sIcRRmNfv3Wkf840ri8aUsReUvRZievcWomEwEmXF3NMkgo4ezZQyKvklSGDDV7BGCnIAXk2nAAjYvmejgx6sw4oXd_hnHkUK8oa1rlpmCDs3jwRz0tMAy6DWw?purpose=fullsize)![BRAVIAで民放の見逃し配信サービス｢TVer(ティーバー)｣を利用できる「TVer テレビアプリ」リリース 。Android TV 搭載BRAVIAの対象機種リスト。 - ソニーが基本的に好き。| ソニーショップくんこく](https://images.openai.com/static-rsc-4/H1eCWcCHqv89gDWO5Tsou2BCLqisssW7OACM-80-2Z6qbFVPvBt3ugRnsnsKlR_V4xYxdgTQJTu8BK36hcuxvB2srD2yCu8FcP9ZO7TF6tot0y0PW7VkGpxbeUa_kB4wfhRsQvGnKTRG30XCGYaMRAmFNj_LhgRpBTuMzDKuzeBb10zOivCgkk6U2dG1ogBX?purpose=fullsize)![TVer、BRAVIA Android TV向けアプリ、配信開始！！！ | 店長のつぶやき日記ハイパぁ...3](https://images.openai.com/static-rsc-4/r28EVadLWnPhXo5s6eHT3J4w3O4qNqMbwdLhGFUtlXet3OKvqmSkuhcgRk77wgbeZiNpE5Ib3UnVUg9Kyxgx182y4ZN0uhmcqmiUoUeZEG7WVgIuZ-Qle0flPqs0R57lCGgBsn7mPNO7Dr_YDZJ4IXEbaqxH6Tah3FgnWaI5Evkr5GR-n9aYoqnskRJ7zm6r?purpose=fullsize)![「TVerテレビアプリ」がパナソニックの4Kテレビ「ビエラ」に対応！ | 株式会社TVerのプレスリリース](https://images.openai.com/static-rsc-4/Rhp9hmKEyXQhHSQHnsL_7kXeoLuEAfFRS7NLevCO9FuYDOnkDQQc-YX3BwrcEexvpEeH_oFJRHWRjMRKWlIwSgKNAjh6sKiWHfNU-BTaxhFMVr8mp-pB2NOj87-rMZCa1gpCBfqPYn7mRZmtEK6h_S-u4P9gUxWMzC-tkUxbbYOqwgbBwLtOlYJ5dRjB0NZf?purpose=fullsize)![画像・写真 TVerを大画面で楽しもう！　TVerのテレビでの視聴方法やオススメ番組をご紹介！(11/12) | WEBザテレビジョン](https://images.openai.com/static-rsc-4/nlzN3PTU0mpWzs6LlaH4PfU6N9gyaVx3ndZSDBOvrnm1YwzZsX34Sf0WVIW1nm5eTQe_OmAn6RVkkscV1_-AImjwwOstoa-p03caQcsnm6MuTtSzxvLWN0gp7JqfnY7yLsYNojhHmvHgeh0mDFEhvzW0n21XajV8I0Zm7n_7XwLnKCmwdiMbIVNJiw7Aygrh?purpose=fullsize)![TVerをテレビで見る方法まとめ！対応テレビ・接続手順を紹介 | TunePat](https://images.openai.com/static-rsc-4/V-3IMoJEgIrS4nf5-61OZ4O_dwRwy79m2yA55Cb15EQRfHbHo67vwHZ_2x7BuMnUZrehFA_36AkJvMzvd5cyXqTeYyIpMMI4o0h0huxZ0oGhArOM7h7duzlp-0rnfn7JgXp78HOytrytT94q5ZRgQF2VSTbnj4tEykDuTAbynUh1yb5b46GEtJlu1jMi1O7D?purpose=fullsize)![スマホでテレビが完全無料「TVer」の使い方 超入門 | アプリオ](https://images.openai.com/static-rsc-4/KvEBWtMBnnP1pkLKDrKmELk8FIt00b16uCEsQ8tc3Xd-QWz4gyqQzYu_17LVRSQnYHG89OciQBantcC_lkB4eoWSsIVKw-vQ3tMj-QN55FJEQYSWeVaw4-9BHeu_Kb0fpai9tMXXJPOGtr6qaRXan9iv2gOqyrXshWwCKFmn2r2AoAgrFmgOVZOXBvaCBQYm?purpose=fullsize)\n\nテレビがインターネット対応のスマートテレビなら、\n\n1. テレビをWi-Fiまたは有線LANでインターネットに接続する。\n2. テレビのホーム画面を開く。\n3. アプリストアから「TVer」を検索する。\n4. TVerアプリをインストールする。\n5. アプリを開いて、見たい番組を選ぶ。\n\nこれで視聴できます。\n\n## ② Amazon Fire TV Stickを使う方法\n![Amazon Fire TV Stick 3. Gen HD2024](https://images.openai.com/static-rsc-4/VRug_ZC5z6gB5Y4tx_Om6DhF5iWX8dfR6yJ3NTHSk1tDOU0p_jTbWc4vYgOCvYpljHn9v24KfdHw8cLiNdBd6N4Yn-qtL2B3N5FjCQ8_Nk4XzCW-rNLgvaptV1SjQu-OMwzriPSwI0nmWIWCQdr-Af7Z8VEWKqJHWOuF2ig0lvEWfHwY1-rOXNiPKHbu7YVT?purpose=fullsize)![how to install a fire stick on a samsung smart tv | TVsBook](https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize)![How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor](https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize)![Amazon Fire TV Stick HD (2026) - WinFuture.de](https://images.openai.com/static-rsc-4/rk7GCne-GuT6zVyTp9rC69s_iCnjLjQrYoZdfXe-J7sOQf9pVUrAhs9Gg58g4Z0O3cgoEhmwxQxremu7Ux9Yl3ZTIdWq9J-tBmYSlJIlihkOZBi3Bi-mK-qfp204j7KqvaTwVXHofr4GMy8aDAhGZ176NJXGnx7C3-givWaJ7L9UDasDou1wxHcpCYM6ixRa?purpose=fullsize)![Your Amazon Fire TV Stick Remote's Home Button Is Hiding A Useful Feature In Plain Sight](https://images.openai.com/static-rsc-4/iwQAYhxAfT2-ti-YdJFJckEE9ZMz4eOALEE1SmAiVJ8A-mct2HyncF62c0xhfGS_ZY-r-u7wD0VtSsNdQ2mhmsQkvPWg0ba77M8cFaFax6l_JrX1tzwlrlwGgaEvx78Bz-HHp5eGn3r-SN5MAVHgdA017ikpru5ioLmJbnbrhgEMLzMQeA6DU1tUuOfvN7KK?purpose=fullsize)![AmazonのFire TV Stickの使い方、NASの動画をTVで視聴する - takerokero blog](https://images.openai.com/static-rsc-4/9NOREf3JMF69k0IKIaxbt6LiJP51tIaPzpBNBU3bcjrwvzYxoNsT06bwSXP41F3SWhNF1pAj2ECNds33r6QfrRUP1FccZowsGvxejVsAoGvXLcOwm6YuzoZuwj9ktPTL42YeLSA4c5XEc_rrLP4E0Wyvk_q3IAfr3Ut0_hbUcaJXrQGyokw16jWfIGPtuhOc?purpose=fullsize)\n\nテレビにTVerアプリが入らない場合は、こちらがおすすめです。\n\n1. Fire TV StickをテレビのHDMI端子に差し込む。\n2. 電源を接続する。\n3. テレビの入力をHDMIに切り替える。\n4. Wi-Fiに接続する。\n5. アプリ検索で「TVer」を探してインストールする。\n\n## ③ スマホからテレビに映す方法\n\nスマホとテレビが対応していれば、画面をテレビに映せる場合もあります。ただし、TVerは機器や接続方法によって映らないことがあるため、Fire TV Stickなどを使う方法が確実です。\n\nTVerは基本的に**無料**で見られます。TVer IDの登録も、番組を見るだけなら必須ではありません。[help.tver.jp](https://help.tver.jp/hc/ja/articles/5108082825241-%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E8%A6%8B%E3%82%8B%E3%81%AB%E3%81%AF%E4%BD%95%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%A7%E3%81%99%E3%81%8B?utm_source=chatgpt.com)[tver.jp](https://tver.jp/_s/campaign/tvapp_promotion/index.html?utm_source=chatgpt.com)\n\n---\n\n## お使いのテレビについて教えてください\n\nテレビに合わせて、リモコンのどのボタンを押すかまで具体的にご案内します。\n\n**テレビのメーカーはどちらですか？**\n\n---\n\n**テレビはインターネットにつながっていますか？**\n\nつながっている\n\nつながっていない\n\nわからない\n\n[この内容で進む]\n\nメーカーが分かれば、できるだけ簡単な方法で説明しますね。",
+    "search_results": [
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://help.tver.jp/hc/ja/articles/5108082825241-%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E8%A6%8B%E3%82%8B%E3%81%AB%E3%81%AF%E4%BD%95%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%A7%E3%81%99%E3%81%8B",
+      "domain": "help.tver.jp",
+      "title": "テレビで見るには何が必要ですか？ – TVerヘルプページ/よくある質問",
+      "description": null,
+      "breadcrumb": "help.tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://help.tver.jp/hc/ja/articles/20080570934937--TVer-%E3%81%AE%E8%A6%96%E8%81%B4%E6%96%B9%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+      "domain": "help.tver.jp",
+      "title": "「TVer」の視聴方法について教えてください – TVerヘルプページ/よくある質問",
+      "description": null,
+      "breadcrumb": "help.tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://help.tver.jp/hc/ja/articles/13800487361945-Amazon-Fire-TV%E3%81%A7%E3%81%AE%E8%A6%96%E8%81%B4%E6%96%B9%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+      "domain": "help.tver.jp",
+      "title": "Amazon Fire TVでの視聴方法について教えてください – TVerヘルプページ/よくある質問",
+      "description": null,
+      "breadcrumb": "help.tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://help.tver.jp/hc/ja/sections/56047937946521-%E8%A6%96%E8%81%B4%E6%96%B9%E6%B3%95",
+      "domain": "help.tver.jp",
+      "title": "視聴方法 – TVerヘルプページ/よくある質問",
+      "description": null,
+      "breadcrumb": "help.tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://help.tver.jp/hc/ja/articles/44050983074841-HDMI%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%82%84%E7%AB%AF%E6%9C%AB%E3%81%AE%E6%A9%9F%E8%83%BD%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%A6%E3%83%9F%E3%83%A9%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E8%A6%96%E8%81%B4%E3%81%AF%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B",
+      "domain": "help.tver.jp",
+      "title": "HDMIケーブルや端末の機能を使用してミラーリング視聴はできますか？ – TVerヘルプページ/よくある質問",
+      "description": null,
+      "breadcrumb": "help.tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://help.tver.jp/hc/ja/articles/222120868-%E6%8E%A8%E5%A5%A8%E7%92%B0%E5%A2%83%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+      "domain": "help.tver.jp",
+      "title": "推奨環境を教えてください – TVerヘルプページ/よくある質問",
+      "description": null,
+      "breadcrumb": "help.tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://help.tver.jp/hc/ja/articles/18805557817497-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+      "domain": "help.tver.jp",
+      "title": "アプリのインストール方法について教えてください – TVerヘルプページ/よくある質問",
+      "description": null,
+      "breadcrumb": "help.tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://tver.jp/_s/campaign/tvapp_promotion/index.html",
+      "domain": "tver.jp",
+      "title": "見逃し無料配信TVer（ティーバー）をテレビの大画面で見る方法",
+      "description": null,
+      "breadcrumb": "tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://tver.jp/tvapp/firetv",
+      "domain": "tver.jp",
+      "title": "インストール方法（Amazon Fire TV シリーズ）",
+      "description": null,
+      "breadcrumb": "tver.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://migokochi.com/tver-on-tv/",
+      "domain": "migokochi.com",
+      "title": "TVerをテレビで見る方法｜対応テレビ・Fire TV Stick・見逃し配信の見方 | 見ごこち",
+      "description": null,
+      "breadcrumb": "migokochi.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://play.google.com/store/apps/details?hl=ja&id=jp.hamitv.hamiand1",
+      "domain": "play.google.com",
+      "title": "TVer(ティーバー) 民放公式テレビ配信サービス - Google Play のアプリ",
+      "description": null,
+      "breadcrumb": "play.google.com"
+     }
+    ],
+    "sources": [
+     {
+      "type": "chat_gpt_source",
+      "title": "テレビで見るには何が必要ですか？",
+      "snippet": null,
+      "domain": "help.tver.jp",
+      "url": "https://help.tver.jp/hc/ja/articles/5108082825241-%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E8%A6%8B%E3%82%8B%E3%81%AB%E3%81%AF%E4%BD%95%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%A7%E3%81%99%E3%81%8B?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "TVerヘルプページ/よくある質問",
+      "publication_date": "2022-03-24 00:00:00 +00:00",
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "見逃し無料配信TVer（ティーバー）をテレビの大画面で見る方法",
+      "snippet": null,
+      "domain": "tver.jp",
+      "url": "https://tver.jp/_s/campaign/tvapp_promotion/index.html?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "tver.jp",
+      "publication_date": null,
+      "markdown": null
+     }
+    ],
+    "fan_out_queries": [
+     "TVer テレビで見る方法 対応テレビ Fire TV Stick 公式"
+    ],
+    "brand_entities": null,
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_images"
+    ],
+    "items_count": 5,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "テレビで「TVer（ティーバー）」を見る方法は、主に3つあります。\n\n一番簡単なのは、**テレビがインターネットに接続できる場合、テレビにTVerアプリを入れる方法**です。\n\nテレビの種類によって接続方法が違うので、順番に説明しますね。\n\n## ① スマートテレビで見る方法\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "markdown": "![[TVer] コネクテッドTVでの視聴がさらに便利に！ テレビ向け「Gガイド」の番組表連携がパナソニック4Kテレビに対応！ レグザ「C350X・V34シリーズ」でのTVer視聴が可能に！ | TVer INC.](https://images.openai.com/static-rsc-4/fU8-Pd2gTGXcyJtos20cgNmeyfOTFAiOmbb85JcszMOr35i0BWvbK2BvStkraSxgP-iI1mKDeaZ20Y0RUk-Qn7uPKMYMw3Va9BcUwxjvTJmhisE-eghsD5UAxVrHG-GTNcvUZxIst47ulBP65ESY7_q7XDv40RyEuqUD-t97PHfVvce83fpb346bp3B2fpoB?purpose=fullsize)![���i.com - �w�\\���L�[�̉E�������ĕ\\�����ꂽTVer��I�����Č��邱�Ƃ��o���܂��x���� REGZA 32V34 [32�C���`] GetBackBeat����̃��r���[�E�]�����e�摜�E�ʐ^�u�����铮��T�C�g�������ăR�X�p���ǂ��v[706468]](https://images.openai.com/static-rsc-4/qStk7q7isu2NvDYqKpD_MxrNBU0BL9IEnOS26q-S-BRPgx63O-iVmU883YLvkn_yZp8BD_sIcRRmNfv3Wkf840ri8aUsReUvRZievcWomEwEmXF3NMkgo4ezZQyKvklSGDDV7BGCnIAXk2nAAjYvmejgx6sw4oXd_hnHkUK8oa1rlpmCDs3jwRz0tMAy6DWw?purpose=fullsize)![BRAVIAで民放の見逃し配信サービス｢TVer(ティーバー)｣を利用できる「TVer テレビアプリ」リリース 。Android TV 搭載BRAVIAの対象機種リスト。 - ソニーが基本的に好き。| ソニーショップくんこく](https://images.openai.com/static-rsc-4/H1eCWcCHqv89gDWO5Tsou2BCLqisssW7OACM-80-2Z6qbFVPvBt3ugRnsnsKlR_V4xYxdgTQJTu8BK36hcuxvB2srD2yCu8FcP9ZO7TF6tot0y0PW7VkGpxbeUa_kB4wfhRsQvGnKTRG30XCGYaMRAmFNj_LhgRpBTuMzDKuzeBb10zOivCgkk6U2dG1ogBX?purpose=fullsize)![TVer、BRAVIA Android TV向けアプリ、配信開始！！！ | 店長のつぶやき日記ハイパぁ...3](https://images.openai.com/static-rsc-4/r28EVadLWnPhXo5s6eHT3J4w3O4qNqMbwdLhGFUtlXet3OKvqmSkuhcgRk77wgbeZiNpE5Ib3UnVUg9Kyxgx182y4ZN0uhmcqmiUoUeZEG7WVgIuZ-Qle0flPqs0R57lCGgBsn7mPNO7Dr_YDZJ4IXEbaqxH6Tah3FgnWaI5Evkr5GR-n9aYoqnskRJ7zm6r?purpose=fullsize)![「TVerテレビアプリ」がパナソニックの4Kテレビ「ビエラ」に対応！ | 株式会社TVerのプレスリリース](https://images.openai.com/static-rsc-4/Rhp9hmKEyXQhHSQHnsL_7kXeoLuEAfFRS7NLevCO9FuYDOnkDQQc-YX3BwrcEexvpEeH_oFJRHWRjMRKWlIwSgKNAjh6sKiWHfNU-BTaxhFMVr8mp-pB2NOj87-rMZCa1gpCBfqPYn7mRZmtEK6h_S-u4P9gUxWMzC-tkUxbbYOqwgbBwLtOlYJ5dRjB0NZf?purpose=fullsize)![画像・写真 TVerを大画面で楽しもう！　TVerのテレビでの視聴方法やオススメ番組をご紹介！(11/12) | WEBザテレビジョン](https://images.openai.com/static-rsc-4/nlzN3PTU0mpWzs6LlaH4PfU6N9gyaVx3ndZSDBOvrnm1YwzZsX34Sf0WVIW1nm5eTQe_OmAn6RVkkscV1_-AImjwwOstoa-p03caQcsnm6MuTtSzxvLWN0gp7JqfnY7yLsYNojhHmvHgeh0mDFEhvzW0n21XajV8I0Zm7n_7XwLnKCmwdiMbIVNJiw7Aygrh?purpose=fullsize)![TVerをテレビで見る方法まとめ！対応テレビ・接続手順を紹介 | TunePat](https://images.openai.com/static-rsc-4/V-3IMoJEgIrS4nf5-61OZ4O_dwRwy79m2yA55Cb15EQRfHbHo67vwHZ_2x7BuMnUZrehFA_36AkJvMzvd5cyXqTeYyIpMMI4o0h0huxZ0oGhArOM7h7duzlp-0rnfn7JgXp78HOytrytT94q5ZRgQF2VSTbnj4tEykDuTAbynUh1yb5b46GEtJlu1jMi1O7D?purpose=fullsize)![スマホでテレビが完全無料「TVer」の使い方 超入門 | アプリオ](https://images.openai.com/static-rsc-4/KvEBWtMBnnP1pkLKDrKmELk8FIt00b16uCEsQ8tc3Xd-QWz4gyqQzYu_17LVRSQnYHG89OciQBantcC_lkB4eoWSsIVKw-vQ3tMj-QN55FJEQYSWeVaw4-9BHeu_Kb0fpai9tMXXJPOGtr6qaRXan9iv2gOqyrXshWwCKFmn2r2AoAgrFmgOVZOXBvaCBQYm?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://tver.co.jp/news/20221118-1.html",
+        "alt": "[TVer] コネクテッドTVでの視聴がさらに便利に！ テレビ向け「Gガイド」の番組表連携がパナソニック4Kテレビに対応！ レグザ「C350X・V34シリーズ」でのTVer視聴が可能に！ | TVer INC.",
+        "image_url": "https://images.openai.com/static-rsc-4/fU8-Pd2gTGXcyJtos20cgNmeyfOTFAiOmbb85JcszMOr35i0BWvbK2BvStkraSxgP-iI1mKDeaZ20Y0RUk-Qn7uPKMYMw3Va9BcUwxjvTJmhisE-eghsD5UAxVrHG-GTNcvUZxIst47ulBP65ESY7_q7XDv40RyEuqUD-t97PHfVvce83fpb346bp3B2fpoB?purpose=fullsize",
+        "markdown": "![[TVer] コネクテッドTVでの視聴がさらに便利に！ テレビ向け「Gガイド」の番組表連携がパナソニック4Kテレビに対応！ レグザ「C350X・V34シリーズ」でのTVer視聴が可能に！ | TVer INC.](https://images.openai.com/static-rsc-4/fU8-Pd2gTGXcyJtos20cgNmeyfOTFAiOmbb85JcszMOr35i0BWvbK2BvStkraSxgP-iI1mKDeaZ20Y0RUk-Qn7uPKMYMw3Va9BcUwxjvTJmhisE-eghsD5UAxVrHG-GTNcvUZxIst47ulBP65ESY7_q7XDv40RyEuqUD-t97PHfVvce83fpb346bp3B2fpoB?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://review.kakaku.com/review/K0001285780/ReviewCD%3D1746355/ImageID%3D706468/",
+        "alt": "���i.com - �w�\\���L�[�̉E�������ĕ\\�����ꂽTVer��I�����Č��邱�Ƃ��o���܂��x���� REGZA 32V34 [32�C���`] GetBackBeat����̃��r���[�E�]�����e�摜�E�ʐ^�u�����铮��T�C�g�������ăR�X�p���ǂ��v[706468]",
+        "image_url": "https://images.openai.com/static-rsc-4/qStk7q7isu2NvDYqKpD_MxrNBU0BL9IEnOS26q-S-BRPgx63O-iVmU883YLvkn_yZp8BD_sIcRRmNfv3Wkf840ri8aUsReUvRZievcWomEwEmXF3NMkgo4ezZQyKvklSGDDV7BGCnIAXk2nAAjYvmejgx6sw4oXd_hnHkUK8oa1rlpmCDs3jwRz0tMAy6DWw?purpose=fullsize",
+        "markdown": "![���i.com - �w�\\���L�[�̉E�������ĕ\\�����ꂽTVer��I�����Č��邱�Ƃ��o���܂��x���� REGZA 32V34 [32�C���`] GetBackBeat����̃��r���[�E�]�����e�摜�E�ʐ^�u�����铮��T�C�g�������ăR�X�p���ǂ��v[706468]](https://images.openai.com/static-rsc-4/qStk7q7isu2NvDYqKpD_MxrNBU0BL9IEnOS26q-S-BRPgx63O-iVmU883YLvkn_yZp8BD_sIcRRmNfv3Wkf840ri8aUsReUvRZievcWomEwEmXF3NMkgo4ezZQyKvklSGDDV7BGCnIAXk2nAAjYvmejgx6sw4oXd_hnHkUK8oa1rlpmCDs3jwRz0tMAy6DWw?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://kunkoku.jp/braviatver-3.html",
+        "alt": "BRAVIAで民放の見逃し配信サービス｢TVer(ティーバー)｣を利用できる「TVer テレビアプリ」リリース 。Android TV 搭載BRAVIAの対象機種リスト。 - ソニーが基本的に好き。| ソニーショップくんこく",
+        "image_url": "https://images.openai.com/static-rsc-4/H1eCWcCHqv89gDWO5Tsou2BCLqisssW7OACM-80-2Z6qbFVPvBt3ugRnsnsKlR_V4xYxdgTQJTu8BK36hcuxvB2srD2yCu8FcP9ZO7TF6tot0y0PW7VkGpxbeUa_kB4wfhRsQvGnKTRG30XCGYaMRAmFNj_LhgRpBTuMzDKuzeBb10zOivCgkk6U2dG1ogBX?purpose=fullsize",
+        "markdown": "![BRAVIAで民放の見逃し配信サービス｢TVer(ティーバー)｣を利用できる「TVer テレビアプリ」リリース 。Android TV 搭載BRAVIAの対象機種リスト。 - ソニーが基本的に好き。| ソニーショップくんこく](https://images.openai.com/static-rsc-4/H1eCWcCHqv89gDWO5Tsou2BCLqisssW7OACM-80-2Z6qbFVPvBt3ugRnsnsKlR_V4xYxdgTQJTu8BK36hcuxvB2srD2yCu8FcP9ZO7TF6tot0y0PW7VkGpxbeUa_kB4wfhRsQvGnKTRG30XCGYaMRAmFNj_LhgRpBTuMzDKuzeBb10zOivCgkk6U2dG1ogBX?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.call-t.co.jp/tenchoblog/entry/27791.html",
+        "alt": "TVer、BRAVIA Android TV向けアプリ、配信開始！！！ | 店長のつぶやき日記ハイパぁ...3",
+        "image_url": "https://images.openai.com/static-rsc-4/r28EVadLWnPhXo5s6eHT3J4w3O4qNqMbwdLhGFUtlXet3OKvqmSkuhcgRk77wgbeZiNpE5Ib3UnVUg9Kyxgx182y4ZN0uhmcqmiUoUeZEG7WVgIuZ-Qle0flPqs0R57lCGgBsn7mPNO7Dr_YDZJ4IXEbaqxH6Tah3FgnWaI5Evkr5GR-n9aYoqnskRJ7zm6r?purpose=fullsize",
+        "markdown": "![TVer、BRAVIA Android TV向けアプリ、配信開始！！！ | 店長のつぶやき日記ハイパぁ...3](https://images.openai.com/static-rsc-4/r28EVadLWnPhXo5s6eHT3J4w3O4qNqMbwdLhGFUtlXet3OKvqmSkuhcgRk77wgbeZiNpE5Ib3UnVUg9Kyxgx182y4ZN0uhmcqmiUoUeZEG7WVgIuZ-Qle0flPqs0R57lCGgBsn7mPNO7Dr_YDZJ4IXEbaqxH6Tah3FgnWaI5Evkr5GR-n9aYoqnskRJ7zm6r?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://prtimes.jp/main/html/rd/p/000000076.000002492.html",
+        "alt": "「TVerテレビアプリ」がパナソニックの4Kテレビ「ビエラ」に対応！ | 株式会社TVerのプレスリリース",
+        "image_url": "https://images.openai.com/static-rsc-4/Rhp9hmKEyXQhHSQHnsL_7kXeoLuEAfFRS7NLevCO9FuYDOnkDQQc-YX3BwrcEexvpEeH_oFJRHWRjMRKWlIwSgKNAjh6sKiWHfNU-BTaxhFMVr8mp-pB2NOj87-rMZCa1gpCBfqPYn7mRZmtEK6h_S-u4P9gUxWMzC-tkUxbbYOqwgbBwLtOlYJ5dRjB0NZf?purpose=fullsize",
+        "markdown": "![「TVerテレビアプリ」がパナソニックの4Kテレビ「ビエラ」に対応！ | 株式会社TVerのプレスリリース](https://images.openai.com/static-rsc-4/Rhp9hmKEyXQhHSQHnsL_7kXeoLuEAfFRS7NLevCO9FuYDOnkDQQc-YX3BwrcEexvpEeH_oFJRHWRjMRKWlIwSgKNAjh6sKiWHfNU-BTaxhFMVr8mp-pB2NOj87-rMZCa1gpCBfqPYn7mRZmtEK6h_S-u4P9gUxWMzC-tkUxbbYOqwgbBwLtOlYJ5dRjB0NZf?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://thetv.jp/news/detail/1138598/11784957/",
+        "alt": "画像・写真 TVerを大画面で楽しもう！　TVerのテレビでの視聴方法やオススメ番組をご紹介！(11/12) | WEBザテレビジョン",
+        "image_url": "https://images.openai.com/static-rsc-4/nlzN3PTU0mpWzs6LlaH4PfU6N9gyaVx3ndZSDBOvrnm1YwzZsX34Sf0WVIW1nm5eTQe_OmAn6RVkkscV1_-AImjwwOstoa-p03caQcsnm6MuTtSzxvLWN0gp7JqfnY7yLsYNojhHmvHgeh0mDFEhvzW0n21XajV8I0Zm7n_7XwLnKCmwdiMbIVNJiw7Aygrh?purpose=fullsize",
+        "markdown": "![画像・写真 TVerを大画面で楽しもう！　TVerのテレビでの視聴方法やオススメ番組をご紹介！(11/12) | WEBザテレビジョン](https://images.openai.com/static-rsc-4/nlzN3PTU0mpWzs6LlaH4PfU6N9gyaVx3ndZSDBOvrnm1YwzZsX34Sf0WVIW1nm5eTQe_OmAn6RVkkscV1_-AImjwwOstoa-p03caQcsnm6MuTtSzxvLWN0gp7JqfnY7yLsYNojhHmvHgeh0mDFEhvzW0n21XajV8I0Zm7n_7XwLnKCmwdiMbIVNJiw7Aygrh?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.tunepat-video.jp/guide/watch-tver-on-tv.html",
+        "alt": "TVerをテレビで見る方法まとめ！対応テレビ・接続手順を紹介 | TunePat",
+        "image_url": "https://images.openai.com/static-rsc-4/V-3IMoJEgIrS4nf5-61OZ4O_dwRwy79m2yA55Cb15EQRfHbHo67vwHZ_2x7BuMnUZrehFA_36AkJvMzvd5cyXqTeYyIpMMI4o0h0huxZ0oGhArOM7h7duzlp-0rnfn7JgXp78HOytrytT94q5ZRgQF2VSTbnj4tEykDuTAbynUh1yb5b46GEtJlu1jMi1O7D?purpose=fullsize",
+        "markdown": "![TVerをテレビで見る方法まとめ！対応テレビ・接続手順を紹介 | TunePat](https://images.openai.com/static-rsc-4/V-3IMoJEgIrS4nf5-61OZ4O_dwRwy79m2yA55Cb15EQRfHbHo67vwHZ_2x7BuMnUZrehFA_36AkJvMzvd5cyXqTeYyIpMMI4o0h0huxZ0oGhArOM7h7duzlp-0rnfn7JgXp78HOytrytT94q5ZRgQF2VSTbnj4tEykDuTAbynUh1yb5b46GEtJlu1jMi1O7D?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://appllio.com/introduction-of-tver",
+        "alt": "スマホでテレビが完全無料「TVer」の使い方 超入門 | アプリオ",
+        "image_url": "https://images.openai.com/static-rsc-4/KvEBWtMBnnP1pkLKDrKmELk8FIt00b16uCEsQ8tc3Xd-QWz4gyqQzYu_17LVRSQnYHG89OciQBantcC_lkB4eoWSsIVKw-vQ3tMj-QN55FJEQYSWeVaw4-9BHeu_Kb0fpai9tMXXJPOGtr6qaRXan9iv2gOqyrXshWwCKFmn2r2AoAgrFmgOVZOXBvaCBQYm?purpose=fullsize",
+        "markdown": "![スマホでテレビが完全無料「TVer」の使い方 超入門 | アプリオ](https://images.openai.com/static-rsc-4/KvEBWtMBnnP1pkLKDrKmELk8FIt00b16uCEsQ8tc3Xd-QWz4gyqQzYu_17LVRSQnYHG89OciQBantcC_lkB4eoWSsIVKw-vQ3tMj-QN55FJEQYSWeVaw4-9BHeu_Kb0fpai9tMXXJPOGtr6qaRXan9iv2gOqyrXshWwCKFmn2r2AoAgrFmgOVZOXBvaCBQYm?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n\nテレビがインターネット対応のスマートテレビなら、\n\n1. テレビをWi-Fiまたは有線LANでインターネットに接続する。\n2. テレビのホーム画面を開く。\n3. アプリストアから「TVer」を検索する。\n4. TVerアプリをインストールする。\n5. アプリを開いて、見たい番組を選ぶ。\n\nこれで視聴できます。\n\n## ② Amazon Fire TV Stickを使う方法\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 2,
+      "rank_absolute": 4,
+      "markdown": "![Amazon Fire TV Stick 3. Gen HD2024](https://images.openai.com/static-rsc-4/VRug_ZC5z6gB5Y4tx_Om6DhF5iWX8dfR6yJ3NTHSk1tDOU0p_jTbWc4vYgOCvYpljHn9v24KfdHw8cLiNdBd6N4Yn-qtL2B3N5FjCQ8_Nk4XzCW-rNLgvaptV1SjQu-OMwzriPSwI0nmWIWCQdr-Af7Z8VEWKqJHWOuF2ig0lvEWfHwY1-rOXNiPKHbu7YVT?purpose=fullsize)![how to install a fire stick on a samsung smart tv | TVsBook](https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize)![How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor](https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize)![Amazon Fire TV Stick HD (2026) - WinFuture.de](https://images.openai.com/static-rsc-4/rk7GCne-GuT6zVyTp9rC69s_iCnjLjQrYoZdfXe-J7sOQf9pVUrAhs9Gg58g4Z0O3cgoEhmwxQxremu7Ux9Yl3ZTIdWq9J-tBmYSlJIlihkOZBi3Bi-mK-qfp204j7KqvaTwVXHofr4GMy8aDAhGZ176NJXGnx7C3-givWaJ7L9UDasDou1wxHcpCYM6ixRa?purpose=fullsize)![Your Amazon Fire TV Stick Remote's Home Button Is Hiding A Useful Feature In Plain Sight](https://images.openai.com/static-rsc-4/iwQAYhxAfT2-ti-YdJFJckEE9ZMz4eOALEE1SmAiVJ8A-mct2HyncF62c0xhfGS_ZY-r-u7wD0VtSsNdQ2mhmsQkvPWg0ba77M8cFaFax6l_JrX1tzwlrlwGgaEvx78Bz-HHp5eGn3r-SN5MAVHgdA017ikpru5ioLmJbnbrhgEMLzMQeA6DU1tUuOfvN7KK?purpose=fullsize)![AmazonのFire TV Stickの使い方、NASの動画をTVで視聴する - takerokero blog](https://images.openai.com/static-rsc-4/9NOREf3JMF69k0IKIaxbt6LiJP51tIaPzpBNBU3bcjrwvzYxoNsT06bwSXP41F3SWhNF1pAj2ECNds33r6QfrRUP1FccZowsGvxejVsAoGvXLcOwm6YuzoZuwj9ktPTL42YeLSA4c5XEc_rrLP4E0Wyvk_q3IAfr3Ut0_hbUcaJXrQGyokw16jWfIGPtuhOc?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.sabi-online.at/amazon-fire-tv-stick-3.-gen-hd2024/116527",
+        "alt": "Amazon Fire TV Stick 3. Gen HD2024",
+        "image_url": "https://images.openai.com/static-rsc-4/VRug_ZC5z6gB5Y4tx_Om6DhF5iWX8dfR6yJ3NTHSk1tDOU0p_jTbWc4vYgOCvYpljHn9v24KfdHw8cLiNdBd6N4Yn-qtL2B3N5FjCQ8_Nk4XzCW-rNLgvaptV1SjQu-OMwzriPSwI0nmWIWCQdr-Af7Z8VEWKqJHWOuF2ig0lvEWfHwY1-rOXNiPKHbu7YVT?purpose=fullsize",
+        "markdown": "![Amazon Fire TV Stick 3. Gen HD2024](https://images.openai.com/static-rsc-4/VRug_ZC5z6gB5Y4tx_Om6DhF5iWX8dfR6yJ3NTHSk1tDOU0p_jTbWc4vYgOCvYpljHn9v24KfdHw8cLiNdBd6N4Yn-qtL2B3N5FjCQ8_Nk4XzCW-rNLgvaptV1SjQu-OMwzriPSwI0nmWIWCQdr-Af7Z8VEWKqJHWOuF2ig0lvEWfHwY1-rOXNiPKHbu7YVT?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.tvsbook.com/threads/how-to-install-a-fire-stick-on-a-samsung-smart-tv.5040/",
+        "alt": "how to install a fire stick on a samsung smart tv | TVsBook",
+        "image_url": "https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize",
+        "markdown": "![how to install a fire stick on a samsung smart tv | TVsBook](https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.techadvisor.com/article/730575/how-to-use-an-amazon-fire-tv-stick.html",
+        "alt": "How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor",
+        "image_url": "https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize",
+        "markdown": "![How to use an Amazon Fire TV Stick: Set up & Install Apps - Tech Advisor](https://images.openai.com/static-rsc-4/glyB_MgFFK5dqFt4EHc4QYyMvNThYNZv7cLmiyvqvJv4Qgzy2VF974kf585qA3XtVDMxp5beZAxVTDqaWQg7qMdT0NoW52AyYOfrTHimi-5bPc1VByVzheqztYCQGto1knNx5p5hFNmLXVLkIyNSNDWlCv7RN6THomx9fLQiqkR0RjilZGi1beeic0G9996J?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://winfuture.de/screenshots/Amazon-Fire-TV-Stick-HD-2026-31392-1.html",
+        "alt": "Amazon Fire TV Stick HD (2026) - WinFuture.de",
+        "image_url": "https://images.openai.com/static-rsc-4/rk7GCne-GuT6zVyTp9rC69s_iCnjLjQrYoZdfXe-J7sOQf9pVUrAhs9Gg58g4Z0O3cgoEhmwxQxremu7Ux9Yl3ZTIdWq9J-tBmYSlJIlihkOZBi3Bi-mK-qfp204j7KqvaTwVXHofr4GMy8aDAhGZ176NJXGnx7C3-givWaJ7L9UDasDou1wxHcpCYM6ixRa?purpose=fullsize",
+        "markdown": "![Amazon Fire TV Stick HD (2026) - WinFuture.de](https://images.openai.com/static-rsc-4/rk7GCne-GuT6zVyTp9rC69s_iCnjLjQrYoZdfXe-J7sOQf9pVUrAhs9Gg58g4Z0O3cgoEhmwxQxremu7Ux9Yl3ZTIdWq9J-tBmYSlJIlihkOZBi3Bi-mK-qfp204j7KqvaTwVXHofr4GMy8aDAhGZ176NJXGnx7C3-givWaJ7L9UDasDou1wxHcpCYM6ixRa?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://tech.yahoo.com/home-entertainment/tvs/articles/amazon-fire-tv-stick-remotes-001700053.html",
+        "alt": "Your Amazon Fire TV Stick Remote's Home Button Is Hiding A Useful Feature In Plain Sight",
+        "image_url": "https://images.openai.com/static-rsc-4/iwQAYhxAfT2-ti-YdJFJckEE9ZMz4eOALEE1SmAiVJ8A-mct2HyncF62c0xhfGS_ZY-r-u7wD0VtSsNdQ2mhmsQkvPWg0ba77M8cFaFax6l_JrX1tzwlrlwGgaEvx78Bz-HHp5eGn3r-SN5MAVHgdA017ikpru5ioLmJbnbrhgEMLzMQeA6DU1tUuOfvN7KK?purpose=fullsize",
+        "markdown": "![Your Amazon Fire TV Stick Remote's Home Button Is Hiding A Useful Feature In Plain Sight](https://images.openai.com/static-rsc-4/iwQAYhxAfT2-ti-YdJFJckEE9ZMz4eOALEE1SmAiVJ8A-mct2HyncF62c0xhfGS_ZY-r-u7wD0VtSsNdQ2mhmsQkvPWg0ba77M8cFaFax6l_JrX1tzwlrlwGgaEvx78Bz-HHp5eGn3r-SN5MAVHgdA017ikpru5ioLmJbnbrhgEMLzMQeA6DU1tUuOfvN7KK?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://takerokero.net/archives/2017/02/10-220000.php",
+        "alt": "AmazonのFire TV Stickの使い方、NASの動画をTVで視聴する - takerokero blog",
+        "image_url": "https://images.openai.com/static-rsc-4/9NOREf3JMF69k0IKIaxbt6LiJP51tIaPzpBNBU3bcjrwvzYxoNsT06bwSXP41F3SWhNF1pAj2ECNds33r6QfrRUP1FccZowsGvxejVsAoGvXLcOwm6YuzoZuwj9ktPTL42YeLSA4c5XEc_rrLP4E0Wyvk_q3IAfr3Ut0_hbUcaJXrQGyokw16jWfIGPtuhOc?purpose=fullsize",
+        "markdown": "![AmazonのFire TV Stickの使い方、NASの動画をTVで視聴する - takerokero blog](https://images.openai.com/static-rsc-4/9NOREf3JMF69k0IKIaxbt6LiJP51tIaPzpBNBU3bcjrwvzYxoNsT06bwSXP41F3SWhNF1pAj2ECNds33r6QfrRUP1FccZowsGvxejVsAoGvXLcOwm6YuzoZuwj9ktPTL42YeLSA4c5XEc_rrLP4E0Wyvk_q3IAfr3Ut0_hbUcaJXrQGyokw16jWfIGPtuhOc?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\n\nテレビにTVerアプリが入らない場合は、こちらがおすすめです。\n\n1. Fire TV StickをテレビのHDMI端子に差し込む。\n2. 電源を接続する。\n3. テレビの入力をHDMIに切り替える。\n4. Wi-Fiに接続する。\n5. アプリ検索で「TVer」を探してインストールする。\n\n## ③ スマホからテレビに映す方法\n\nスマホとテレビが対応していれば、画面をテレビに映せる場合もあります。ただし、TVerは機器や接続方法によって映らないことがあるため、Fire TV Stickなどを使う方法が確実です。\n\nTVerは基本的に**無料**で見られます。TVer IDの登録も、番組を見るだけなら必須ではありません。[help.tver.jp](https://help.tver.jp/hc/ja/articles/5108082825241-%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E8%A6%8B%E3%82%8B%E3%81%AB%E3%81%AF%E4%BD%95%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%A7%E3%81%99%E3%81%8B?utm_source=chatgpt.com)[tver.jp](https://tver.jp/_s/campaign/tvapp_promotion/index.html?utm_source=chatgpt.com)\n\n---\n\n## お使いのテレビについて教えてください\n\nテレビに合わせて、リモコンのどのボタンを押すかまで具体的にご案内します。\n\n**テレビのメーカーはどちらですか？**\n\n---\n\n**テレビはインターネットにつながっていますか？**\n\nつながっている\n\nつながっていない\n\nわからない\n\n[この内容で進む]\n\nメーカーが分かれば、できるだけ簡単な方法で説明しますね。",
+      "sources": [
+       {
+        "type": "chat_gpt_source",
+        "title": "テレビで見るには何が必要ですか？",
+        "snippet": null,
+        "domain": "help.tver.jp",
+        "url": "https://help.tver.jp/hc/ja/articles/5108082825241-%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7%E8%A6%8B%E3%82%8B%E3%81%AB%E3%81%AF%E4%BD%95%E3%81%8C%E5%BF%85%E8%A6%81%E3%81%A7%E3%81%99%E3%81%8B?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "TVerヘルプページ/よくある質問",
+        "publication_date": "2022-03-24 00:00:00 +00:00",
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": "見逃し無料配信TVer（ティーバー）をテレビの大画面で見る方法",
+        "snippet": null,
+        "domain": "tver.jp",
+        "url": "https://tver.jp/_s/campaign/tvapp_promotion/index.html?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "tver.jp",
+        "publication_date": null,
+        "markdown": null
+       }
+      ],
+      "brand_entities": null
+     }
+    ]
+   }
+  ],
+  "error": null
+ },
+ "t011": {
+  "text": "離れて暮らす親がテレビでYouTubeを見られるようにしたいです。何を送ればいいですか？",
+  "result": [
+   {
+    "keyword": "離れて暮らす親がテレビでYouTubeを見られるようにしたいです。何を送ればいいですか？",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=%E9%9B%A2%E3%82%8C%E3%81%A6%E6%9A%AE%E3%82%89%E3%81%99%E8%A6%AA%E3%81%8C%E3%83%86%E3%83%AC%E3%83%93%E3%81%A7YouTube%E3%82%92%E8%A6%8B%E3%82%89%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82%E4%BD%95%E3%82%92%E9%80%81%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F",
+    "datetime": "2026-12-07 03:41:44 +00:00",
+    "markdown": "離れて暮らす親御さんに送るなら、\\*\\*「テレビに挿すだけでYouTubeが見られるストリーミング端末」\\*\\*がおすすめです。\n\nテレビを買い替える必要はありません。インターネット環境（Wi-Fi）があれば、今あるテレビでYouTubeを楽しめるようになります。\n\n私なら、親御さんが機械に詳しくないことを考えて、設定が簡単で、リモコンで操作できるものを選びます。\n\n## おすすめの機器\n\n\n\n**① Amazon Fire TV Stick HD**\n\n(YouTubeだけならこれで十分)\n\n# ￥3,980\n\nAmazon公式サイト + その他\n\n- フルHDテレビ向け\n- 専用リモコン付き\n- 比較的安価\n\n---\n\n\n\n**② Amazon Fire TV Stick 4K Select**\n\n(私のおすすめ)\n\n# ￥5,200\n\n楽天市場 - 電子問屋ワールドいち + その他\n\n- 4Kテレビにも対応\n- 音声検索ができる\n- YouTube以外の動画サービスにも対応\n\n---\n\n\n\n**③ Google TV Streamer 4K**\n\n# ￥24,500\n\nケーズデンキオンラインショップ + その他\n\n- Googleのサービスとの連携に便利\n- 据え置き型でスティックより大きい\n- HDMIケーブルは別途必要\n\n## 送る前に確認したいこと\n\n次の3点だけ確認してください。\n\n1. **テレビにHDMI端子があるか**（テレビの横や裏にある横長の差し込み口）\n2. **実家にWi-Fiがあるか**（インターネット契約が必要）\n3. **テレビが4K対応か**（分からなければHDモデルでも大丈夫です）\n\n## 実は、送るなら設定まで済ませるのがおすすめ\n\n親御さんが機械に不慣れなら、次のようにしておくと親切です。\n\n- 自分のところで一度接続・初期設定する\n- YouTubeアプリを使える状態にする\n- リモコンの使い方を紙に書いて同封する\n- テレビのHDMI端子に挿す場所を写真で説明する\n\nYouTubeを見るだけなら、親御さん自身のGoogleアカウントでログインしなくても利用できます。ログインすれば、お気に入りや登録チャンネルも使えます。\n\n## 3つだけ教えてください\n\n親御さんにぴったりの機器を絞り込みたいです。\n\n**① 親御さんのテレビは？**\n\n4Kテレビ\n\n普通の液晶テレビ\n\nわからない\n\n---\n\n**② 実家にWi-Fiはありますか？**\n\nある\n\nない\n\nわからない\n\n---\n\n**③ 親御さんの機械操作は？**\n\n機械は苦手・スマホもあまり使わない\n\nスマホは普通に使える\n\nある程度自分で設定できる\n\n[この条件でおすすめを絞る]\n\nこの3点が分かれば、買って送るだけで済むように、具体的な機種と準備方法を提案できます。",
+    "search_results": [
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.vodnav.com/tv-setsuzoku/",
+      "domain": "www.vodnav.com",
+      "title": "動画配信サービスをテレビで見る方法｜テレビのアプリ・Fire TV・Google TV Streamer・Apple TV・HDMI接続の条件（2026年10月） | VODナビ｜動画配信サービスの比較・選び方ガイド",
+      "description": null,
+      "breadcrumb": "www.vodnav.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://support.google.com/googletv/answer/15273676?hl=ja",
+      "domain": "support.google.com",
+      "title": "Google TV Streamer（4K）のご紹介 - Google TV ヘルプ",
+      "description": null,
+      "breadcrumb": "support.google.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://appllio.com/amazon-fire-tv-youtube",
+      "domain": "appllio.com",
+      "title": "Fire TV Stick（ファイヤースティック）でYouTubeを観る3つの方法まとめ | アプリオ",
+      "description": null,
+      "breadcrumb": "appllio.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://appllio.com/watch-youtube-on-tv",
+      "domain": "appllio.com",
+      "title": "テレビでYouTubeを見るには何が必要？ 6つの方法を試して利便性とコスパを比較してみた | アプリオ",
+      "description": null,
+      "breadcrumb": "appllio.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://kadenosusume.com/tv/tv-netflix-youtube/",
+      "domain": "kadenosusume.com",
+      "title": "テレビでNetflix・YouTubeを見る方法｜内蔵アプリが終わったらスティック。Fire TV・Google TVの選び方｜家電のおすすめ 後悔ゼロ",
+      "description": null,
+      "breadcrumb": "kadenosusume.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://store.google.com/jp/product/google_tv_streamer?hl=ja",
+      "domain": "store.google.com",
+      "title": "Google TV Streamer (4K)",
+      "description": null,
+      "breadcrumb": "store.google.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://migokochi.com/youtube-on-tv/",
+      "domain": "migokochi.com",
+      "title": "YouTubeをテレビで見る方法｜スマートテレビ・古いテレビ・スマホから | 見ごこち",
+      "description": null,
+      "breadcrumb": "migokochi.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://digital-kurashi.com/tv-youtube-device-check-before-buying/",
+      "domain": "digital-kurashi.com",
+      "title": "テレビでYouTubeを見る機器は必要？買う前の確認 | デジタル暮らし術",
+      "description": null,
+      "breadcrumb": "digital-kurashi.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://mihoudai-erabi.com/tv-douga-haishin-mikata/",
+      "domain": "mihoudai-erabi.com",
+      "title": "テレビで動画配信サービスを見る方法｜Fire TV Stick・Google TV・Apple TVを比較〖2026年10月〗 | 見放題えらび",
+      "description": null,
+      "breadcrumb": "mihoudai-erabi.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.amazon.co.jp/amazon-fire-tv-stick-4k-select-4k%E3%81%AE%E9%AB%98%E7%94%BB%E8%B3%AA%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC/dp/B0G2TXCWFH",
+      "domain": "www.amazon.co.jp",
+      "title": "Amazon Fire TV Stick 4K Select(セレクト)",
+      "description": null,
+      "breadcrumb": "www.amazon.co.jp"
+     }
+    ],
+    "sources": null,
+    "fan_out_queries": [
+     "日本 Fire TV Stick 4K Select HD Google TV Streamer 4K YouTube テレビ 接続 使い方 価格 2026"
+    ],
+    "brand_entities": [
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Amazon Fire TV Stick HD",
+      "category": "product",
+      "markdown": "Amazon Fire TV Stick HD",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Amazon Fire TV Stick 4K Select",
+      "category": "product",
+      "markdown": "Amazon Fire TV Stick 4K Select",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Google TV Streamer 4K",
+      "category": "product",
+      "markdown": "Google TV Streamer 4K",
+      "urls": null
+     }
+    ],
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_images",
+     "chat_gpt_products"
+    ],
+    "items_count": 9,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "離れて暮らす親御さんに送るなら、\\*\\*「テレビに挿すだけでYouTubeが見られるストリーミング端末」\\*\\*がおすすめです。\n\nテレビを買い替える必要はありません。インターネット環境（Wi-Fi）があれば、今あるテレビでYouTubeを楽しめるようになります。\n\n私なら、親御さんが機械に詳しくないことを考えて、設定が簡単で、リモコンで操作できるものを選びます。\n\n## おすすめの機器\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n\n**① Amazon Fire TV Stick HD**\n\n(YouTubeだけならこれで十分)\n\n# ￥3,980\n\nAmazon公式サイト + その他\n\n- フルHDテレビ向け\n- 専用リモコン付き\n- 比較的安価\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Amazon Fire TV Stick HD",
+        "category": "product",
+        "markdown": "Amazon Fire TV Stick HD",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 2,
+      "rank_absolute": 4,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\n\n**② Amazon Fire TV Stick 4K Select**\n\n(私のおすすめ)\n\n# ￥5,200\n\n楽天市場 - 電子問屋ワールドいち + その他\n\n- 4Kテレビにも対応\n- 音声検索ができる\n- YouTube以外の動画サービスにも対応\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Amazon Fire TV Stick 4K Select",
+        "category": "product",
+        "markdown": "Amazon Fire TV Stick 4K Select",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 3,
+      "rank_absolute": 6,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 4,
+      "rank_absolute": 7,
+      "markdown": "\n\n**③ Google TV Streamer 4K**\n\n# ￥24,500\n\nケーズデンキオンラインショップ + その他\n\n- Googleのサービスとの連携に便利\n- 据え置き型でスティックより大きい\n- HDMIケーブルは別途必要\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Google TV Streamer 4K",
+        "category": "product",
+        "markdown": "Google TV Streamer 4K",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_products",
+      "rank_group": 1,
+      "rank_absolute": 8,
+      "items": [
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "6523099839370081449",
+        "merchants": "Amazon公式サイト + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:BF0vIWv3oEeglMkK5l07iuetitE2GhW4F3supu9PW4hqktP1OEOhUNJ7V9rAAFNsNY4NSA9gFgINTKQUki8bQ-sPSZNRX7Y_rdj2Ko6BG3lWqoHlZ4x4-NU6ZDZlJGf5BGg46YAPPi6SiMManeg1l21c_Wp-29QyMaFLH1FZx17MG1XRQCEbIYOR7-_CJmZ3fWCGgNS0A_MI0s3AiiDdtmLv8ucCvgFF_hyCnPZeMNgWXS1g7IHQORZY88AkdNmQffePMx3JkQ6Vrc5l5AJfZ-17swIWWJQUleI-SKG-ut6bPhsKbpZnLKiN0wjlPzMNbuLF03Bws6QyQwuWqPS4Yx87uNpJ7qoySQRtK8ztI9ffL4bAmpI9B934fGZOQodPUznp5Pqa3G-cYMYV3lypmsdpAVTmDN7uGP13N6wo9LnESh13v2WqxWujf8-zYEt1f1h5nOmfc-US7N1iHLbksJMC-xp3Af0_tIrClbBOyen434SHOUeSIGNizlP_GOEhHkjCvQAyiShc7_T5D8BLzRGsdSraxFyq5at7ZztANCAoQoV2VpBq5_bjuy9LPTv25ca4GFXIwCw9cogsWSnx6qM22Mg0dbMAIEcah_YL0vkJVQiqRGHkD3K1V2ec6C_-OvuPtxICKNUr2K8KVZjLCxjWZ2qq9wUnpcTkhPjVpbCYdlvd3rnZBkeujJKvskrglqrO4RssEJ9nGNWO6DFuEJ2a6rx5wy8wXhmwlcEaOC4l3cekXqUm8d4ytIVD6bPCa0JeFlwIgL0h_ElXYddES_JdCdTKhaRNv7AH0SFV0sRUh3ttytL-FUyEDLxG5iF4z7w5BG1wo6YMRf1XoojpF47SeFsN1rz1E54mZff0Y5Ojxb1rw-tDXLhVAKQA7RneNfyUyQkbUV4oHsmuPmga-6b_7pYVPmQxoANUXp8cAgvORHCAm-TdQjb4DnUOyJIXG3vzokcGWsxuDB9rc9Y4I0Pz0W_wcUfKl5y-qvFNTYaRIa3tbN3ppMuDMGwjqQ8vtebW6k-srcZd9Hcw2OFlLB_cqK7b4k2pmgIpyaMB0Lo_A4lM181YC5c5cyZ4RtDs7J-gBn2p0C8l72iihQIQGetVafNPX5QWHjvawqWGkZKP4XvFJXTtcJ5fN5wv5t-BS4DRFPo_-6H13_kHYKT9wbWk_ggBRT9oBATy4_Cjb8BDqQlJ5JJNpWZOFjcKBVEtuiPH7bFsEnsdHpY2IZE3jdG_Q8xrzfgt29T6YitF6h2bhLwWvlLtg1sUakHkPCRoqyr4HM1Cd-H-QqCH4vDq8EXO552dE4I86M0tE2a6fAhC8JxGJNKwwct92A-iBB9_QOmVPvojB4W_25ZWIaZLxMuo3ZoGkPXwR1Tts8TDhli4SUzmAFNGHqjpVTw2dBoEP1__sE26BtSRO1owHI7pV6Yf3-rM3NILx_nFTqhZIriH7Wn_GF_zhWl6_6MvslQGDP9DH0R918dYoXceGemW0KEyyCLPA327amSUmNi8H74hamuoMmYROITb6GB77VjOpe712iBGiJ1C_PDBCS5yO8qCIfUmrKXOIv-rSBBpCglk9Vrlu1Qq5dYVA56mrorD-c6xsuPxF0Ps8iepPmPOnSQEQQmykmJf4yxF7gEGQ3zPzOZRb4GckCb3PSpPVYVJFaGSmPmaFIt2XpDrouY7sodOLRHa163T16YP_NMTcDkvCuGRFeKeLTvrLKZQlt4TITD8mYmoUvp0_ncayVcOHKpjZ0HMmRpESPErTGa4k4sj86LS68aDd2-vWtJfvv5qijdJB-owLLuiQP2CDe6R1CdA0iiN3FN8XVwq90jT2AiQxWH0iGglS-W8bwJ6xlAbC_fx8Jl_ZOubLuTALRAbZW--y9XprxPOU94LBSv2lQm09jfEGPcNhWmAz31TZVfNYBVcIORkgre76Wh8MDXdSSr_xcuTeehjr6sO8aymES6O32eS6cOehQ5NHqK_Aa5zxUU1VY8N5uPoCXKZnS12FKEcvXWiqJS5GMVyHLIWEo2IrtB71uTSiG6Oxo-sWpZ-Tdilio6IZZnffRdQx8F35oursixcJBkjfvCu-v5GW6B5D4Ve_3bnNufsxS1wEimkfyi6hM51qmL7a5o-Ew5ySxb7zlnaUk4gBLz8htvGjMkxKMoKY_rhoXL4E1zmGzEwUs47jU6zLx3KlrNu_seuJ7CzWgBlC0bCTvU8AuTQapFXnwCYQezzS6IgRtGNW-opN-IysbqkrQ1q7m3rAlzwXrEnLyZ6KINVpuP3tPGv1dkwrPEBTqxSeH8CjQfj3gpnEMqHuFQ4oZLjqvbZV-V0I7N8yeAldaIRIZeIHIL9Ffn-lfN5GZCrzyI_dxsx6MVl7ujiMmlHt4YXb_TMidnhy6v5MonxJzZJuTOH1Ha206XHVWzPfxU5QErK1ilclwLl4KcEPmI7ZbUfeafYwdwV9mcaHDea49Fn2wdcUeNGfdX3iGYv1HvIExTf7hY_Hg9kHIVt53IGbQA60CCzoCnVYRfHYm5uHfnO1Yx9vmPz_6liqb2ImUJzE6knOf5jKjKDuqMQSoNVP8ivpxFrzS8tPT_QF_92FltC_j8dW_F98ALg6GzXXIEN_pZymIFx0xlBR5Xqd-I",
+        "title": "① Amazon Fire TV Stick HD",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.7,
+         "votes_count": 757,
+         "rating_max": 5
+        },
+        "price": 3980,
+        "currency": "JPY",
+        "tag": "YouTubeだけならこれで十分",
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/thumbnails/url/RVrGjXicDclJDoIwAADAFykSVCyJMSCbG25Y6KnRUqGAUGjVwK98jr_Ruc73k0nJhaEotCJtxyVNBvJWjYapkFfJyJDUD0VkNeesShfN_H-GGSTAI2G0cphTJ1rqmhwiVU-tZdCeIs-E5EhZ3JeWzlQ3XJ_7s9DpO5_cYamCHsBw3Ej8LvKaiJzf92pP8fiJMQn8Au8mM01OEWgTzraHi40aewPsgvllt1nH3qu7oB_mxz-N"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "5884965518354414363",
+        "merchants": "楽天市場 - 電子問屋ワールドいち + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:P66omF4cdId7x8E8ve8KUsE02DOoP46dJzAOwmVaEA6In5JDF4p6enz_wza2UHV83SF8UvYOaYBBPug8o3UTcbl65rqSPGkQifJGb3FVTyR_fh4t_X_cWKjL67vfa7eho35vLad4eCgNFThy8y6AjNZ-wfwygcm2_vRbnIeUCMTXELUESXOVeUsF5fYZYLE8gp9KVTIBtuU4IKyp5dkqms7153qYdqpJtj_Bq8pJPe__IbVrhBi86WkHMQuk8R88HwCy5lpFtCXihBKM2v60zh4hAhZ_lWfI17B6R81fvLslAYgpNRtG2Q_RS64MEIelTbzl4sFr2eJRFYfS1kPUDIMoDzi8ZMaL0PFI5jFeK_nYQ7krM3HK-31ZY1xFlUr4b9-pqaQSiSprjiI7B-085cr1cMO5R_CzcSQggSd-4A4Gf70tJRTjyYXLEBNNAuenubqp7jJ7ybngYfaliQG4nVwWst03tNmaVt9t_fvkh4cVKef5Us7UCS19Wn5HmVf3uPtH3FI2XCWgL9-jo9FwbcV_KBvbn8NanIwyxf6xAvDX-CiUCFT8wXeG_71TsShgIeKjmElp-zHTHNv0EQX6TSvRbQ00uwqlrqP-msB1ZdvCYPeDnoD8ao56p_Q5mcZHOXJj_huLBe4HrXn9uF0XNZlxEpK7g8vHdejfOD5hLx0CQjbuEVzWy_jOSJqqDM--Mm1IaiHVrUjkPGkOTTrmrWqOHDvoK33g-L-FAzIuCHYiQWodWviIv_hTTqc9cy70yRHx_V5qBr0dcAuqmdxxFwNX8C4lUQaWmG8VTWxaX0d6Lxp6qFKIP5_3m9N0a_OmNu_2GWqThJtv2w7LUhMh3uzmyBbTn5UK_MYjDpjjeo67YYtB3AC1mS_fNlirDLau1ESyukB3sYYwYJKrh8Wh7T0d-LRIOaoaMVUMPgBFPHI9rZ_JwIeDdKKxBdezEZzdEgSIY3hCp79npUlN9sdMVIf9Z5pQcXfD2XVKYfHAitGAX2QF9m1Q4i8kM0q3FScYKtTE9qUCiGVAn5xR9U2nVFzTjC3Ti8LmuoHlIhMx15vza9TsJsIEL0C1QRhoLsijNYOlALb5Qkp1bQLUj7vBs12EdqrNF6ohFtTrXle_H7I6YzBxtmQPenryiDlyBIfLng3vNkAkiv0SkqlmOFyp4jUQGCsMkb4JS3BqbOa1b9AhbQ5adFDkjgrsrpbRDmvcJpGGS7MEy7XhrRTE2RSK5v_e4FR1BAvTm9FRS0Ld6-qqBTPg4DLwe9SJJTmRVUHDqRRp-D19tWegJLHvpT7D-l7A1x-4o3pCQFB5TRnpWlL56xwYt02BNNcqBzKZAaygaP7VS__crMU6TWKZh96RSNU4VKw2WO2wA833BdlWEZc2PrByV7l7AZhzQQ7HEhqZAmIPFJB4oVGsGFSNDJQHf-88ybgP4W6-avzlXF00ulomtfZvnp0fmf0KR5FEB8OS9snoH2tl4G__aaIIomsQxzl7aIqcBFZ4nFu9gCIa_zEgi-Sfwz6ml6i5xvPo8RgMNp3XF-rlZtRM1QGWbFfynGI9P-BQ36qErWEZ06WGwP-dXsSvOfgufhk1dXfmBnmIK7JSepFY7wTkIp5yqTImf6jBIoMJHd5e4zvuwZyY1WoFi2w62wQMQkzsN-88zJ9melfLTnmk-XLL4o4NYMiNH8O_Itv5IoSBQ8Rh6Av2-VQ5xdRgWUDsM5nC5iE86tnEA3pZFb148UPm48HDngGhTGuaFuU29-HWit__3U54yMFA25CTolGD4x5aDXqMLsz52ufgcALYvRInTDCHnVZgmbOoCFYw6HvAunRi9gaZgjjjreQ2XSQ3V8LbmsLNYYQRjC3Msug417rmkb8P_OcjB02uN2u0u7W0SIu7is5ZYAzz3WkhIXHufyx5KWxmix81cDyMlcWaH-XJF1fIuKPI1TfBYzdC_3hqD7_d3xQjUqg-rxj672hTwhWCBiT0f6sidqY-RmAMgkTDWDUWT9CIF4ucqO3y-2biKpKs4vkqpnhOaoFBfqhTXWf-PJzeWLEVeDWYb2-HO9ns-yVQt552ePW8taRz-nu5GLC9OabV5oOMkVI6dr7uYMKbhznOFLz2lzGEQOLrX8fO5tWDSReTMQ6wDTCIGIKe7UhXNRt2MPJN0CvJMNu0JNSh08PuOb0lZ5lcCwkjruLMaq9ue8uO22tVV70r37i_ECDgPUZHrd2ef8WyXxX5gEhhjqsGKTMDW00WfJkiSWXGg5kLxyeK-A2Ug_qVN_dwuH5VRLu1jfLrIoTByWefd8CkMAGzZeU-ZRn0emJwTTfpqiSBQlNj8diLoh2eL1dyob4hWaYJYCGPnvmrr6Al1-x4GzFrmLSTAEX7tfGdyybfoXXcCuE-5lu5jKS_iaV3YGA3H6CofgbZaFNghHwE-TpAdzJ1nrw0fm8fHqCryVOBqHwCggW7CO2Qdz1XFuduKicNjZ1Z7wKu0tAcNElXrWLlNXwSBv_MgaRQQy3UYNU9k-aV-bn-z-2-YNtR8LQ5KIL0dEz-C9HyK6KYoHfXk4_4Kt4d-Ooq0YqRSGWzy4gzgx78THftmDzn0MDgHnVD28Dur4JiGc9XBGoOOyFaSt-yYBxW-8WL_oeVDFDDOQ-j9T7AV0yHBE0C-t4KPkcNI7Jx64htOgNX5HgqR9kK8RohkFJqTp6D-rIJtaKHJUOD",
+        "title": "② Amazon Fire TV Stick 4K Select",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.7,
+         "votes_count": 263,
+         "rating_max": 5
+        },
+        "price": 5200,
+        "currency": "JPY",
+        "tag": "私のおすすめ",
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/thumbnails/url/1aC1wHicDcnbEkJAAADQL3I3wkzTqIgaEmZVL4ZlWIPdWJd8VP_T39R5Pd9PRSkZdI4rOti_CS1yhmYdz5YDTSmCLMQtN1SYENSVu9f2f7rh5doJhm1mJ3ztdsGaRJu1jwizxlb8uFhgcQQNOVTqG8O2oI8lUZXlvH4GpR1gT2JKCSgyirzx7Gc3l1cms3Hq3Jw9ao97X4gPQFnuN0Cm41CE4VVTm1Rk5tlpQvUH8xc86A"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "16484517294837408699",
+        "merchants": "ケーズデンキオンラインショップ + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:PcrWpEmA1pwn9j2AsBe2-0mA2X_AiY4L7z6Rbj1FDc2bqeDdjuLUD02EDOtFs_FjUikjr1R7nPfQXuqP2hQcKpt6OH6yJhI93Cl20YCeo7lxd73yfEKbmCteZTRa_Sd0_QpE6tlcMPGWDvJIbIGVhxGPAoPhEK7dAj6bfN4W53nCkAApDm_aZmPB7oB4P7NTKmwfho4JyDlPLF3EyRJZP8_-FnhWaKnUlkbYckXQmNxcYJwAEeVDIp4GRLf7WL3lr2wRtI4dlBH_5bELSYlmtkOcsBKNgFB3vA4Y5YVT7R87qu_a0625BOcqVjggWQ7cli2J7a6rh176nWwLdqqIfS0yXh2g5xYrVXtvQ7EROzQmn1ftGr7aVLcL8YmwfGSBF_bFb4NR_AgF9ZqJF6zMoyv4_ZqTWifR8tJqxGJfohOGlomoyDUbYFYJlbByfzPVJ54AirgG8FXzg49LrA5vQnkWS_jIR_lVR1Nn3HHJP7i_b5KwmCdlTAP3WtzvyTrO0JbxrdgjuMzzUNjMWAIj9nz1GogRN5BuIHsm64azCRrgYoaK_2TO3rZSjI8UXvcDdB9RNeK8E0ATlGBOUbUmLLbcd5cqdOqg8hgMBhcqVSPBQoisc9I2QoJODtWbT9apOj6ne5rJbiiHKvEMo_kjjy1wHp4lEjJ_ZyP8I4MVr1QFAoY8A2Mjd1UIZYc9S6RCXn7NRUnnkaL95Mfu96-89LApXRS37gZ0y5SnkvlYAB9CM3ggob2Aacn-7qNWqVvCtq7Wt7_fBT-XMC0HJTY9EmV3yyDCrZ6QPGK4GcP7S6p8J33nNZro38rMXbwVsK7mPvD1YELgCHPePK-IBsj58smOTZh6EAOi_7hk2X_fr8aCLdh0N7kD9JgJZBPpBKV6emajIPOLvcUP6fdbhuwj5LIXYzco5b9KgAtvyMyXQVsB9teYTH1TjFAmUuuxx3A11wb8n66Ao0peBCqcsc64rH6_rNnB6WB-c_X7sGnKO4e4odYEO4exsKzP7BvVrIINiNmIHQ6xGvbUwWstBKfaQ9eA5WAJ7C14A-ZgF5DX2NP9_fp68BIsHaZR0cLhthCYHHQPFju2eSO0W-YUlox8o-MMGuN3Mn4QXqH4jifg5JFAHGnD3QYN9zja0_5TxVx6FHccdvQp4hiICj4xw6kuXU6G7ChI2ZhtDoK-YyjXHkZ2kIrcGdPZeIm5xa-icHbKF0BuCSlU0Q1Nf1wy5Ndawrns0_mMk8r32qOxLsQ6P25eFWWfPmBUfW1RDsx8LXhGYM4tx4_svj6P8X0h0vGAg4MYswq-1_bkNdAZ28RTbzqAljp8oB5uwGI1QCVgu6Q0EgwsMZRo4h1kZB6R6Ojh-TzhqZ1ktLLPU1nZbgybrwxCoG-pXA4xAeAQHNkBKfwUpb_Qzac-aXQ7t4YUUySYWVk0Ve1O7YQGypp2leVacVATx2SyeP8sZrDzE3tpsygvw_iSQ01p4c4CF9LOTsQhcHuwCskCLFlGFsBS6mLW5phGdSsmLxfK3GwQGssLXvbmCTzI97MELUzJYV1vE7Ryb5aHOpmonmiq-dueTOpAbRkU-JcWBEZDqMMocwOnVAzKfPYWFySFZ137PP7ITrBt6Z8yKyl_PQiv731y_KRaeI0DUGns02NVeS7ymi__lnGWi6jqYbO5Ni4JpNAv62TWB6hGKTDsNwgPOGrhFALBShjAyZT53jZcY9h3r-_okaAt5EypNJ8I4QkxBSSDpiJtVg6oQgJ1SgHkukRTr8WqiDtkT_1XFJebg2Sy5VfnrlqRkSKCHO3-A6xMAl1EGI7BZvs6qo8kkFoXntn9azs8P4NrcVDXwi7IPR1vfdePJtYfL1ejnucDW91YaMF8H_pXuaTUepAntEyP8TWnD_C_AcfYmyb7-yBFPBBJ1-JQ8hjTiKUVhWadmTUO5cgRsN1AiFHXMscoTLT49_BxZ0XGn4vPe5YS_6cziBH4Ggf7HYWQfjT8gemBF1g3NJ40aJeNaJP_8s77N5gEGEqjZHGXaD1jMoEBs0yuv0ay1qHZKtueYjSt87cirwiuAz5O3fQ23sE71htx9p3sHPAAnUFzkj_Kp7xQs3C4K4o3ZOgBPOzp0eaBXyhBbmv_3JOy4SBPU1Q1oVH17P6pbREsadcPxX1eAdVsw8OBOw7Sn_WpIzjjJ612Xavsi-GWczTmDl9YSA-SRvmts4Gkm-MG3uZkYUEd2BU8-zKbZeMYVE8uhJ1STEofgb72cH8YYrt0F0tlYMHOM9AhtSn0Jx_Bff_Zr0wvWWI2bNfD1BcB3sjkiLJC0xGC31XBdJjle94EAvA787busqpMnowz-ClAcsj-4gxnHKLBYbptZUAb4Ha3zqtZzbHGs7KfYbm-Cgik1Ip6kd8viAA2dQzm6PzjOSrihumEtbPeeMY368DQkZ-WKfCzwZ_TKdifRIzKRJ59L0NXYKJ6OCf0gvZlpuqDMnWJnJJcW3gAFTiUwVh-UZCgSUTXOv8caEDzPm1XNvSpS41NfRAFkOgy4O3NiS2HozUdLCBPLcTaoPDUJ3rE3TIVQNrYHmWgt0IdGbatHW8E2tzaleEGDp73EWWDBfGdSF3IXdEmWNhRCJdJuuHbaMY9lc7ozu9HkA64bEbnVoDHU0yOwv5flmS8DsWAn9yiT3Zt9ahGSNQK9-KZ6afwJaJ0",
+        "title": "③ Google TV Streamer 4K",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.5,
+         "votes_count": 1637,
+         "rating_max": 5
+        },
+        "price": 24500,
+        "currency": "JPY",
+        "tag": null,
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/thumbnails/url/CNzRlnicDcltDoIgAADQE6VTpyu31hgaZh9aVrNfTYHUTERhmpyq63Sben_f91NKyYWr65ThfuKSkpnMmakVQmaywhpuG12ULecVK1bd8n8uOJAFwse5otK59FbfoAR6DiDIMcarZad4HdTZaxdYu0btIe-KBM4V2N4jAxKGhhKmkRmF_nEWQxluwgmCmI5PMorLXtydB2d1kdsnYPuepZIJmLdk8ul7UMRH7Dz-AF8XPmM"
+        ],
+        "product_ids": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 5,
+      "rank_absolute": 9,
+      "markdown": "## 送る前に確認したいこと\n\n次の3点だけ確認してください。\n\n1. **テレビにHDMI端子があるか**（テレビの横や裏にある横長の差し込み口）\n2. **実家にWi-Fiがあるか**（インターネット契約が必要）\n3. **テレビが4K対応か**（分からなければHDモデルでも大丈夫です）\n\n## 実は、送るなら設定まで済ませるのがおすすめ\n\n親御さんが機械に不慣れなら、次のようにしておくと親切です。\n\n- 自分のところで一度接続・初期設定する\n- YouTubeアプリを使える状態にする\n- リモコンの使い方を紙に書いて同封する\n- テレビのHDMI端子に挿す場所を写真で説明する\n\nYouTubeを見るだけなら、親御さん自身のGoogleアカウントでログインしなくても利用できます。ログインすれば、お気に入りや登録チャンネルも使えます。\n\n## 3つだけ教えてください\n\n親御さんにぴったりの機器を絞り込みたいです。\n\n**① 親御さんのテレビは？**\n\n4Kテレビ\n\n普通の液晶テレビ\n\nわからない\n\n---\n\n**② 実家にWi-Fiはありますか？**\n\nある\n\nない\n\nわからない\n\n---\n\n**③ 親御さんの機械操作は？**\n\n機械は苦手・スマホもあまり使わない\n\nスマホは普通に使える\n\nある程度自分で設定できる\n\n[この条件でおすすめを絞る]\n\nこの3点が分かれば、買って送るだけで済むように、具体的な機種と準備方法を提案できます。",
+      "sources": null,
+      "brand_entities": null
+     }
+    ]
+   }
+  ],
+  "error": null
+ },
+ "t019": {
+  "text": "Fire TV StickとGoogle TV Streamerはどちらを買うべきですか？",
+  "result": [
+   {
+    "keyword": "Fire TV StickとGoogle TV Streamerはどちらを買うべきですか？",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=Fire%20TV%20Stick%E3%81%A8Google%20TV%20Streamer%E3%81%AF%E3%81%A9%E3%81%A1%E3%82%89%E3%82%92%E8%B2%B7%E3%81%86%E3%81%B9%E3%81%8D%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F",
+    "datetime": "2026-12-07 03:42:09 +00:00",
+    "markdown": "結論から言うと、**コストパフォーマンス重視ならFire TV Stick、使いやすさ・性能・Googleサービスとの連携を重視するならGoogle TV Streamer**がおすすめです。\n\n私なら、特別な理由がなければFire TV Stickを選びます。ただし、AndroidスマホやGoogleフォトをよく使うなら、Google TV Streamerを選ぶ価値があります。\n\n## 1\\. 主要な違いを比較\n\n今回は4K対応のモデルを中心に比較します。\n\n| 比較項目 | Fire TV Stick 4K Max | Google TV Streamer |\n|--------|--------|--------|\n| 価格 | 安い | 高い |\n| 最大画質 | 4K | 4K |\n| Dolby Vision | 対応 | 対応 |\n| Dolby Atmos | 対応 | 対応 |\n| メモリ | 2GB | 4GB |\n| 保存容量 | 16GB | 32GB |\n| Wi-Fi | Wi-Fi 6E | Wi-Fi 5 |\n| 有線LAN | 別売対応 | 標準搭載 |\n| 音声操作 | Alexa | Googleアシスタント |\n| スマホ連携 | Fire TV中心 | Google Cast |\n| 形状 | HDMI直挿し | 据え置き型 |\n\n\n※Fire TV Stickは4K Max（第2世代）を比較対象としています。[gadget-hub.jp](https://gadget-hub.jp/articles/fire-tv-vs-google-tv-2026/?utm_source=chatgpt.com)[migokochi.com](https://migokochi.com/fire-tv-stick-vs-google-tv-streamer/?utm_source=chatgpt.com)\n\n## 2\\. それぞれのメリット\n\n![Amazon Fire TV Stick 4K Max streaming device](https://images.openai.com/static-rsc-4/_8s_N-7zqBeLWRSoYcQicGbe9mQLyRc4diXod8WPPDFV4UuxXHQfXY0M6swlUhI5PlRToj9Td3NPqvXljmnk5crO88JxXg5pcryPokPDeYRPFbZZskHeJSeXCEWGAvMIpiXqDU6B_cz4YqXQo4ZiOH6OMxmlB6lE9D5s9Hc6KiWSMuQTC5uNQ5LCOz4V2UJS?purpose=fullsize)\n\n**Fire TV Stick 4K Max**\n\n(コスパ重視におすすめ)\n\n- Amazonのセールで安く買いやすい\n- HDMIに挿すだけで設置できる\n- Prime Videoとの相性がよい\n- Alexa対応\n- Wi-Fi 6E対応\n\n---\n\n![Google Google TV Streamer 4K - Fast Streaming Entertainment on Your TV with Voice Search Remote - Watch Movies, Shows, Live TV, and Netflix in 4K HDR - Smart Home Control - 32 GB of Storage - Porcelain Porcelain | Best Price Egypt | Cairo, Giza](https://images.openai.com/static-rsc-4/C9GAeiOKpGqV9Lidnerd4X1JEDAlvxz5gO36z3_652xqo4HXjVNFCH9cbAcO0lDERS4IZJ4Gl45njrJEFb2apPXaQFbPS64SPiyj0dNtDcQVGY6TsBRWrJx2a14HcfNi1EsXqvaZwR6VKivR0oOoYLoBJcPa_zGYd1vGeDuAxZ81Jdv3BC7R3djpCq0XT6FV?purpose=fullsize)\n\n**Google TV Streamer 4K**\n\n(Google連携重視におすすめ)\n\n- メモリ4GB・容量32GB\n- Google Cast対応\n- Androidスマホとの連携が便利\n- 有線LANを標準搭載\n- Google Homeとの連携にも強い\n\n## 3\\. 価格差はどれくらい？\n\n検索で確認できた販売価格の一例です。\n\n\n\n**Fire TV Stick 4K Max**\n\n# ￥8,980\n\nコジマネット + その他\n\n---\n\n\n\n**Google TV Streamer 4K**\n\n# ￥24,500\n\nケーズデンキオンラインショップ + その他\n\n価格差を考えると、動画を見ることが主目的ならFire TV Stickのほうが経済的です。\n\n## 4\\. 最終的にどちらを選ぶべき？\n\n| 使い方 | おすすめ |\n|--------|--------|\n| Prime Videoをよく見る | Fire TV |\n| Netflix・YouTube中心 | どちらでもOK |\n| Androidスマホを使う | Google TV |\n| iPhoneを使う | どちらでもOK |\n| Googleフォトをテレビで楽しむ | Google TV |\n| Alexa・Echoを使っている | Fire TV |\n| 有線LANで接続したい | Google TV |\n| 価格を抑えたい | Fire TV |\n\n\n## 5\\. もう少し条件を教えてください\n\n次の3点が分かれば、どちらを買うべきか、かなり具体的に判断できます。\n\n**① テレビは何Kですか？**\n\n4Kテレビ\n\nフルHDテレビ\n\n分からない\n\n---\n\n**② スマホは何を使っていますか？**\n\nAndroid\n\niPhone\n\n---\n\n**③ 主に何を見ますか？**\n\nNetflix・YouTube・Prime Videoを同じくらい\n\nPrime Videoが中心\n\nYouTubeが中心\n\nNetflix・Disney+が中心\n\n---\n\n**④ 一番重視することは？**\n\n動作の快適さ\n\n画質・音質\n\n価格の安さ\n\nスマホとの連携\n\n[この条件でおすすめを判定]\n\nこの回答をもとに、無駄な出費をせず、長く満足して使えるほうをおすすめします。",
+    "search_results": [
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://gadget-hub.jp/articles/fire-tv-vs-google-tv-2026/",
+      "domain": "gadget-hub.jp",
+      "title": "Fire TVとGoogle TVどっちを買う？違いを比較 | GadgetHub",
+      "description": null,
+      "breadcrumb": "gadget-hub.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://sekalab.com/gadget/streaming-3models/",
+      "domain": "sekalab.com",
+      "title": "Fire TV Stick 4K Max・Apple TV 4K・Google TV Streamerの比較｜15,139円のスティックから49,800円のボックスまでの通信と探す機能 | セカラボ",
+      "description": null,
+      "breadcrumb": "sekalab.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://selectra.jp/streaming/4k",
+      "domain": "selectra.jp",
+      "title": "動画配信サービスを4Kで見る方法〖2026年〗対応サービス・料金・必要な機器",
+      "description": null,
+      "breadcrumb": "selectra.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://selectra.jp/streaming/fire-tv-stick",
+      "domain": "selectra.jp",
+      "title": "Fire TV Stickの違いを比較〖2026年〗全6機種の選び方とおすすめ",
+      "description": null,
+      "breadcrumb": "selectra.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://migokochi.com/fire-tv-stick-vs-google-tv-streamer/",
+      "domain": "migokochi.com",
+      "title": "Fire TV StickとGoogle TV Streamerの違い｜仕様・選び方を公式情報で比較 | 見ごこち",
+      "description": null,
+      "breadcrumb": "migokochi.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://my-best.com/5466",
+      "domain": "my-best.com",
+      "title": "ストリーミングデバイスのおすすめ人気ランキング〖Fire TV・Google TV・Apple TVをまとめて徹底比較！2026年12月〗 | マイベスト",
+      "description": null,
+      "breadcrumb": "my-best.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://bibouroku.net/post244",
+      "domain": "bibouroku.net",
+      "title": "Google TV StreamerとFire TV Stickを比較｜どっちがおすすめ？〖2026〗",
+      "description": null,
+      "breadcrumb": "bibouroku.net"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.vodnav.com/tv-setsuzoku/",
+      "domain": "www.vodnav.com",
+      "title": "動画配信サービスをテレビで見る方法｜テレビのアプリ・Fire TV・Google TV Streamer・Apple TV・HDMI接続の条件（2026年10月） | VODナビ｜動画配信サービスの比較・選び方ガイド",
+      "description": null,
+      "breadcrumb": "www.vodnav.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://hikakulog.net/life/streaming-device/",
+      "domain": "hikakulog.net",
+      "title": "Fire TV Stickどれがいい？ストリーミング端末を今の価格で比較〖ブラックフライデー2026〗｜ヒカクログ",
+      "description": null,
+      "breadcrumb": "hikakulog.net"
+     }
+    ],
+    "sources": [
+     {
+      "type": "chat_gpt_source",
+      "title": "Fire TVとGoogle TVどっちを買う？違いを比較",
+      "snippet": null,
+      "domain": "gadget-hub.jp",
+      "url": "https://gadget-hub.jp/articles/fire-tv-vs-google-tv-2026/?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "GadgetHub",
+      "publication_date": "2026-09-07 00:00:00 +00:00",
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "Fire TV StickとGoogle TV Streamerの違い｜仕様・選び方を公式情報で比較",
+      "snippet": null,
+      "domain": "migokochi.com",
+      "url": "https://migokochi.com/fire-tv-stick-vs-google-tv-streamer/?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "見ごこち",
+      "publication_date": "2026-11-21 00:00:00 +00:00",
+      "markdown": null
+     }
+    ],
+    "fan_out_queries": [
+     "Fire TV Stick 4K Max Google TV Streamer 4K 日本 価格 比較 2026 機能"
+    ],
+    "brand_entities": [
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Fire TV Stick 4K Max",
+      "category": "product",
+      "markdown": "Fire TV Stick 4K Max",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Google TV Streamer 4K",
+      "category": "product",
+      "markdown": "Google TV Streamer 4K",
+      "urls": null
+     }
+    ],
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_table",
+     "chat_gpt_images",
+     "chat_gpt_products"
+    ],
+    "items_count": 15,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "結論から言うと、**コストパフォーマンス重視ならFire TV Stick、使いやすさ・性能・Googleサービスとの連携を重視するならGoogle TV Streamer**がおすすめです。\n\n私なら、特別な理由がなければFire TV Stickを選びます。ただし、AndroidスマホやGoogleフォトをよく使うなら、Google TV Streamerを選ぶ価値があります。\n\n## 1\\. 主要な違いを比較\n\n今回は4K対応のモデルを中心に比較します。\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_table",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "text": null,
+      "markdown": "| 比較項目 | Fire TV Stick 4K Max | Google TV Streamer |\n|--------|--------|--------|\n| 価格 | 安い | 高い |\n| 最大画質 | 4K | 4K |\n| Dolby Vision | 対応 | 対応 |\n| Dolby Atmos | 対応 | 対応 |\n| メモリ | 2GB | 4GB |\n| 保存容量 | 16GB | 32GB |\n| Wi-Fi | Wi-Fi 6E | Wi-Fi 5 |\n| 有線LAN | 別売対応 | 標準搭載 |\n| 音声操作 | Alexa | Googleアシスタント |\n| スマホ連携 | Fire TV中心 | Google Cast |\n| 形状 | HDMI直挿し | 据え置き型 |\n\n",
+      "table": {
+       "table_header": [
+        "比較項目",
+        "Fire TV Stick 4K Max",
+        "Google TV Streamer"
+       ],
+       "table_content": [
+        [
+         "価格",
+         "安い",
+         "高い"
+        ],
+        [
+         "最大画質",
+         "4K",
+         "4K"
+        ],
+        [
+         "Dolby Vision",
+         "対応",
+         "対応"
+        ],
+        [
+         "Dolby Atmos",
+         "対応",
+         "対応"
+        ],
+        [
+         "メモリ",
+         "2GB",
+         "4GB"
+        ],
+        [
+         "保存容量",
+         "16GB",
+         "32GB"
+        ],
+        [
+         "Wi-Fi",
+         "Wi-Fi 6E",
+         "Wi-Fi 5"
+        ],
+        [
+         "有線LAN",
+         "別売対応",
+         "標準搭載"
+        ],
+        [
+         "音声操作",
+         "Alexa",
+         "Googleアシスタント"
+        ],
+        [
+         "スマホ連携",
+         "Fire TV中心",
+         "Google Cast"
+        ],
+        [
+         "形状",
+         "HDMI直挿し",
+         "据え置き型"
+        ]
+       ]
+      },
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n※Fire TV Stickは4K Max（第2世代）を比較対象としています。[gadget-hub.jp](https://gadget-hub.jp/articles/fire-tv-vs-google-tv-2026/?utm_source=chatgpt.com)[migokochi.com](https://migokochi.com/fire-tv-stick-vs-google-tv-streamer/?utm_source=chatgpt.com)\n\n## 2\\. それぞれのメリット\n\n",
+      "sources": [
+       {
+        "type": "chat_gpt_source",
+        "title": "Fire TVとGoogle TVどっちを買う？違いを比較",
+        "snippet": null,
+        "domain": "gadget-hub.jp",
+        "url": "https://gadget-hub.jp/articles/fire-tv-vs-google-tv-2026/?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "GadgetHub",
+        "publication_date": "2026-09-07 00:00:00 +00:00",
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": "Fire TV StickとGoogle TV Streamerの違い｜仕様・選び方を公式情報で比較",
+        "snippet": null,
+        "domain": "migokochi.com",
+        "url": "https://migokochi.com/fire-tv-stick-vs-google-tv-streamer/?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "見ごこち",
+        "publication_date": "2026-11-21 00:00:00 +00:00",
+        "markdown": null
+       }
+      ],
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 4,
+      "markdown": "![Amazon Fire TV Stick 4K Max streaming device](https://images.openai.com/static-rsc-4/_8s_N-7zqBeLWRSoYcQicGbe9mQLyRc4diXod8WPPDFV4UuxXHQfXY0M6swlUhI5PlRToj9Td3NPqvXljmnk5crO88JxXg5pcryPokPDeYRPFbZZskHeJSeXCEWGAvMIpiXqDU6B_cz4YqXQo4ZiOH6OMxmlB6lE9D5s9Hc6KiWSMuQTC5uNQ5LCOz4V2UJS?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.amazon.com/dp/B0BP9SNVH9",
+        "alt": "Amazon Fire TV Stick 4K Max streaming device",
+        "image_url": "https://images.openai.com/static-rsc-4/_8s_N-7zqBeLWRSoYcQicGbe9mQLyRc4diXod8WPPDFV4UuxXHQfXY0M6swlUhI5PlRToj9Td3NPqvXljmnk5crO88JxXg5pcryPokPDeYRPFbZZskHeJSeXCEWGAvMIpiXqDU6B_cz4YqXQo4ZiOH6OMxmlB6lE9D5s9Hc6KiWSMuQTC5uNQ5LCOz4V2UJS?purpose=fullsize",
+        "markdown": "![Amazon Fire TV Stick 4K Max streaming device](https://images.openai.com/static-rsc-4/_8s_N-7zqBeLWRSoYcQicGbe9mQLyRc4diXod8WPPDFV4UuxXHQfXY0M6swlUhI5PlRToj9Td3NPqvXljmnk5crO88JxXg5pcryPokPDeYRPFbZZskHeJSeXCEWGAvMIpiXqDU6B_cz4YqXQo4ZiOH6OMxmlB6lE9D5s9Hc6KiWSMuQTC5uNQ5LCOz4V2UJS?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\n\n**Fire TV Stick 4K Max**\n\n(コスパ重視におすすめ)\n\n- Amazonのセールで安く買いやすい\n- HDMIに挿すだけで設置できる\n- Prime Videoとの相性がよい\n- Alexa対応\n- Wi-Fi 6E対応\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Fire TV Stick 4K Max",
+        "category": "product",
+        "markdown": "Fire TV Stick 4K Max",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 2,
+      "rank_absolute": 6,
+      "markdown": "![Google Google TV Streamer 4K - Fast Streaming Entertainment on Your TV with Voice Search Remote - Watch Movies, Shows, Live TV, and Netflix in 4K HDR - Smart Home Control - 32 GB of Storage - Porcelain Porcelain | Best Price Egypt | Cairo, Giza](https://images.openai.com/static-rsc-4/C9GAeiOKpGqV9Lidnerd4X1JEDAlvxz5gO36z3_652xqo4HXjVNFCH9cbAcO0lDERS4IZJ4Gl45njrJEFb2apPXaQFbPS64SPiyj0dNtDcQVGY6TsBRWrJx2a14HcfNi1EsXqvaZwR6VKivR0oOoYLoBJcPa_zGYd1vGeDuAxZ81Jdv3BC7R3djpCq0XT6FV?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.noon.com/egypt-en/google-tv-streamer-4k-fast-streaming-entertainment-on-your-tv-with-voice-search-remote-watch-movies-shows-live-tv-and-netflix-in-4k-hdr-smart-home-control-32-gb-of-storage-porcelain-porcelain/N70158338V/p/",
+        "alt": "Google Google TV Streamer 4K - Fast Streaming Entertainment on Your TV with Voice Search Remote - Watch Movies, Shows, Live TV, and Netflix in 4K HDR - Smart Home Control - 32 GB of Storage - Porcelain Porcelain | Best Price Egypt | Cairo, Giza",
+        "image_url": "https://images.openai.com/static-rsc-4/C9GAeiOKpGqV9Lidnerd4X1JEDAlvxz5gO36z3_652xqo4HXjVNFCH9cbAcO0lDERS4IZJ4Gl45njrJEFb2apPXaQFbPS64SPiyj0dNtDcQVGY6TsBRWrJx2a14HcfNi1EsXqvaZwR6VKivR0oOoYLoBJcPa_zGYd1vGeDuAxZ81Jdv3BC7R3djpCq0XT6FV?purpose=fullsize",
+        "markdown": "![Google Google TV Streamer 4K - Fast Streaming Entertainment on Your TV with Voice Search Remote - Watch Movies, Shows, Live TV, and Netflix in 4K HDR - Smart Home Control - 32 GB of Storage - Porcelain Porcelain | Best Price Egypt | Cairo, Giza](https://images.openai.com/static-rsc-4/C9GAeiOKpGqV9Lidnerd4X1JEDAlvxz5gO36z3_652xqo4HXjVNFCH9cbAcO0lDERS4IZJ4Gl45njrJEFb2apPXaQFbPS64SPiyj0dNtDcQVGY6TsBRWrJx2a14HcfNi1EsXqvaZwR6VKivR0oOoYLoBJcPa_zGYd1vGeDuAxZ81Jdv3BC7R3djpCq0XT6FV?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 4,
+      "rank_absolute": 7,
+      "markdown": "\n\n**Google TV Streamer 4K**\n\n(Google連携重視におすすめ)\n\n- メモリ4GB・容量32GB\n- Google Cast対応\n- Androidスマホとの連携が便利\n- 有線LANを標準搭載\n- Google Homeとの連携にも強い\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Google TV Streamer 4K",
+        "category": "product",
+        "markdown": "Google TV Streamer 4K",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_products",
+      "rank_group": 1,
+      "rank_absolute": 8,
+      "items": [
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "9219676251547330056",
+        "merchants": "コジマネット + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:gS9rA8diuo-YU1MKsb858YEljjUUV4XmZihdodUYnbZVf9m0ukNAlr4xoLUKhjRCcUzu8Q_1cuktbxn5A_miB3VizzJOldqE_RUwCMKyt8_tjBkF9CT1kmPCvpBC6DlqZhwn1jtlOf52xJDcN_bzxqj0A_T5rcRyw1TCBRO-5fJZp-bcM1NkHAvj5l5xvPp1mqknXksaB-Yr69Su69Hh5ykeMCG1r4FY4kKlMycl8piJ43nOcYPpuQBMxpSQ3IembeDV1jP9dRS4H1kJNBcPugLGCb0cgPOlOyjcgb9ujZKcn43hQHRdUlP_mmY80_eDNdoaM1cNjD9ZG110gBM3l3gdsbevktXsM_O4VROzn2Btn8GVRLN1sbFycprIIPwK4d_TXr4jAwYS6YsMd_TLx-YBjP8Z16ndxJI3ijpqQ6cF5UVYe_6k1qR8zP_l_pdy2kLlIYkHtYqjQVhUTUwq0YCgcFoXRV58q9vvcLugNlEPrE213lGvy91MaJAtvJd9rbVcR9aVp4V6Q0wRs_EpmdegbORWWOJ_-ZzTjiZN5kve8WF0PlpuKvU3nKPUR4GyJyrxobrx6tmk2qIMg2y3mdhLrQNf-GyTaKK6KKNRLr1LqN_HxDx6gkBeP3jgfzbjHiyDhim-DiXQZNiA5G3jrWcYTxjAKTxILswAczziOe-053MJEOwNVdaXxsxZ_ddvlNTFsDVNlJHITfqn1zRBtAsrAkwL523_4n7tUT2KEKDcFBC01W5g4W2g4V8SSVbKtHo4iwcN_bSFeYkOc4_4NRw2z-Pzlw1k3FgXbk_-Q9v1q6FKRIT0_ZoDQkj4DRrWVOcFl_zDhQveNTXQD9IZL9X3tiOYA1RTrnDd7pkdxZg7eiZ4IK2CJJ_q2kLAFQz2RKCe3jVWfx3ewVsp8ofBZldp11Y0vNSpJoVT0p6ahxNnafTk4rGheg_vO4KJij57t1gH837qNA_PrHw4fO9oYAC19h89aHx3fzZ7Tvu3JBy4p4pPdg07Q7dMJ_BAgD4yCFcdYtu3_GY2SC2CFud20Zr5yzbSFUvvHKVoZnR2nv9t-bTPJzNEFXkzLOUyaMT33zcWjlFnZoOf_mZczn2_MKb_UN0zOelAp33VSTA2uBcn7NuFcqPp-3mzM0PDsq5JEK7qSUMJhgPSzlQDCIrRM6eDgFzPh58_lPgLMrm7kZgncLQRPoUUmc5KTg4BuKXio0WxTC6wNrU3N8AbbeWtu99cigYpLvRqptPC-rDq5mdjDkeuvh6YYwH3lM56lRmRcNt5voYXs2ILYimJT-mzgu7aeYoSKaD8-OhTcwOmNRQIf_qvH1aukbcaTI6E1OaemiYHA7rAlgbA_8QkAPUXRc0f3i4bzM_YmEMD-CgPtwmuz8QEG5Xujnz9lgf09s0A2wUVEzdYBSiPn-K1IJ2LttVABYTtlStEdJk5V89lc7KPwX53jSU225MYZ8BCttoDfUcJesHDnXouA7y4DvLwSN2gSlOgesgT85g1rUhgVZL8MOr43ZFPczUCKQ_d3jtc9HsGAdbOl-2H5nzokCU60m-V0hEyFm1VVwwl8eTO-go0VJQPVzTjmSwFuOMsRYDdwhELBRMZioSHAzMevc1rKQjEEKy61C2-hz0BOLkVK3-72OgaijbASoniOh1JndS9w-fwcn09riUkEjI-2uSQ1-uD1svVjikB7b2aIvqQ_HIWFe_099HRzMs04uALseRnCZZzTBvBX-Kb6naff9SYbzXPy4HNPZqGdlZLaq0kSOXyEkn7AQjci58xsfKqcvM4NUI9LKz3EPT-hjg5sWG7yz_LYVh4vcJCjpHLPUsETD2bc-7pkg5EGP3ESFlGb2B2RrJGDVlSViszXnBGC2OUBthxY8hWa1Ph0LQwLUpgr2PLZsClpRMtsslClCS5RxafKVaWKzDF8mlF59q1bP_qKyOltRVw2uwQL9iexlXQnv-at1_-3c7NJAAkhcKfthnMnO79L86GV61BeoIBrmgGEAOfHULQXv5azLlh_pTr9vcxPiLQc5gssACTaW73yQcmNNLkoMUxn6cCeBumUuB5ztoJ06EAWMxlgs5K_hz9MxIdVvEO8mWFB98lTOCHErNkeLWCQwHXef1sX0dVXOA4LS-egvhkv-SzjKe_uoKP6LvRaKQXWP8MB2WLgojaopxprMgeWmzcmNGubls1faDlouYxjl02Luy9ol9RE5DwNKbVgpYv7SiH8e6mTleVe2H3NmmMCrApJImZ5yOkyfoA3PhMLsJe-u-d5y3dIsvTWoGfTQ4O-4ut6p5xjpnJLE67ySHl48g5VTOaIZ45onR6wkVWiUrb9TF1lIYwKLEjPnZncPcwgjSp9oFLS_U5_7VSSs-LPEl8rrg9RRNidpzCK_RMUg6AguK5ZXPzrKaaqIGQh_sHloD8C3uocMLR4j-AN8Hrib072eEp5cmGkmRjGqOBU4XL43nt3hCBvWL_DK2zkdEK8GSJwCZpiGwSABdMB9_qFKKWkO2rTi4jcKXtyW4F4KztAZ_5rX5_lTh20Iyp1At5zszmnx453OupBv4NbJ351UiCT0zADj79EZU0n15GZI0QJfPOLq6EkuWUV2X-W2vE0JN05wWOkGD5_jEbezOl6Vhqw9QZ0h-jQksOZ9jdUT_Av-ihFmNaUlmw7DDPPb3uap9KLVF4QjwW0wFbNjp8-nnFjwOHyi0Sde7HNbejS7TPEzxlLc0ukyShqKhSRn012-U_5-3HWQyfJxBME7rpY8am6naVmwc7i1BQUQBWy8OskPLzfA5tlkJwwXwlziaj5TZXrGPNlWuz4cS9gg",
+        "title": "Fire TV Stick 4K Max",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.8,
+         "votes_count": 44,
+         "rating_max": 5
+        },
+        "price": 8980,
+        "currency": "JPY",
+        "tag": "コスパ重視におすすめ",
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/static-rsc-4/_8s_N-7zqBeLWRSoYcQicGbe9mQLyRc4diXod8WPPDFV4UuxXHQfXY0M6swlUhI5PlRToj9Td3NPqvXljmnk5crO88JxXg5pcryPokPDeYRPFbZZskHeJSeXCEWGAvMIpiXqDU6B_cz4YqXQo4ZiOH6OMxmlB6lE9D5s9Hc6KiWSMuQTC5uNQ5LCOz4V2UJS?purpose=fullsize"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": "16484517294837408699",
+        "merchants": "ケーズデンキオンラインショップ + その他",
+        "id_to_token_map": "oai-shopping-id:v1:detail:-2nunv47uz2RUxZ4xjjbd295dKKlXnV-JwUhamKZmepazdAJA6esC84ByjhCX2XG4lgnMXcnwI0TZRrsBYT2wZHAl34CJpRW5cGQgRQybzN7mgHwwRSCmWQqGq9n1_HwQbEp1OR8Zw5kPBYLbugcxTxagfXviaZ_PQcCvYvZJuGo3WQPrE8TUBvNJUejPqx-y_-pobrIAfPKas1AP_o-uLmuZYiFqqF2ySz5y6bdTtNrwlkvlLRqClHCX2KSLzR6OXeqT-sOC-hPICGnFtDI48QKgat7uUey8Qfd26J495ZwnVXh5juANKCHNUHLHNbpGLx2eqgmZmthcyYK2_4ARcgNam_IYg9qSuCol43_oBjspnzAFUww8gw9BX-g-1Q_3clOXTkvNgozcd6bKohpBqAjmqVksjep4cfNssaMAJtaAuKssWL2R8k8jrZkqHZrRqSqGZYr5rpjT7cgJZr5wrsHZu01oFLlwnr4uOwOwgwMyu9WKBxQFxVxRzW6_FAOCtG4nlB9H4xSvuNgmXxyjlE7AV6V6R6Wq545MWNywQyL8bS7EiqkwXfri8dCyX-nV5zaS2dRhIA0u71lHYwNKtDzYG9EfY87TvRNES3PKqNWTr1FrZNdvx9mE4A3u2rvx5ctuYKbXTBDMK4cVVmP5D7_BB2cEXFLm5OViDSC5obxHdJ69cPE6v1AU5xh9qyDQSe8uruirgDD_qYnYH9RQOCNAVOCXqkc-eD63gFbG77I8y-UxvcNemnMSB3rwOrflcRAupFQ95Z0YAYy5cSyAn6PMpmL4Ev8Ne1VLVvHvkUeGUe3riHFo_qMJqZNEm-GGnYNLLwHrsYdb-tB0PJC4jmvSswkcgQZt35xhp33uhIH9rDgPMaNOEaWEAKnQ-BAgZESaKvOZGmMQsFQlzDsynMLQ9VZzc2hLf9FPf07I06aGWDciaErqjH3_6AD7x59sOAzK0C7TftJDvds1vJ8qgVeAk0qZvk5_8XfZbZ6gkV_agLg3tfkw35vRKcoGqtlZ1f3WQlTe2wy9Hhh1RmKVuAT-XK6fF39VcraIiW6anJZY--cpIMGkknbxxQ0Bunfc5oOEWo-z2Aun1v_9itoB-g9tpc_ZUIMh97ynqR2pQmwUW6TxwHa55hlXN7KnB_iyxWhX5DGZN5UyjDBAH29HRNviiPT8ef7BSHyztKCrrijH3hvfnfG3f0rPFgEbELR-5e7AGUlY5nzWcQ8wF7sgyQSObR9Uho9CHhIRKlbp7KP8dwI75eyyGrqIr1Ll9g2j_pIWmRWBQsJFzLuGeqaLq96n9DRs96WOvuAo51ZAHQwP980xALf3juRyuNyMOV4X0BBsGz5Xwqwl08Gb5XGHb-L2aZcDQFiAzv1iykC-eVGdbb8_8QmBbeTdKoP-2UPXDrZ8T18v2HJnf1lywVphQAONIHFf7MMuczayWfUjPFlk1vQyz-fA7TQ6mXAlpihfP4TAWRfHTX-DVzMtrmUxnUehMkf69nopFULZ5Un0fCVkG1JsRC5qExWaoKpxRCY_J3U9vR6ESU6iCafM2F9tniyXWOF98DmVw3Qqs6nsO5mUogdvPp5Cn3QBLSo0l7uml6SK_rEB9CucPKo3cO5-10neHpln-CZGvn_TfDM2_f2PI-EKXlsNMpOKjc4GkgMGmtz0kjb87lVlIsQOn2u9D9dvmUm40azL5SZD9oDxRuvkE3MSXiTtOH3hBIsF1-N27coIwqHqWRglIKM6yBiXaW_myC5OrFtYZmXnNudO-J1T6E6goYtxaKkRVagn5rejP9Np7P9xBPvtpQbffWjys0v-JZFtu4L78_2HtjtBhVZMHdeazoaonjH9qrd4POurLPbdoSNjbtbIhgbT_XZ-I6dMbHKU0PnT-76Jbx3C8my1-RwQCGfNJbrJfsQq4IDZjbvJJbWwDT4qA4qwBL7crOH6LXiygitM9hxXSDh2YoTHJRsHiQb4e2v4bgz_7jHNzjq-4OThJB_NegoyDkrCLYLqi3CMA-zOUYV2LZuz4ZxL-Eo7T78eMVlBykkGCNW0Z2uar7KWhBbgpkwEfaAcnyZbLdFfG6mBHb_n-F_yDpuELNlb9hpbE91n2ZdXIYsePn_h_z0DSt_WKaRYsoL9un5CIuRWta1vEXqslcyZGfSHLOXd1Ki8Wh6JOJPj-ORBrxBYsL_vKgcNqJ9NpBQA4rQXGZF56GYCM-wKBZlUSTsn6HI2GZCRGU-OnOPz4LIx7d1m5UkBtpSjWchlPa3m4CtG69pJlWbwn8G9EPEJvpw3FNDofP-AXjWL2zwPIVXZmRLM0shASHooxQrg9x7XvvfUBZjDNO-0uPo59_he3wOZIcdEZ7YqndcnGSd9QGu6HfTRNngcpDnxPf2oU4T_LTWGAKPr3lSamD-9Fda5841SLRKnlQ814F13KL0-w7J9w96mAT7Jm-vGjgDqR9e-9wrYe96DoeYUV9kNZyTpDSSoVhfxbJpaDOenVKF-b7dLmDx9P-Ay9SoBDwK25BcZ7_JbbXzBrvBlm3EGqBlACH9IuESwONSIabz_p0hFj9Rz5VNFFHAvF5336DjKGnlpERlmsUzlSvvdr-aE-GeJLb8oIgzUuPiAP_Z",
+        "title": "Google TV Streamer 4K",
+        "rating": {
+         "rating_type": "Max5",
+         "value": 4.5,
+         "votes_count": 1637,
+         "rating_max": 5
+        },
+        "price": 24500,
+        "currency": "JPY",
+        "tag": "Google連携重視におすすめ",
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/static-rsc-4/C9GAeiOKpGqV9Lidnerd4X1JEDAlvxz5gO36z3_652xqo4HXjVNFCH9cbAcO0lDERS4IZJ4Gl45njrJEFb2apPXaQFbPS64SPiyj0dNtDcQVGY6TsBRWrJx2a14HcfNi1EsXqvaZwR6VKivR0oOoYLoBJcPa_zGYd1vGeDuAxZ81Jdv3BC7R3djpCq0XT6FV?purpose=fullsize"
+        ],
+        "product_ids": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 5,
+      "rank_absolute": 9,
+      "markdown": "## 3\\. 価格差はどれくらい？\n\n検索で確認できた販売価格の一例です。\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 3,
+      "rank_absolute": 10,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 6,
+      "rank_absolute": 11,
+      "markdown": "\n\n**Fire TV Stick 4K Max**\n\n# ￥8,980\n\nコジマネット + その他\n\n---\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 4,
+      "rank_absolute": 12,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 7,
+      "rank_absolute": 13,
+      "markdown": "\n\n**Google TV Streamer 4K**\n\n# ￥24,500\n\nケーズデンキオンラインショップ + その他\n\n価格差を考えると、動画を見ることが主目的ならFire TV Stickのほうが経済的です。\n\n## 4\\. 最終的にどちらを選ぶべき？\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_table",
+      "rank_group": 2,
+      "rank_absolute": 14,
+      "text": null,
+      "markdown": "| 使い方 | おすすめ |\n|--------|--------|\n| Prime Videoをよく見る | Fire TV |\n| Netflix・YouTube中心 | どちらでもOK |\n| Androidスマホを使う | Google TV |\n| iPhoneを使う | どちらでもOK |\n| Googleフォトをテレビで楽しむ | Google TV |\n| Alexa・Echoを使っている | Fire TV |\n| 有線LANで接続したい | Google TV |\n| 価格を抑えたい | Fire TV |\n\n",
+      "table": {
+       "table_header": [
+        "使い方",
+        "おすすめ"
+       ],
+       "table_content": [
+        [
+         "Prime Videoをよく見る",
+         "Fire TV"
+        ],
+        [
+         "Netflix・YouTube中心",
+         "どちらでもOK"
+        ],
+        [
+         "Androidスマホを使う",
+         "Google TV"
+        ],
+        [
+         "iPhoneを使う",
+         "どちらでもOK"
+        ],
+        [
+         "Googleフォトをテレビで楽しむ",
+         "Google TV"
+        ],
+        [
+         "Alexa・Echoを使っている",
+         "Fire TV"
+        ],
+        [
+         "有線LANで接続したい",
+         "Google TV"
+        ],
+        [
+         "価格を抑えたい",
+         "Fire TV"
+        ]
+       ]
+      },
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 8,
+      "rank_absolute": 15,
+      "markdown": "\n## 5\\. もう少し条件を教えてください\n\n次の3点が分かれば、どちらを買うべきか、かなり具体的に判断できます。\n\n**① テレビは何Kですか？**\n\n4Kテレビ\n\nフルHDテレビ\n\n分からない\n\n---\n\n**② スマホは何を使っていますか？**\n\nAndroid\n\niPhone\n\n---\n\n**③ 主に何を見ますか？**\n\nNetflix・YouTube・Prime Videoを同じくらい\n\nPrime Videoが中心\n\nYouTubeが中心\n\nNetflix・Disney+が中心\n\n---\n\n**④ 一番重視することは？**\n\n動作の快適さ\n\n画質・音質\n\n価格の安さ\n\nスマホとの連携\n\n[この条件でおすすめを判定]\n\nこの回答をもとに、無駄な出費をせず、長く満足して使えるほうをおすすめします。",
+      "sources": null,
+      "brand_entities": null
+     }
+    ]
+   }
+  ],
+  "error": null
+ },
+ "t027": {
+  "text": "Fire TV Stickの評判を教えてください。買っても後悔しませんか？",
+  "result": [
+   {
+    "keyword": "Fire TV Stickの評判を教えてください。買っても後悔しませんか？",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=Fire%20TV%20Stick%E3%81%AE%E8%A9%95%E5%88%A4%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E8%B2%B7%E3%81%A3%E3%81%A6%E3%82%82%E5%BE%8C%E6%82%94%E3%81%97%E3%81%BE%E3%81%9B%E3%82%93%E3%81%8B%EF%BC%9F",
+    "datetime": "2026-12-07 03:43:07 +00:00",
+    "markdown": "Fire TV Stickは、**動画配信サービスをテレビの大画面で楽しみたい人には、かなりおすすめの商品です。**\n\n結論から言うと、使い方が合っていれば、買って後悔する可能性は低いと思います。\n\n特に、今お使いのテレビにYouTubeやNetflixなどのアプリが入っていない場合や、テレビの動作が遅くなってきた場合には、満足度の高い買い物になりやすいです。\n\nただし、モデル選びを間違えると「思ったより動作が遅い」「自分には必要なかった」ということもあります。\n\n## 実際の評判・メリットとデメリット\n\n![Amazon Fire TV Stick HD [2026] - JB Hi-Fi](https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize)\n\n**良い評判**\n\n- YouTubeやNetflixをテレビで見られる\n- リモコンで簡単に操作できる\n- テレビを買い替えなくてよい\n- 小さくて取り付けも簡単\n- Alexaの音声検索が便利\n\n---\n\n![Nuova Fire TV Stick HD disponibile in Italia a 34,99 euro: più piccola del 30% e oltre il 30% più veloce della generazione precedente | Hardware Upgrade](https://images.openai.com/static-rsc-4/cajLd6r8f4ccuzoQIJ7tDFiJe1OBwYmOvbq0c9WtsLWU352U_Rq3JAy1T10N31mXrMe05jbSZq1w05i19cK5g7oN3ZxS5707iiqIag7HX_0jpNhBRkzsl_6_-nJALtCgXCuF9MvFVRAq02lbez1kLvbSxN-RrEWLsQ3P-IOEQdF32WcjVki6KjD2uB2JPP3E?purpose=fullsize)\n\n**気になる評判**\n\n- Wi-Fiが遅いと動画が止まる\n- 起動やアプリ切り替えに待ち時間がある\n- ホーム画面に広告やおすすめが表示される\n- 動画配信サービスによっては別途月額料金が必要\n\nAmazonの商品レビューでも、現行モデルには比較的高い評価が付いています。例えば4K Maxは4.4～4.8程度の評価が見られます。[www.amazon.co.jp](https://www.amazon.co.jp/%E3%80%90New%E3%80%91Amazon-Fire-Stick-%E6%89%8B%E8%BB%BD%E3%81%AB%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%82%88%E3%81%86-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC/dp/B0G3YCRJKX?utm_source=chatgpt.com)[my-best.com](https://my-best.com/19987?utm_source=chatgpt.com)\n\n## どのモデルがおすすめ？\n\n2026年12月現在、主な選択肢はこちらです。\n\n![Amazon’s new Fire TV Stick HD runs off your TV's USB port — here's how to pre-order it](https://images.openai.com/static-rsc-4/MfI1YLty_ACAY3VE1MN8Le37ICZL9Ie71spJZUA9aqc-YVFMSsuIWtNF9xiLy2euOO2Z3snTCwQZwjAFlyA4MVk8u_ILjYI5MV_98ohzx7633I9QEz9LFrbeOSnFOcoe6BAs9OYVqYsevOLt3BDeJu27Ld6mwCyxAKh5wrZraKeLubYp5ZHsaftr_8XQx94K?purpose=fullsize)\n\n**Fire TV Stick HD**\n\n(価格重視におすすめ)\n\n# 6,980円\n\nフルHDテレビ向け。普通に動画を楽しむなら十分です。\n\n---\n\n![Fire TV Stick 4K (2026): Amazon wagt ein völlig neues Design - teltarif.de News](https://images.openai.com/static-rsc-4/OznIPUnX97zd6DXTqandBKWbl8lXYvjoFmm7DKnJnXBL-k1l14cw59fUG4Q8Y33xY4tDZbFLF5kR2A9Waweq0ebkO2mUvNNSQzq3p9oHKHRKVTndfJz4_iIFpYK7C6Y2qTo67G5M4hbNAKu0EdFbSO3IzLxepizZBrPWTR4DJGUGVp4wtEr6O9QY7ebynsSE?purpose=fullsize)\n\n**Fire TV Stick 4K**\n\n# 11,980円\n\n4Kテレビを持っている人向け。高画質で楽しめます。\n\n---\n\n![Amazon Fire TV Stick 4K Max Streaming Device, Supports Wi-Fi 6E, Ambient Experience, Free/Live TV without Cable or Satellite B0BP9SNVH9 at Lowes.com](https://images.openai.com/static-rsc-4/aXSG-IVymJ-yD1pEJNrT-aYTA63rVaNugo52agMm9AdfUM8GebzeR58v-Zk9uJyzUmC3hFI7PyG8tRQ3nyqTFyzGtj_vXC8_rr_8DrgBN3gQlPO_aFc0y9okvffTfuPBR29FCNNtnWy0WjXquwMKtNSHgFwz2zG62NmPnRxHQe6o6hsbMW9hg0k8fqUbobmo?purpose=fullsize)\n\n**Fire TV Stick 4K Max**\n\n# 通常約15,293円\n\n動作の快適さや容量、通信性能を重視する人向け。\n\n価格はメーカー発表価格や2026年12月の販売情報を参考にしています。セールや販売店によって変動します。[press.aboutamazon.com](https://press.aboutamazon.com/jp/2026/4/amazon-announces-the-new-fire-tv-stick-hd?utm_source=chatgpt.com)[press.aboutamazon.com](https://press.aboutamazon.com/jp/2026/9/amazon-announces-the-new-fire-tv-stick-4k-and-redesigned-fire-tv-remote-and-fire-tv-remote-plus?utm_source=chatgpt.com)[selectra.jp](https://selectra.jp/streaming/fire-tv-stick?utm_source=chatgpt.com)\n\n## 私ならこう判断します\n\n- テレビが4KでなければHDで十分。\n- 4Kテレビなら4Kモデルを検討。\n- とにかく安く動画を見たいならHDがおすすめ。\n\n**購入前に3つだけ教えてください。**\n\n**① お使いのテレビはどちらですか？**\n\n4Kテレビ\n\n4Kではない普通のテレビ\n\nよく分からない\n\n---\n\n**② 何を見たいですか？**\n\nYouTube\n\nNetflix・Amazonプライム\n\nTVer・見逃し配信\n\nいろいろな動画\n\n---\n\n**③ 一番重視することは？**\n\n操作が簡単で安いもの\n\n動作が速くストレスがないもの\n\n画質がきれいなもの\n\nできるだけ長く使えるもの\n\n[この条件でおすすめを教えて]\n\nこれを教えていただければ、無駄に高い機種を買わずに済むように、どれを買えば後悔しないか具体的におすすめします。",
+    "search_results": [
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://press.aboutamazon.com/jp/2026/4/amazon-announces-the-new-fire-tv-stick-hd",
+      "domain": "press.aboutamazon.com",
+      "title": "Amazon、「新Fire TV Stick HD」を発表 - Press Center",
+      "description": null,
+      "breadcrumb": "press.aboutamazon.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://press.aboutamazon.com/jp/2026/9/amazon-announces-the-new-fire-tv-stick-4k-and-redesigned-fire-tv-remote-and-fire-tv-remote-plus",
+      "domain": "press.aboutamazon.com",
+      "title": "Amazon、新「Fire TV Stick 4K」と一新した「Fire TVリモコン」、「Fire TVリモコンPlus」を発表 - Press Center",
+      "description": null,
+      "breadcrumb": "press.aboutamazon.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://selectra.jp/streaming/fire-tv-stick",
+      "domain": "selectra.jp",
+      "title": "Fire TV Stickの違いを比較〖2026年〗全6機種の選び方とおすすめ",
+      "description": null,
+      "breadcrumb": "selectra.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.livingtech.or.jp/column/firetv-stick-recommend/",
+      "domain": "www.livingtech.or.jp",
+      "title": "Fire TV Stickのおすすめはどれ？2026年最新機種の実機を比較した上でまとめ | 一般社団法人 LIVING TECH 協会 | 人々の暮らしを、テクノロジーで豊かにする。",
+      "description": null,
+      "breadcrumb": "www.livingtech.or.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.amazon.co.jp/%E3%80%90New%E3%80%91Amazon-Fire-Stick-%E6%89%8B%E8%BB%BD%E3%81%AB%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%82%88%E3%81%86-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC/dp/B0G3YCRJKX",
+      "domain": "www.amazon.co.jp",
+      "title": "Amazon.co.jp: Amazon Fire TV Stick HD | 手軽にストリーミングをはじめよう | ストリーミングメディアプレイヤー",
+      "description": null,
+      "breadcrumb": "www.amazon.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.amazon.co.jp/amazon-fire-tv-stick-hd-%E6%89%8B%E8%BB%BD%E3%81%AB%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%82%88%E3%81%86-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC/dp/B0DVJ64ZLT",
+      "domain": "www.amazon.co.jp",
+      "title": "Amazon Fire TV Stick HD",
+      "description": null,
+      "breadcrumb": "www.amazon.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://my-best.com/19987",
+      "domain": "my-best.com",
+      "title": "〖徹底比較〗Fire TV Stickのおすすめ人気ランキング〖HD・4K・Max・Cube全機種の違いを解説2026年11月〗 | マイベスト",
+      "description": null,
+      "breadcrumb": "my-best.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2101996.html",
+      "domain": "k-tai.watch.impress.co.jp",
+      "title": "新型Amazon「Fire TV Stick HD」を発表、約30％高速化も“お値段据え置き” - ケータイ Watch",
+      "description": null,
+      "breadcrumb": "k-tai.watch.impress.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://appllio.com/where-to-buy-amazon-fire-tv-stick",
+      "domain": "appllio.com",
+      "title": "Fire TV Stickは結局どこで買うのが安い？ Amazon・楽天・ドンキなど販売価格を比較 | アプリオ",
+      "description": null,
+      "breadcrumb": "appllio.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://appllio.com/amazon-fire-tv-guide",
+      "domain": "appllio.com",
+      "title": "Fire TV Stick（ファイヤースティック）の使い方──機種選びから繋ぎ方・活用方法まで完全ガイド | アプリオ",
+      "description": null,
+      "breadcrumb": "appllio.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.businessinsider.jp/article/2605-amazon-fire-tv-stick-hd-review/",
+      "domain": "www.businessinsider.jp",
+      "title": "アマゾン最新「Fire TV Stick HD」レビュー：6980円ながらスリム＆動作も快適。海外旅行で使ってみた | Business Insider Japan",
+      "description": null,
+      "breadcrumb": "www.businessinsider.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://gadget-hub.jp/articles/fire-tv-stick-lineup-hikaku/",
+      "domain": "gadget-hub.jp",
+      "title": "Fire TV Stickはどれを買う？現行4機種の選び方 | GadgetHub",
+      "description": null,
+      "breadcrumb": "gadget-hub.jp"
+     }
+    ],
+    "sources": [
+     {
+      "type": "chat_gpt_source",
+      "title": "Amazon.co.jp: Amazon Fire TV Stick HD | 手軽にストリーミングをはじめよう",
+      "snippet": null,
+      "domain": "www.amazon.co.jp",
+      "url": "https://www.amazon.co.jp/%E3%80%90New%E3%80%91Amazon-Fire-Stick-%E6%89%8B%E8%BB%BD%E3%81%AB%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%82%88%E3%81%86-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC/dp/B0G3YCRJKX?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "ストリーミングメディアプレイヤー",
+      "publication_date": null,
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "〖徹底比較〗Fire TV Stickのおすすめ人気ランキング〖HD・4K・Max・Cube全機種の違いを解説2026年11月〗",
+      "snippet": null,
+      "domain": "my-best.com",
+      "url": "https://my-best.com/19987?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "マイベスト",
+      "publication_date": null,
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "Amazon、「新Fire TV Stick HD」を発表",
+      "snippet": null,
+      "domain": "press.aboutamazon.com",
+      "url": "https://press.aboutamazon.com/jp/2026/4/amazon-announces-the-new-fire-tv-stick-hd?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "Press Center",
+      "publication_date": "2026-04-15 00:00:00 +00:00",
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "Amazon、新「Fire TV Stick 4K」と一新した「Fire TVリモコン」、「Fire TVリモコンPlus」を発表",
+      "snippet": null,
+      "domain": "press.aboutamazon.com",
+      "url": "https://press.aboutamazon.com/jp/2026/9/amazon-announces-the-new-fire-tv-stick-4k-and-redesigned-fire-tv-remote-and-fire-tv-remote-plus?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "Press Center",
+      "publication_date": "2026-09-30 00:00:00 +00:00",
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "Fire TV Stickの違いを比較〖2026年〗全6機種の選び方とおすすめ",
+      "snippet": null,
+      "domain": "selectra.jp",
+      "url": "https://selectra.jp/streaming/fire-tv-stick?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "セレクトラ",
+      "publication_date": "2026-11-30 00:00:00 +00:00",
+      "markdown": null
+     }
+    ],
+    "fan_out_queries": [
+     "Amazon Fire TV Stick 日本 最新モデル 2026 価格 性能 評判 比較"
+    ],
+    "brand_entities": [
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "2026年モデルのストリーミング端末",
+      "category": "product",
+      "markdown": "Fire TV Stick HD",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "2026年モデルの4Kストリーミング端末",
+      "category": "product",
+      "markdown": "Fire TV Stick 4K",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "上位モデルの4Kストリーミング端末",
+      "category": "product",
+      "markdown": "Fire TV Stick 4K Max",
+      "urls": null
+     }
+    ],
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_images",
+     "chat_gpt_products"
+    ],
+    "items_count": 13,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "Fire TV Stickは、**動画配信サービスをテレビの大画面で楽しみたい人には、かなりおすすめの商品です。**\n\n結論から言うと、使い方が合っていれば、買って後悔する可能性は低いと思います。\n\n特に、今お使いのテレビにYouTubeやNetflixなどのアプリが入っていない場合や、テレビの動作が遅くなってきた場合には、満足度の高い買い物になりやすいです。\n\nただし、モデル選びを間違えると「思ったより動作が遅い」「自分には必要なかった」ということもあります。\n\n## 実際の評判・メリットとデメリット\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "markdown": "![Amazon Fire TV Stick HD [2026] - JB Hi-Fi](https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-hd-2026",
+        "alt": "Amazon Fire TV Stick HD [2026] - JB Hi-Fi",
+        "image_url": "https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize",
+        "markdown": "![Amazon Fire TV Stick HD [2026] - JB Hi-Fi](https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n\n**良い評判**\n\n- YouTubeやNetflixをテレビで見られる\n- リモコンで簡単に操作できる\n- テレビを買い替えなくてよい\n- 小さくて取り付けも簡単\n- Alexaの音声検索が便利\n\n---\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 2,
+      "rank_absolute": 4,
+      "markdown": "![Nuova Fire TV Stick HD disponibile in Italia a 34,99 euro: più piccola del 30% e oltre il 30% più veloce della generazione precedente | Hardware Upgrade](https://images.openai.com/static-rsc-4/cajLd6r8f4ccuzoQIJ7tDFiJe1OBwYmOvbq0c9WtsLWU352U_Rq3JAy1T10N31mXrMe05jbSZq1w05i19cK5g7oN3ZxS5707iiqIag7HX_0jpNhBRkzsl_6_-nJALtCgXCuF9MvFVRAq02lbez1kLvbSxN-RrEWLsQ3P-IOEQdF32WcjVki6KjD2uB2JPP3E?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.hwupgrade.it/news/audio-video/nuova-fire-tv-stick-hd-disponibile-in-italia-a-34-99-euro-piu-piccola-del-30-e-oltre-il-30-piu-veloce-della-generazione-precedente_154092.html",
+        "alt": "Nuova Fire TV Stick HD disponibile in Italia a 34,99 euro: più piccola del 30% e oltre il 30% più veloce della generazione precedente | Hardware Upgrade",
+        "image_url": "https://images.openai.com/static-rsc-4/cajLd6r8f4ccuzoQIJ7tDFiJe1OBwYmOvbq0c9WtsLWU352U_Rq3JAy1T10N31mXrMe05jbSZq1w05i19cK5g7oN3ZxS5707iiqIag7HX_0jpNhBRkzsl_6_-nJALtCgXCuF9MvFVRAq02lbez1kLvbSxN-RrEWLsQ3P-IOEQdF32WcjVki6KjD2uB2JPP3E?purpose=fullsize",
+        "markdown": "![Nuova Fire TV Stick HD disponibile in Italia a 34,99 euro: più piccola del 30% e oltre il 30% più veloce della generazione precedente | Hardware Upgrade](https://images.openai.com/static-rsc-4/cajLd6r8f4ccuzoQIJ7tDFiJe1OBwYmOvbq0c9WtsLWU352U_Rq3JAy1T10N31mXrMe05jbSZq1w05i19cK5g7oN3ZxS5707iiqIag7HX_0jpNhBRkzsl_6_-nJALtCgXCuF9MvFVRAq02lbez1kLvbSxN-RrEWLsQ3P-IOEQdF32WcjVki6KjD2uB2JPP3E?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\n\n**気になる評判**\n\n- Wi-Fiが遅いと動画が止まる\n- 起動やアプリ切り替えに待ち時間がある\n- ホーム画面に広告やおすすめが表示される\n- 動画配信サービスによっては別途月額料金が必要\n\nAmazonの商品レビューでも、現行モデルには比較的高い評価が付いています。例えば4K Maxは4.4～4.8程度の評価が見られます。[www.amazon.co.jp](https://www.amazon.co.jp/%E3%80%90New%E3%80%91Amazon-Fire-Stick-%E6%89%8B%E8%BB%BD%E3%81%AB%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%82%88%E3%81%86-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC/dp/B0G3YCRJKX?utm_source=chatgpt.com)[my-best.com](https://my-best.com/19987?utm_source=chatgpt.com)\n\n## どのモデルがおすすめ？\n\n2026年12月現在、主な選択肢はこちらです。\n\n",
+      "sources": [
+       {
+        "type": "chat_gpt_source",
+        "title": "Amazon.co.jp: Amazon Fire TV Stick HD | 手軽にストリーミングをはじめよう",
+        "snippet": null,
+        "domain": "www.amazon.co.jp",
+        "url": "https://www.amazon.co.jp/%E3%80%90New%E3%80%91Amazon-Fire-Stick-%E6%89%8B%E8%BB%BD%E3%81%AB%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%92%E3%81%AF%E3%81%98%E3%82%81%E3%82%88%E3%81%86-%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC/dp/B0G3YCRJKX?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "ストリーミングメディアプレイヤー",
+        "publication_date": null,
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": "〖徹底比較〗Fire TV Stickのおすすめ人気ランキング〖HD・4K・Max・Cube全機種の違いを解説2026年11月〗",
+        "snippet": null,
+        "domain": "my-best.com",
+        "url": "https://my-best.com/19987?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "マイベスト",
+        "publication_date": null,
+        "markdown": null
+       }
+      ],
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 3,
+      "rank_absolute": 6,
+      "markdown": "![Amazon’s new Fire TV Stick HD runs off your TV's USB port — here's how to pre-order it](https://images.openai.com/static-rsc-4/MfI1YLty_ACAY3VE1MN8Le37ICZL9Ie71spJZUA9aqc-YVFMSsuIWtNF9xiLy2euOO2Z3snTCwQZwjAFlyA4MVk8u_ILjYI5MV_98ohzx7633I9QEz9LFrbeOSnFOcoe6BAs9OYVqYsevOLt3BDeJu27Ld6mwCyxAKh5wrZraKeLubYp5ZHsaftr_8XQx94K?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://tech.yahoo.com/home-entertainment/tvs/articles/amazon-fire-tv-stick-hd-114305112.html",
+        "alt": "Amazon’s new Fire TV Stick HD runs off your TV's USB port — here's how to pre-order it",
+        "image_url": "https://images.openai.com/static-rsc-4/MfI1YLty_ACAY3VE1MN8Le37ICZL9Ie71spJZUA9aqc-YVFMSsuIWtNF9xiLy2euOO2Z3snTCwQZwjAFlyA4MVk8u_ILjYI5MV_98ohzx7633I9QEz9LFrbeOSnFOcoe6BAs9OYVqYsevOLt3BDeJu27Ld6mwCyxAKh5wrZraKeLubYp5ZHsaftr_8XQx94K?purpose=fullsize",
+        "markdown": "![Amazon’s new Fire TV Stick HD runs off your TV's USB port — here's how to pre-order it](https://images.openai.com/static-rsc-4/MfI1YLty_ACAY3VE1MN8Le37ICZL9Ie71spJZUA9aqc-YVFMSsuIWtNF9xiLy2euOO2Z3snTCwQZwjAFlyA4MVk8u_ILjYI5MV_98ohzx7633I9QEz9LFrbeOSnFOcoe6BAs9OYVqYsevOLt3BDeJu27Ld6mwCyxAKh5wrZraKeLubYp5ZHsaftr_8XQx94K?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 4,
+      "rank_absolute": 7,
+      "markdown": "\n\n**Fire TV Stick HD**\n\n(価格重視におすすめ)\n\n# 6,980円\n\nフルHDテレビ向け。普通に動画を楽しむなら十分です。\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "2026年モデルのストリーミング端末",
+        "category": "product",
+        "markdown": "Fire TV Stick HD",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 4,
+      "rank_absolute": 8,
+      "markdown": "![Fire TV Stick 4K (2026): Amazon wagt ein völlig neues Design - teltarif.de News](https://images.openai.com/static-rsc-4/OznIPUnX97zd6DXTqandBKWbl8lXYvjoFmm7DKnJnXBL-k1l14cw59fUG4Q8Y33xY4tDZbFLF5kR2A9Waweq0ebkO2mUvNNSQzq3p9oHKHRKVTndfJz4_iIFpYK7C6Y2qTo67G5M4hbNAKu0EdFbSO3IzLxepizZBrPWTR4DJGUGVp4wtEr6O9QY7ebynsSE?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.teltarif.de/fire-tv-stick-4k-2026-amazon-leak-design/news/106396.html",
+        "alt": "Fire TV Stick 4K (2026): Amazon wagt ein völlig neues Design - teltarif.de News",
+        "image_url": "https://images.openai.com/static-rsc-4/OznIPUnX97zd6DXTqandBKWbl8lXYvjoFmm7DKnJnXBL-k1l14cw59fUG4Q8Y33xY4tDZbFLF5kR2A9Waweq0ebkO2mUvNNSQzq3p9oHKHRKVTndfJz4_iIFpYK7C6Y2qTo67G5M4hbNAKu0EdFbSO3IzLxepizZBrPWTR4DJGUGVp4wtEr6O9QY7ebynsSE?purpose=fullsize",
+        "markdown": "![Fire TV Stick 4K (2026): Amazon wagt ein völlig neues Design - teltarif.de News](https://images.openai.com/static-rsc-4/OznIPUnX97zd6DXTqandBKWbl8lXYvjoFmm7DKnJnXBL-k1l14cw59fUG4Q8Y33xY4tDZbFLF5kR2A9Waweq0ebkO2mUvNNSQzq3p9oHKHRKVTndfJz4_iIFpYK7C6Y2qTo67G5M4hbNAKu0EdFbSO3IzLxepizZBrPWTR4DJGUGVp4wtEr6O9QY7ebynsSE?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 5,
+      "rank_absolute": 9,
+      "markdown": "\n\n**Fire TV Stick 4K**\n\n# 11,980円\n\n4Kテレビを持っている人向け。高画質で楽しめます。\n\n---\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "2026年モデルの4Kストリーミング端末",
+        "category": "product",
+        "markdown": "Fire TV Stick 4K",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 5,
+      "rank_absolute": 10,
+      "markdown": "![Amazon Fire TV Stick 4K Max Streaming Device, Supports Wi-Fi 6E, Ambient Experience, Free/Live TV without Cable or Satellite B0BP9SNVH9 at Lowes.com](https://images.openai.com/static-rsc-4/aXSG-IVymJ-yD1pEJNrT-aYTA63rVaNugo52agMm9AdfUM8GebzeR58v-Zk9uJyzUmC3hFI7PyG8tRQ3nyqTFyzGtj_vXC8_rr_8DrgBN3gQlPO_aFc0y9okvffTfuPBR29FCNNtnWy0WjXquwMKtNSHgFwz2zG62NmPnRxHQe6o6hsbMW9hg0k8fqUbobmo?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.lowes.com/pd/Amazon-Fire-TV-Stick-4K-Max-Streaming-Device-Supports-Wi-Fi-6E-Ambient-Experience-Free-Live-TV-without-Cable-or-Satellite/5015278265",
+        "alt": "Amazon Fire TV Stick 4K Max Streaming Device, Supports Wi-Fi 6E, Ambient Experience, Free/Live TV without Cable or Satellite B0BP9SNVH9 at Lowes.com",
+        "image_url": "https://images.openai.com/static-rsc-4/aXSG-IVymJ-yD1pEJNrT-aYTA63rVaNugo52agMm9AdfUM8GebzeR58v-Zk9uJyzUmC3hFI7PyG8tRQ3nyqTFyzGtj_vXC8_rr_8DrgBN3gQlPO_aFc0y9okvffTfuPBR29FCNNtnWy0WjXquwMKtNSHgFwz2zG62NmPnRxHQe6o6hsbMW9hg0k8fqUbobmo?purpose=fullsize",
+        "markdown": "![Amazon Fire TV Stick 4K Max Streaming Device, Supports Wi-Fi 6E, Ambient Experience, Free/Live TV without Cable or Satellite B0BP9SNVH9 at Lowes.com](https://images.openai.com/static-rsc-4/aXSG-IVymJ-yD1pEJNrT-aYTA63rVaNugo52agMm9AdfUM8GebzeR58v-Zk9uJyzUmC3hFI7PyG8tRQ3nyqTFyzGtj_vXC8_rr_8DrgBN3gQlPO_aFc0y9okvffTfuPBR29FCNNtnWy0WjXquwMKtNSHgFwz2zG62NmPnRxHQe6o6hsbMW9hg0k8fqUbobmo?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 6,
+      "rank_absolute": 11,
+      "markdown": "\n\n**Fire TV Stick 4K Max**\n\n",
+      "sources": null,
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "上位モデルの4Kストリーミング端末",
+        "category": "product",
+        "markdown": "Fire TV Stick 4K Max",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_products",
+      "rank_group": 1,
+      "rank_absolute": 12,
+      "items": [
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": null,
+        "merchants": null,
+        "id_to_token_map": null,
+        "title": "Fire TV Stick HD",
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "tag": "価格重視におすすめ",
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/static-rsc-4/MfI1YLty_ACAY3VE1MN8Le37ICZL9Ie71spJZUA9aqc-YVFMSsuIWtNF9xiLy2euOO2Z3snTCwQZwjAFlyA4MVk8u_ILjYI5MV_98ohzx7633I9QEz9LFrbeOSnFOcoe6BAs9OYVqYsevOLt3BDeJu27Ld6mwCyxAKh5wrZraKeLubYp5ZHsaftr_8XQx94K?purpose=fullsize"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": null,
+        "merchants": null,
+        "id_to_token_map": null,
+        "title": "Fire TV Stick 4K",
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "tag": null,
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/static-rsc-4/OznIPUnX97zd6DXTqandBKWbl8lXYvjoFmm7DKnJnXBL-k1l14cw59fUG4Q8Y33xY4tDZbFLF5kR2A9Waweq0ebkO2mUvNNSQzq3p9oHKHRKVTndfJz4_iIFpYK7C6Y2qTo67G5M4hbNAKu0EdFbSO3IzLxepizZBrPWTR4DJGUGVp4wtEr6O9QY7ebynsSE?purpose=fullsize"
+        ],
+        "product_ids": null
+       },
+       {
+        "type": "chat_gpt_products_element",
+        "product_id": null,
+        "merchants": null,
+        "id_to_token_map": null,
+        "title": "Fire TV Stick 4K Max",
+        "rating": null,
+        "price": null,
+        "currency": null,
+        "tag": null,
+        "url": null,
+        "domain": null,
+        "images": [
+         "https://images.openai.com/static-rsc-4/aXSG-IVymJ-yD1pEJNrT-aYTA63rVaNugo52agMm9AdfUM8GebzeR58v-Zk9uJyzUmC3hFI7PyG8tRQ3nyqTFyzGtj_vXC8_rr_8DrgBN3gQlPO_aFc0y9okvffTfuPBR29FCNNtnWy0WjXquwMKtNSHgFwz2zG62NmPnRxHQe6o6hsbMW9hg0k8fqUbobmo?purpose=fullsize"
+        ],
+        "product_ids": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 7,
+      "rank_absolute": 13,
+      "markdown": "# 通常約15,293円\n\n動作の快適さや容量、通信性能を重視する人向け。\n\n価格はメーカー発表価格や2026年12月の販売情報を参考にしています。セールや販売店によって変動します。[press.aboutamazon.com](https://press.aboutamazon.com/jp/2026/4/amazon-announces-the-new-fire-tv-stick-hd?utm_source=chatgpt.com)[press.aboutamazon.com](https://press.aboutamazon.com/jp/2026/9/amazon-announces-the-new-fire-tv-stick-4k-and-redesigned-fire-tv-remote-and-fire-tv-remote-plus?utm_source=chatgpt.com)[selectra.jp](https://selectra.jp/streaming/fire-tv-stick?utm_source=chatgpt.com)\n\n## 私ならこう判断します\n\n- テレビが4KでなければHDで十分。\n- 4Kテレビなら4Kモデルを検討。\n- とにかく安く動画を見たいならHDがおすすめ。\n\n**購入前に3つだけ教えてください。**\n\n**① お使いのテレビはどちらですか？**\n\n4Kテレビ\n\n4Kではない普通のテレビ\n\nよく分からない\n\n---\n\n**② 何を見たいですか？**\n\nYouTube\n\nNetflix・Amazonプライム\n\nTVer・見逃し配信\n\nいろいろな動画\n\n---\n\n**③ 一番重視することは？**\n\n操作が簡単で安いもの\n\n動作が速くストレスがないもの\n\n画質がきれいなもの\n\nできるだけ長く使えるもの\n\n[この条件でおすすめを教えて]\n\nこれを教えていただければ、無駄に高い機種を買わずに済むように、どれを買えば後悔しないか具体的におすすめします。",
+      "sources": [
+       {
+        "type": "chat_gpt_source",
+        "title": "Amazon、「新Fire TV Stick HD」を発表",
+        "snippet": null,
+        "domain": "press.aboutamazon.com",
+        "url": "https://press.aboutamazon.com/jp/2026/4/amazon-announces-the-new-fire-tv-stick-hd?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "Press Center",
+        "publication_date": "2026-04-15 00:00:00 +00:00",
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": "Amazon、新「Fire TV Stick 4K」と一新した「Fire TVリモコン」、「Fire TVリモコンPlus」を発表",
+        "snippet": null,
+        "domain": "press.aboutamazon.com",
+        "url": "https://press.aboutamazon.com/jp/2026/9/amazon-announces-the-new-fire-tv-stick-4k-and-redesigned-fire-tv-remote-and-fire-tv-remote-plus?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "Press Center",
+        "publication_date": "2026-09-30 00:00:00 +00:00",
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": "Fire TV Stickの違いを比較〖2026年〗全6機種の選び方とおすすめ",
+        "snippet": null,
+        "domain": "selectra.jp",
+        "url": "https://selectra.jp/streaming/fire-tv-stick?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "セレクトラ",
+        "publication_date": "2026-11-30 00:00:00 +00:00",
+        "markdown": null
+       }
+      ],
+      "brand_entities": null
+     }
+    ]
+   }
+  ],
+  "error": null
+ },
+ "t033": {
+  "text": "テレビ用のストリーミング端末はどこで買うのが一番お得ですか？",
+  "result": [
+   {
+    "keyword": "テレビ用のストリーミング端末はどこで買うのが一番お得ですか？",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=%E3%83%86%E3%83%AC%E3%83%93%E7%94%A8%E3%81%AE%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E7%AB%AF%E6%9C%AB%E3%81%AF%E3%81%A9%E3%81%93%E3%81%A7%E8%B2%B7%E3%81%86%E3%81%AE%E3%81%8C%E4%B8%80%E7%95%AA%E3%81%8A%E5%BE%97%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F",
+    "datetime": "2026-12-07 03:43:27 +00:00",
+    "markdown": "日本で購入するなら、**AmazonのセールでFire TV Stickを買うのが、価格と性能のバランスで最もお得**です。\n\nちょうど今日（2026年12月7日）はAmazonブラックフライデー最終日なので、購入するなら今がおすすめです。\n\n## 今買うならおすすめの3機種\n\n![Amazon Fire TV Stick HD [2026] - JB Hi-Fi](https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize)\n\n(最安・コスパ重視)\n\n**Fire TV Stick HD**\n\n# 3,980円\n\nAmazonセール価格\n\n- Netflix、YouTube、Prime Videoなどに対応\n- フルHD画質\n- 4Kテレビでなくても十分\n\n---\n\n\n\n(私の一押し)\n\n**Fire TV Stick 4K**\n\n# 5,980円\n\nエディオン掲載価格\n\n- 4K・HDR10+対応\n- 4Kテレビを活用できる\n- 価格と性能のバランスが良い\n\n---\n\n\n\n**Fire TV Stick 4K Max**\n\n# 8,980円\n\nAmazon公式サイト掲載価格\n\n- 動作の速さを重視する人向け\n- Wi-Fi 6E対応\n- アプリを快適に使いたい人向け\n\n価格は確認時点の掲載価格で、変動する場合があります。[appllio.com](https://appllio.com/where-to-buy-amazon-fire-tv-stick?utm_source=chatgpt.com)[hikakulog.net](https://hikakulog.net/life/streaming-device/?utm_source=chatgpt.com)[online.nojima.co.jp](https://online.nojima.co.jp/category/10003880/?alignmentSequence=9&discontinuedFlg=1&utm_source=chatgpt.com)\n\n## どこで買うのがお得？\n\n| 販売店 | おすすめポイント |\n|--------|--------|\n| Amazon | セール価格が狙いやすい |\n| 楽天市場 | 楽天ポイント還元 |\n| Yahoo!ショッピング | PayPayポイント還元 |\n| エディオン | 家電量販店の価格比較に便利 |\n| ノジマ | 店舗・ネットの価格比較 |\n\n\n今回のセールではAmazonが有力です。ポイント還元込みなら楽天やYahoo\\!ショッピングも比較するとよいでしょう。\n\n## もう少し教えてください\n\n最もお得な機種を絞り込みたいので、1つ質問です。\n\n**お使いのテレビは4K対応ですか？**\n\n**① テレビの画質**\n\n4K対応テレビ\n\n普通のテレビ（フルHD）\n\nわからない\n\n---\n\n**② 予算**\n\n5,000円以内\n\n10,000円以内\n\n15,000円以内\n\n性能優先・予算上限なし\n\n---\n\n**③ 主に見る動画**\n\nNetflix・YouTube・Amazonプライム\n\nTVer・ABEMA\n\nいろいろな動画配信サービス\n\nスマホの画面をテレビに映したい\n\n[この条件でおすすめを選ぶ]\n\n条件に合わせて、安くて失敗しない購入先まで絞り込みます。",
+    "search_results": [
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://appllio.com/where-to-buy-amazon-fire-tv-stick?utm_source=chatgpt.com",
+      "domain": "appllio.com",
+      "title": "Fire TV Stickは結局どこで買うのが安い？ Amazon・楽天・ドンキなど販売価格を比較 | アプリオ",
+      "description": "FIRE TV STICKは結局どこで買うのが安い？ AMAZON・楽天・ドンキなど販売価格を比較  ファイヤースティックはどこが安い？  * アプリオ編集部  2026-09-24 17:27  Image: Fire TV Stick（ファイヤースティック）はどこで買うのがおすすめ？Amazon・家電量販店・ドン・キホーテ・楽天市場など販売価格を徹底比較  アプリオは独自の観点からサービス・...",
+      "breadcrumb": "appllio.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://hikakulog.net/life/streaming-device/for/s-all/?utm_source=chatgpt.com",
+      "domain": "hikakulog.net",
+      "title": "とにかく安く（フルHDのテレビでも）のストリーミング端末比較｜参考価格の安い順｜ヒカクログ",
+      "description": "ヒカクログ ／ ストリーミング端末（Fire TV Stickなど）比較 ／ とにかく安く  とにかく安く（フルHDのテレビでも）のストリーミング端末をくらべる  とにかく安く（フルHDのテレビでも）の条件で、6社の参考価格を安い順にならべました。いちばん安いのはFire TV Stick HDで、3,980円です（2番目より2,000円安い）。  広告でおすすめを変えない（PRあり）・2026...",
+      "breadcrumb": "hikakulog.net"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://hikakulog.net/life/streaming-device/for/s-4k/?utm_source=chatgpt.com",
+      "domain": "hikakulog.net",
+      "title": "4Kテレビで見る（4K・HDRで高画質）のストリーミング端末比較｜参考価格の安い順｜ヒカクログ",
+      "description": "ヒカクログ ／ ストリーミング端末（Fire TV Stickなど）比較 ／ 4Kテレビで見る  4Kテレビで見る（4K・HDRで高画質）のストリーミング端末をくらべる  4Kテレビで見る（4K・HDRで高画質）の条件で、5社の参考価格を安い順にならべました。いちばん安いのはFire TV Stick 4Kで、5,980円です（2番目より1,000円安い）。  広告でおすすめを変えない（PRあり...",
+      "breadcrumb": "hikakulog.net"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://hikakulog.net/life/streaming-device/?utm_source=chatgpt.com",
+      "domain": "hikakulog.net",
+      "title": "Fire TV Stickどれがいい？ストリーミング端末を今の価格で比較〖ブラックフライデー2026〗｜ヒカクログ",
+      "description": "ストリーミング端末（FIRE TV STICKなど）比較  Fire TVのセール価格と、テレビにつなぐ端末を比較。  Fire TV StickやGoogle TV Streamerを、Amazonの今の価格で比較。4Kテレビ用、速さ重視、スマホから映したい人向けのおすすめもわかります。  Amazonブラックフライデー  * 先行セールは11月27日0時から11月29日23時59分まで（日本...",
+      "breadcrumb": "hikakulog.net"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://kurabe-data.com/streaming-stick/osusume/?utm_source=chatgpt.com",
+      "domain": "kurabe-data.com",
+      "title": "ストリーミング端末のおすすめと選び方｜6商品を価格で比較",
+      "description": "ストリーミング端末のおすすめと選び方  Amazon・Google・Appleのストリーミング端末 6商品を、定期的に記録している楽天市場のいちばん安い価格で比べています。下の6商品は、記録期間の高値からの値下がり幅が大きい順です。  2026年12月6日時点、ストリーミング端末 6商品のうち記録期間の高値からの値下がり幅が最も大きいのはGoogle TV Streamer(4K)（高値比−35...",
+      "breadcrumb": "kurabe-data.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://coresignal.jp/gadget/streaming-guide/?utm_source=chatgpt.com",
+      "domain": "coresignal.jp",
+      "title": "ストリーミングデバイスの選び方｜Fire TV Stick・Google TV Streamer・Apple TV 4Kの4タイプを公式仕様で整理した | CoreSignal",
+      "description": "ストリーミングデバイスの選び方｜FIRE TV STICK・GOOGLE TV STREAMER・APPLE TV 4Kの4タイプを公式仕様で整理した  公開: 2026-10-16  #選び方 #FIRE TV STICK #GOOGLE TV STREAMER #APPLE TV 4K  ストリーミングデバイスは、テレビのHDMI端子に接続して動画配信サービスを視聴するための小型端末である。...",
+      "breadcrumb": "coresignal.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.vodnav.com/tv-setsuzoku/?utm_source=chatgpt.com",
+      "domain": "www.vodnav.com",
+      "title": "動画配信サービスをテレビで見る方法｜テレビのアプリ・Fire TV・Google TV Streamer・Apple TV・HDMI接続の条件（2026年10月） | VODナビ｜動画配信サービスの比較・選び方ガイド",
+      "description": "テレビにつなぐ機器の価格と性能  各社の公式ストアに載っている価格と主な性能は次のとおりです（2026年10月4日に確認。Amazon の価格は Fire TV シリーズの比較表の表示）。  機器  | 価格（税込）  | 画質・規格  | 通信 --- | --- | --- | --- Fire TV Stick HD  | 9,980円  | フルHD（1080p）、HDR10・HDR10...",
+      "breadcrumb": "vodnav.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://online.nojima.co.jp/category/10003880/?alignmentSequence=9&discontinuedFlg=1&utm_source=chatgpt.com",
+      "domain": "online.nojima.co.jp",
+      "title": null,
+      "description": "ストリーミングデバイス 通販  ストリーミングデバイス | 日本最大級のデジタル家電通販「Nojima Online」  ストリーミングデバイス  ストリーミングデバイス 通販 一覧  クロームキャストや Apple TVなどの商品をご紹介しております。 大画面で映像を楽しみたい方に最適な商品を取り扱っております。  * Google Google TV Streamer (4K) GA05662...",
+      "breadcrumb": "nojima.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://online.nojima.co.jp/category/10003880/?alignmentSequence=8&discontinuedFlg=1&utm_source=chatgpt.com",
+      "domain": "online.nojima.co.jp",
+      "title": null,
+      "description": "ストリーミングデバイス 通販  ストリーミングデバイス | 日本最大級のデジタル家電通販「Nojima Online」  ストリーミングデバイス  ストリーミングデバイス 通販 一覧  クロームキャストや Apple TVなどの商品をご紹介しております。 大画面で映像を楽しみたい方に最適な商品を取り扱っております。  * Apple Apple TV 4K MLFF4J-A    49,800円...",
+      "breadcrumb": "nojima.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://mihoudai-erabi.com/tv-douga-haishin-mikata/?utm_source=chatgpt.com",
+      "domain": "mihoudai-erabi.com",
+      "title": "テレビで動画配信サービスを見る方法｜Fire TV Stick・Google TV・Apple TVを比較〖2026年10月〗 | 見放題えらび",
+      "description": "方法1：ストリーミング端末をHDMI端子に挿す  主な配信アプリがそろい、専用リモコンで操作できるので家族のだれでも使えます。公式に確認できた主な端末は次の4つです。  端末  | 価格（税込）  | 最大画質  | 特徴 --- | --- | --- | --- Fire TV Stick 4K Select  | 7,980円（Amazon発表のプレスリリース）  | 4K（HDR10+対応...",
+      "breadcrumb": "mihoudai-erabi.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://yattokun.com/compare/streaming-device/?utm_source=chatgpt.com",
+      "domain": "yattokun.com",
+      "title": "ストリーミング端末のおすすめ｜比較やっとくん",
+      "description": "全製品の比較表  Amazonの価格は表の下に書いた時刻の時点の値で、変わる場合があります（詳しくは）。左の欄で絞り込み、見出しを押すと並べ替え（もう一度押すと逆の順）、見出しをつかんで左右に動かすと列の順を変えられます。右下の丸いボタン（絞り込む・並べ替える）で絞り込み、見出しを押すと並べ替え（もう一度押すと逆の順）。表は指で横に送れます。全製品が同じ値の列（HDR10+）は列の設定から出せま...",
+      "breadcrumb": "yattokun.com"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://www.biccamera.com/bc/category/001/130/085/010/?utm_source=chatgpt.com",
+      "domain": "www.biccamera.com",
+      "title": "ストリーミングデバイス 通販  | ビックカメラ.com〖送料無料 ※一部対象外あり〗",
+      "description": "ストリーミングデバイス  * お買い得セール * お得なキャンペーン  クロームキャストやFire TV、アップルTVなど人気のストリーミングデバイスを品揃え。  11件中1～11件を表示  Amazon　ストリーミングメディアプレイヤー FireTV Stick HD(第2世代) B0DVJ64ZLT  Amazon　ストリーミングメディアプレイヤー FireTV Stick HD(第2世代)...",
+      "breadcrumb": "biccamera.com"
+     }
+    ],
+    "sources": [
+     {
+      "type": "chat_gpt_source",
+      "title": "Fire TV Stickは結局どこで買うのが安い？ Amazon・楽天・ドンキなど販売価格を比較",
+      "snippet": null,
+      "domain": "appllio.com",
+      "url": "https://appllio.com/where-to-buy-amazon-fire-tv-stick?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "アプリオ",
+      "publication_date": "2026-09-24 00:00:00 +00:00",
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "Fire TV Stickどれがいい？ストリーミング端末を今の価格で比較〖ブラックフライデー2026〗｜ヒカクログ",
+      "snippet": null,
+      "domain": "hikakulog.net",
+      "url": "https://hikakulog.net/life/streaming-device/?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "ヒカクログ",
+      "publication_date": "2026-11-28 00:00:00 +00:00",
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": null,
+      "snippet": null,
+      "domain": "online.nojima.co.jp",
+      "url": "https://online.nojima.co.jp/category/10003880/?alignmentSequence=9&discontinuedFlg=1&utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "ノジマオンライン",
+      "publication_date": null,
+      "markdown": null
+     }
+    ],
+    "fan_out_queries": [
+     "日本 テレビ ストリーミング端末 Fire TV Stick 4K Google TV Streamer 4K Apple TV 4K 価格 セール 2026"
+    ],
+    "brand_entities": [
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Amazon",
+      "category": "company",
+      "markdown": "Amazon",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "楽天市場",
+      "category": "company",
+      "markdown": "楽天市場",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "Yahoo!ショッピング",
+      "category": "company",
+      "markdown": "Yahoo!ショッピング",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "エディオン",
+      "category": "company",
+      "markdown": "エディオン",
+      "urls": null
+     },
+     {
+      "type": "chat_gpt_brand_entity",
+      "title": "ノジマ",
+      "category": "company",
+      "markdown": "ノジマ",
+      "urls": null
+     }
+    ],
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_images",
+     "chat_gpt_table"
+    ],
+    "items_count": 9,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "日本で購入するなら、**AmazonのセールでFire TV Stickを買うのが、価格と性能のバランスで最もお得**です。\n\nちょうど今日（2026年12月7日）はAmazonブラックフライデー最終日なので、購入するなら今がおすすめです。\n\n## 今買うならおすすめの3機種\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "markdown": "![Amazon Fire TV Stick HD [2026] - JB Hi-Fi](https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.jbhifi.com.au/products/amazon-fire-tv-stick-hd-2026",
+        "alt": "Amazon Fire TV Stick HD [2026] - JB Hi-Fi",
+        "image_url": "https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize",
+        "markdown": "![Amazon Fire TV Stick HD [2026] - JB Hi-Fi](https://images.openai.com/static-rsc-4/MXaClFUCYPZvsVnoIDOyb21PShkF2TVM2kf5-kpVx6UV6rhdubOgU0jh1-YCtXJxmPfCSB2gRlAg6l5GXD6-UZ6zHXRH8xygenD_0oHZTUbB6QMXzJcs0SkaiPwoQN3gwERxIu9V8vzurvM9xgnVXKJugVqLolTfXXRI5cFZJ_ThpcMoaiXgyj5GnYqmDxHa?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n\n(最安・コスパ重視)\n\n**Fire TV Stick HD**\n\n# 3,980円\n\nAmazonセール価格\n\n- Netflix、YouTube、Prime Videoなどに対応\n- フルHD画質\n- 4Kテレビでなくても十分\n\n---\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 2,
+      "rank_absolute": 4,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\n\n(私の一押し)\n\n**Fire TV Stick 4K**\n\n# 5,980円\n\nエディオン掲載価格\n\n- 4K・HDR10+対応\n- 4Kテレビを活用できる\n- 価格と性能のバランスが良い\n\n---\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 3,
+      "rank_absolute": 6,
+      "markdown": null,
+      "items": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 4,
+      "rank_absolute": 7,
+      "markdown": "\n\n**Fire TV Stick 4K Max**\n\n# 8,980円\n\nAmazon公式サイト掲載価格\n\n- 動作の速さを重視する人向け\n- Wi-Fi 6E対応\n- アプリを快適に使いたい人向け\n\n価格は確認時点の掲載価格で、変動する場合があります。[appllio.com](https://appllio.com/where-to-buy-amazon-fire-tv-stick?utm_source=chatgpt.com)[hikakulog.net](https://hikakulog.net/life/streaming-device/?utm_source=chatgpt.com)[online.nojima.co.jp](https://online.nojima.co.jp/category/10003880/?alignmentSequence=9&discontinuedFlg=1&utm_source=chatgpt.com)\n\n## どこで買うのがお得？\n\n",
+      "sources": [
+       {
+        "type": "chat_gpt_source",
+        "title": "Fire TV Stickは結局どこで買うのが安い？ Amazon・楽天・ドンキなど販売価格を比較",
+        "snippet": null,
+        "domain": "appllio.com",
+        "url": "https://appllio.com/where-to-buy-amazon-fire-tv-stick?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "アプリオ",
+        "publication_date": "2026-09-24 00:00:00 +00:00",
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": "Fire TV Stickどれがいい？ストリーミング端末を今の価格で比較〖ブラックフライデー2026〗｜ヒカクログ",
+        "snippet": null,
+        "domain": "hikakulog.net",
+        "url": "https://hikakulog.net/life/streaming-device/?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "ヒカクログ",
+        "publication_date": "2026-11-28 00:00:00 +00:00",
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": null,
+        "snippet": null,
+        "domain": "online.nojima.co.jp",
+        "url": "https://online.nojima.co.jp/category/10003880/?alignmentSequence=9&discontinuedFlg=1&utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "ノジマオンライン",
+        "publication_date": null,
+        "markdown": null
+       }
+      ],
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_table",
+      "rank_group": 1,
+      "rank_absolute": 8,
+      "text": null,
+      "markdown": "| 販売店 | おすすめポイント |\n|--------|--------|\n| Amazon | セール価格が狙いやすい |\n| 楽天市場 | 楽天ポイント還元 |\n| Yahoo!ショッピング | PayPayポイント還元 |\n| エディオン | 家電量販店の価格比較に便利 |\n| ノジマ | 店舗・ネットの価格比較 |\n\n",
+      "table": {
+       "table_header": [
+        "販売店",
+        "おすすめポイント"
+       ],
+       "table_content": [
+        [
+         "Amazon",
+         "セール価格が狙いやすい"
+        ],
+        [
+         "楽天市場",
+         "楽天ポイント還元"
+        ],
+        [
+         "Yahoo!ショッピング",
+         "PayPayポイント還元"
+        ],
+        [
+         "エディオン",
+         "家電量販店の価格比較に便利"
+        ],
+        [
+         "ノジマ",
+         "店舗・ネットの価格比較"
+        ]
+       ]
+      },
+      "brand_entities": [
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Amazon",
+        "category": "company",
+        "markdown": "Amazon",
+        "urls": null
+       },
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "楽天市場",
+        "category": "company",
+        "markdown": "楽天市場",
+        "urls": null
+       },
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "Yahoo!ショッピング",
+        "category": "company",
+        "markdown": "Yahoo!ショッピング",
+        "urls": null
+       },
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "エディオン",
+        "category": "company",
+        "markdown": "エディオン",
+        "urls": null
+       },
+       {
+        "type": "chat_gpt_brand_entity",
+        "title": "ノジマ",
+        "category": "company",
+        "markdown": "ノジマ",
+        "urls": null
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 5,
+      "rank_absolute": 9,
+      "markdown": "\n今回のセールではAmazonが有力です。ポイント還元込みなら楽天やYahoo\\!ショッピングも比較するとよいでしょう。\n\n## もう少し教えてください\n\n最もお得な機種を絞り込みたいので、1つ質問です。\n\n**お使いのテレビは4K対応ですか？**\n\n**① テレビの画質**\n\n4K対応テレビ\n\n普通のテレビ（フルHD）\n\nわからない\n\n---\n\n**② 予算**\n\n5,000円以内\n\n10,000円以内\n\n15,000円以内\n\n性能優先・予算上限なし\n\n---\n\n**③ 主に見る動画**\n\nNetflix・YouTube・Amazonプライム\n\nTVer・ABEMA\n\nいろいろな動画配信サービス\n\nスマホの画面をテレビに映したい\n\n[この条件でおすすめを選ぶ]\n\n条件に合わせて、安くて失敗しない購入先まで絞り込みます。",
+      "sources": null,
+      "brand_entities": null
+     }
+    ]
+   }
+  ],
+  "error": null
+ },
+ "t038": {
+  "text": "Fire TV Stickのデメリットを教えてください",
+  "result": [
+   {
+    "keyword": "Fire TV Stickのデメリットを教えてください",
+    "location_code": 2392,
+    "language_code": "ja",
+    "model": "gpt-6",
+    "check_url": "https://chatgpt.com/?prompt=Fire%20TV%20Stick%E3%81%AE%E3%83%87%E3%83%A1%E3%83%AA%E3%83%83%E3%83%88%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84",
+    "datetime": "2026-12-07 03:44:20 +00:00",
+    "markdown": "Fire TV Stick（ファイヤーTVスティック）は、テレビのHDMI端子に挿すだけで、Amazon Prime Video、Netflix、YouTube、TVerなどを楽しめる便利な機器ですが、いくつかデメリットもあります。\n\n特に購入前に知っておきたい点を7つ紹介します。\n\n## Fire TV Stickの主なデメリット\n![Amazon Fire TV Stick mit Alexa-Sprachsteuerung (3. Generation, Streaming Mediaplayer Stick) | AMAFIRE03](https://images.openai.com/static-rsc-4/1u6kPPCOoeudbRNtYciayhIvnselFWdYF9u3KbdeNpkdR9xDwHrBoAJ9Fb9pIQB7pXvYKeRl0JC7NV6M6BbA698TzrIvvowyB_oRMDWpmdzwC7RmLXGzCe6fsRg1xH-8zs7FcAL-RW7MMOfyDwpEoTD-a2-BmsZmlRFYQvfDQ_aYvIlbajvUSBYRdUquh5ju?purpose=fullsize)![how to install a fire stick on a samsung smart tv | TVsBook](https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize)![Test Amazon Fire TV Stick HD: Die beste Preis-Leistung am Markt - COMPUTER BILD](https://images.openai.com/static-rsc-4/M_U6iWeRmoIFGnMc7s626owGvm42pqEvzAZ9RkAoqRhsTyKJ4ajk-pAfKkvulViJF5sY8_TbQBJXk9fVvUfR6SR5M3Enwa_ZkZu79RAX7XGXTT1P2ohxYN04b3AjcaVszY8N07v-WotUec-XkJljnoFAKZHmvpckIL5IY2vnl1SQCymd2rphtD5SMG7p-5Yg?purpose=fullsize)![AmazonのFire TV Stick（ファイヤーTV スティック）をテレビに接続する方法 - About Amazon Japan](https://images.openai.com/static-rsc-4/O03-plG3QGZDSVSSB1DxePpncwO1u8gIyjQIEFzLbak1pkI891ohToeHPsp_oF7pQgVOVXb7s7U5_ppbSuW6Jcq5cNTfwTd6FJ4oxIs-2BAZTcriAwMR6XBhv8xDWM0-T8ax7jgEE2gR5qmeXAnxal23E0TEm-QXRZKwBaWK39bJ-eN8IUILLtUEDbYC0o0S?purpose=fullsize)![In prova: Amazon Fire TV Stick 4K 2023 | 01smartlife](https://images.openai.com/static-rsc-4/72PKQp8k9erXsArsiBmM2vKH1MNPxvQb7e6bJmCkU5maCCPUDYuIEqLFR5TgE8oviclBrDJ-2CyTufx-e-6C7UMIMBXE5otOR7RldFqwziUooKeWEthR9OoyY0or4eH_GqzlxiGGZLjU6CjwP9l9-UbsqNTIJnXyndc2DFksHAvJOmQsB7GdeXUU7L4KwzL7?purpose=fullsize)\n\n**1\\. 動作が重くなることがある**\n\n- アプリの起動に時間がかかることがある\n- メニュー画面の操作が遅くなる場合がある\n- 古いモデルや低価格モデルでは特に気になることがある\n\n**2\\. Wi-Fi環境が必要**\n\n- 基本的にインターネット接続が必要\n- Wi-Fiが不安定だと動画が止まることがある\n- 通信速度が遅いと高画質で視聴できない場合がある\n\n**3\\. Amazonのサービスが目立つ**\n\n- ホーム画面にAmazonのおすすめ作品や広告が表示される\n- Prime Videoのコンテンツが目立つ設計になっている\n- シンプルな画面が好みの人には少し煩わしい\n\n**4\\. 動画配信サービスによっては別料金**\n\n- Netflix\n- U-NEXT\n- Disney+\n- DAZN\n\nFire TV Stickを購入しただけで、これらのサービスが無料になるわけではありません。\n\n**5\\. リモコンの操作が面倒な場合がある**\n\n- 文字入力がしにくい\n- 音量や電源操作がテレビとの相性に左右される\n- 小さくて紛失しやすい\n\n**6\\. HDMI端子を1つ使う**\n\nテレビのHDMI端子が少ない場合、ゲーム機やレコーダーとの接続を考える必要があります。\n\n**7\\. 本体の寿命や買い替えがある**\n\n長期間使用すると動作が遅くなったり、OSやアプリの対応状況が変わったりする可能性があります。\n\n## 特に注意したいデメリット\n\n個人的に購入前に確認してほしいのは、次の3点です。\n\n| 注意点 | 重要度 |\n|--------|--------|\n| Wi-Fiがないと基本的に使えない | 高 |\n| アプリや動画サービスの月額料金は別 | 高 |\n| 動作速度やホーム画面の広告が気になる場合がある | 中 |\n\n\nなお、モデルによって性能差があります。例えば、Fire TV Stick 4K Max（第2世代）は16GBのストレージを搭載していますが、HDモデルには1GBメモリのものもあります。[digprjsurvey.amazon.co.jp](https://digprjsurvey.amazon.co.jp/csad/help/node/G201640900?utm_source=chatgpt.com)[digprjsurvey.amazon.co.jp](https://digprjsurvey.amazon.co.jp/csad/help/node/201640900?utm_source=chatgpt.com)\n\n## 結局、買わない方がいい？\n\n次のような人にはおすすめしにくいです。\n\n- テレビの操作をできるだけシンプルにしたい\n- Wi-Fi環境がない\n- Amazonのおすすめ表示や広告が苦手\n- すでにテレビのネット動画機能で満足している\n\n反対に、古いテレビでYouTubeやNetflixなどを見たい人には便利です。\n\n**少し教えてください。**\n\nFire TV Stickを購入しようと考えている目的は、どちらに近いですか？\n\n1. 古いテレビでYouTubeやNetflixを見たい\n2. 今あるテレビの動画機能をもっと便利にしたい\n3. 地上波以外の番組や映画を楽しみたい\n\n目的によっては、Fire TV Stick以外の選択肢もあります。",
+    "search_results": [
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/G201640900",
+      "domain": "digprjsurvey.amazon.co.jp",
+      "title": "Amazon Fire TVとFire TV Stickの見分け方",
+      "description": null,
+      "breadcrumb": "digprjsurvey.amazon.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/201640900",
+      "domain": "digprjsurvey.amazon.co.jp",
+      "title": "Amazon Fire TVとFire TV Stickの見分け方",
+      "description": null,
+      "breadcrumb": "digprjsurvey.amazon.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/GHH5TUHA7677G4HJ",
+      "domain": "digprjsurvey.amazon.co.jp",
+      "title": "Fire TVヘルプ",
+      "description": null,
+      "breadcrumb": "digprjsurvey.amazon.co.jp"
+     },
+     {
+      "type": "chatgpt_search_result",
+      "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/TgwkVHEoltMSAK5iLj",
+      "domain": "digprjsurvey.amazon.co.jp",
+      "title": "Fire TV Stick 4K の安全とコンプライアンスに関する情報",
+      "description": null,
+      "breadcrumb": "digprjsurvey.amazon.co.jp"
+     }
+    ],
+    "sources": [
+     {
+      "type": "chat_gpt_source",
+      "title": "Amazon Fire TVとFire TV Stickの見分け方",
+      "snippet": null,
+      "domain": "digprjsurvey.amazon.co.jp",
+      "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/G201640900?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "Amazon Dig Prj Survey",
+      "publication_date": null,
+      "markdown": null
+     },
+     {
+      "type": "chat_gpt_source",
+      "title": "Amazon Fire TVとFire TV Stickの見分け方",
+      "snippet": null,
+      "domain": "digprjsurvey.amazon.co.jp",
+      "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/201640900?utm_source=chatgpt.com",
+      "thumbnail": null,
+      "source_name": "Amazon Dig Prj Survey",
+      "publication_date": null,
+      "markdown": null
+     }
+    ],
+    "fan_out_queries": [
+     "Amazon Fire TV Stick デメリット 動作 広告 Wi-Fi 公式 仕様 日本"
+    ],
+    "brand_entities": null,
+    "se_results_count": 0,
+    "item_types": [
+     "chat_gpt_text",
+     "chat_gpt_images",
+     "chat_gpt_table"
+    ],
+    "items_count": 5,
+    "items": [
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 1,
+      "rank_absolute": 1,
+      "markdown": "Fire TV Stick（ファイヤーTVスティック）は、テレビのHDMI端子に挿すだけで、Amazon Prime Video、Netflix、YouTube、TVerなどを楽しめる便利な機器ですが、いくつかデメリットもあります。\n\n特に購入前に知っておきたい点を7つ紹介します。\n\n## Fire TV Stickの主なデメリット\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_images",
+      "rank_group": 1,
+      "rank_absolute": 2,
+      "markdown": "![Amazon Fire TV Stick mit Alexa-Sprachsteuerung (3. Generation, Streaming Mediaplayer Stick) | AMAFIRE03](https://images.openai.com/static-rsc-4/1u6kPPCOoeudbRNtYciayhIvnselFWdYF9u3KbdeNpkdR9xDwHrBoAJ9Fb9pIQB7pXvYKeRl0JC7NV6M6BbA698TzrIvvowyB_oRMDWpmdzwC7RmLXGzCe6fsRg1xH-8zs7FcAL-RW7MMOfyDwpEoTD-a2-BmsZmlRFYQvfDQ_aYvIlbajvUSBYRdUquh5ju?purpose=fullsize)![how to install a fire stick on a samsung smart tv | TVsBook](https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize)![Test Amazon Fire TV Stick HD: Die beste Preis-Leistung am Markt - COMPUTER BILD](https://images.openai.com/static-rsc-4/M_U6iWeRmoIFGnMc7s626owGvm42pqEvzAZ9RkAoqRhsTyKJ4ajk-pAfKkvulViJF5sY8_TbQBJXk9fVvUfR6SR5M3Enwa_ZkZu79RAX7XGXTT1P2ohxYN04b3AjcaVszY8N07v-WotUec-XkJljnoFAKZHmvpckIL5IY2vnl1SQCymd2rphtD5SMG7p-5Yg?purpose=fullsize)![AmazonのFire TV Stick（ファイヤーTV スティック）をテレビに接続する方法 - About Amazon Japan](https://images.openai.com/static-rsc-4/O03-plG3QGZDSVSSB1DxePpncwO1u8gIyjQIEFzLbak1pkI891ohToeHPsp_oF7pQgVOVXb7s7U5_ppbSuW6Jcq5cNTfwTd6FJ4oxIs-2BAZTcriAwMR6XBhv8xDWM0-T8ax7jgEE2gR5qmeXAnxal23E0TEm-QXRZKwBaWK39bJ-eN8IUILLtUEDbYC0o0S?purpose=fullsize)![In prova: Amazon Fire TV Stick 4K 2023 | 01smartlife](https://images.openai.com/static-rsc-4/72PKQp8k9erXsArsiBmM2vKH1MNPxvQb7e6bJmCkU5maCCPUDYuIEqLFR5TgE8oviclBrDJ-2CyTufx-e-6C7UMIMBXE5otOR7RldFqwziUooKeWEthR9OoyY0or4eH_GqzlxiGGZLjU6CjwP9l9-UbsqNTIJnXyndc2DFksHAvJOmQsB7GdeXUU7L4KwzL7?purpose=fullsize)",
+      "items": [
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.satking.de/amazon-fire-tv-stick-mit-alexa-sprachsteuerung-3.-generation-streaming-mediaplayer-stick",
+        "alt": "Amazon Fire TV Stick mit Alexa-Sprachsteuerung (3. Generation, Streaming Mediaplayer Stick) | AMAFIRE03",
+        "image_url": "https://images.openai.com/static-rsc-4/1u6kPPCOoeudbRNtYciayhIvnselFWdYF9u3KbdeNpkdR9xDwHrBoAJ9Fb9pIQB7pXvYKeRl0JC7NV6M6BbA698TzrIvvowyB_oRMDWpmdzwC7RmLXGzCe6fsRg1xH-8zs7FcAL-RW7MMOfyDwpEoTD-a2-BmsZmlRFYQvfDQ_aYvIlbajvUSBYRdUquh5ju?purpose=fullsize",
+        "markdown": "![Amazon Fire TV Stick mit Alexa-Sprachsteuerung (3. Generation, Streaming Mediaplayer Stick) | AMAFIRE03](https://images.openai.com/static-rsc-4/1u6kPPCOoeudbRNtYciayhIvnselFWdYF9u3KbdeNpkdR9xDwHrBoAJ9Fb9pIQB7pXvYKeRl0JC7NV6M6BbA698TzrIvvowyB_oRMDWpmdzwC7RmLXGzCe6fsRg1xH-8zs7FcAL-RW7MMOfyDwpEoTD-a2-BmsZmlRFYQvfDQ_aYvIlbajvUSBYRdUquh5ju?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.tvsbook.com/threads/how-to-install-a-fire-stick-on-a-samsung-smart-tv.5040/",
+        "alt": "how to install a fire stick on a samsung smart tv | TVsBook",
+        "image_url": "https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize",
+        "markdown": "![how to install a fire stick on a samsung smart tv | TVsBook](https://images.openai.com/static-rsc-4/MxbTHABd4PXFoaU7ULV7VtgS_-NfWnZYbf0nOnrQptP9dm807Joux_xwf-sAQlu01pyTAd8o_NHRP5dbKYW3eMKma1Bw-65ukRg9VKrjI9LJqdqi9pw7SYGdVnInxji6YJeOjhcslU10eW2G7rJ8QT9R9QWgYc1FYuCyrPvQ3ZHlceXmn7d1uyJRIG9OvHSU?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.computerbild.de/artikel/avf-Tests-Fernseher-amazon-fire-tv-bild-primeday-39773849.html",
+        "alt": "Test Amazon Fire TV Stick HD: Die beste Preis-Leistung am Markt - COMPUTER BILD",
+        "image_url": "https://images.openai.com/static-rsc-4/M_U6iWeRmoIFGnMc7s626owGvm42pqEvzAZ9RkAoqRhsTyKJ4ajk-pAfKkvulViJF5sY8_TbQBJXk9fVvUfR6SR5M3Enwa_ZkZu79RAX7XGXTT1P2ohxYN04b3AjcaVszY8N07v-WotUec-XkJljnoFAKZHmvpckIL5IY2vnl1SQCymd2rphtD5SMG7p-5Yg?purpose=fullsize",
+        "markdown": "![Test Amazon Fire TV Stick HD: Die beste Preis-Leistung am Markt - COMPUTER BILD](https://images.openai.com/static-rsc-4/M_U6iWeRmoIFGnMc7s626owGvm42pqEvzAZ9RkAoqRhsTyKJ4ajk-pAfKkvulViJF5sY8_TbQBJXk9fVvUfR6SR5M3Enwa_ZkZu79RAX7XGXTT1P2ohxYN04b3AjcaVszY8N07v-WotUec-XkJljnoFAKZHmvpckIL5IY2vnl1SQCymd2rphtD5SMG7p-5Yg?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.aboutamazon.jp/news/devices/how-to-connect-a-fire-tv-stick-to-your-tv",
+        "alt": "AmazonのFire TV Stick（ファイヤーTV スティック）をテレビに接続する方法 - About Amazon Japan",
+        "image_url": "https://images.openai.com/static-rsc-4/O03-plG3QGZDSVSSB1DxePpncwO1u8gIyjQIEFzLbak1pkI891ohToeHPsp_oF7pQgVOVXb7s7U5_ppbSuW6Jcq5cNTfwTd6FJ4oxIs-2BAZTcriAwMR6XBhv8xDWM0-T8ax7jgEE2gR5qmeXAnxal23E0TEm-QXRZKwBaWK39bJ-eN8IUILLtUEDbYC0o0S?purpose=fullsize",
+        "markdown": "![AmazonのFire TV Stick（ファイヤーTV スティック）をテレビに接続する方法 - About Amazon Japan](https://images.openai.com/static-rsc-4/O03-plG3QGZDSVSSB1DxePpncwO1u8gIyjQIEFzLbak1pkI891ohToeHPsp_oF7pQgVOVXb7s7U5_ppbSuW6Jcq5cNTfwTd6FJ4oxIs-2BAZTcriAwMR6XBhv8xDWM0-T8ax7jgEE2gR5qmeXAnxal23E0TEm-QXRZKwBaWK39bJ-eN8IUILLtUEDbYC0o0S?purpose=fullsize)"
+       },
+       {
+        "type": "chat_gpt_images_element",
+        "url": "https://www.01smartlife.it/in-prova-amazon-fire-tv-stick-4k-2023/",
+        "alt": "In prova: Amazon Fire TV Stick 4K 2023 | 01smartlife",
+        "image_url": "https://images.openai.com/static-rsc-4/72PKQp8k9erXsArsiBmM2vKH1MNPxvQb7e6bJmCkU5maCCPUDYuIEqLFR5TgE8oviclBrDJ-2CyTufx-e-6C7UMIMBXE5otOR7RldFqwziUooKeWEthR9OoyY0or4eH_GqzlxiGGZLjU6CjwP9l9-UbsqNTIJnXyndc2DFksHAvJOmQsB7GdeXUU7L4KwzL7?purpose=fullsize",
+        "markdown": "![In prova: Amazon Fire TV Stick 4K 2023 | 01smartlife](https://images.openai.com/static-rsc-4/72PKQp8k9erXsArsiBmM2vKH1MNPxvQb7e6bJmCkU5maCCPUDYuIEqLFR5TgE8oviclBrDJ-2CyTufx-e-6C7UMIMBXE5otOR7RldFqwziUooKeWEthR9OoyY0or4eH_GqzlxiGGZLjU6CjwP9l9-UbsqNTIJnXyndc2DFksHAvJOmQsB7GdeXUU7L4KwzL7?purpose=fullsize)"
+       }
+      ]
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 2,
+      "rank_absolute": 3,
+      "markdown": "\n\n**1\\. 動作が重くなることがある**\n\n- アプリの起動に時間がかかることがある\n- メニュー画面の操作が遅くなる場合がある\n- 古いモデルや低価格モデルでは特に気になることがある\n\n**2\\. Wi-Fi環境が必要**\n\n- 基本的にインターネット接続が必要\n- Wi-Fiが不安定だと動画が止まることがある\n- 通信速度が遅いと高画質で視聴できない場合がある\n\n**3\\. Amazonのサービスが目立つ**\n\n- ホーム画面にAmazonのおすすめ作品や広告が表示される\n- Prime Videoのコンテンツが目立つ設計になっている\n- シンプルな画面が好みの人には少し煩わしい\n\n**4\\. 動画配信サービスによっては別料金**\n\n- Netflix\n- U-NEXT\n- Disney+\n- DAZN\n\nFire TV Stickを購入しただけで、これらのサービスが無料になるわけではありません。\n\n**5\\. リモコンの操作が面倒な場合がある**\n\n- 文字入力がしにくい\n- 音量や電源操作がテレビとの相性に左右される\n- 小さくて紛失しやすい\n\n**6\\. HDMI端子を1つ使う**\n\nテレビのHDMI端子が少ない場合、ゲーム機やレコーダーとの接続を考える必要があります。\n\n**7\\. 本体の寿命や買い替えがある**\n\n長期間使用すると動作が遅くなったり、OSやアプリの対応状況が変わったりする可能性があります。\n\n## 特に注意したいデメリット\n\n個人的に購入前に確認してほしいのは、次の3点です。\n\n",
+      "sources": null,
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_table",
+      "rank_group": 1,
+      "rank_absolute": 4,
+      "text": null,
+      "markdown": "| 注意点 | 重要度 |\n|--------|--------|\n| Wi-Fiがないと基本的に使えない | 高 |\n| アプリや動画サービスの月額料金は別 | 高 |\n| 動作速度やホーム画面の広告が気になる場合がある | 中 |\n\n",
+      "table": {
+       "table_header": [
+        "注意点",
+        "重要度"
+       ],
+       "table_content": [
+        [
+         "Wi-Fiがないと基本的に使えない",
+         "高"
+        ],
+        [
+         "アプリや動画サービスの月額料金は別",
+         "高"
+        ],
+        [
+         "動作速度やホーム画面の広告が気になる場合がある",
+         "中"
+        ]
+       ]
+      },
+      "brand_entities": null
+     },
+     {
+      "type": "chat_gpt_text",
+      "rank_group": 3,
+      "rank_absolute": 5,
+      "markdown": "\nなお、モデルによって性能差があります。例えば、Fire TV Stick 4K Max（第2世代）は16GBのストレージを搭載していますが、HDモデルには1GBメモリのものもあります。[digprjsurvey.amazon.co.jp](https://digprjsurvey.amazon.co.jp/csad/help/node/G201640900?utm_source=chatgpt.com)[digprjsurvey.amazon.co.jp](https://digprjsurvey.amazon.co.jp/csad/help/node/201640900?utm_source=chatgpt.com)\n\n## 結局、買わない方がいい？\n\n次のような人にはおすすめしにくいです。\n\n- テレビの操作をできるだけシンプルにしたい\n- Wi-Fi環境がない\n- Amazonのおすすめ表示や広告が苦手\n- すでにテレビのネット動画機能で満足している\n\n反対に、古いテレビでYouTubeやNetflixなどを見たい人には便利です。\n\n**少し教えてください。**\n\nFire TV Stickを購入しようと考えている目的は、どちらに近いですか？\n\n1. 古いテレビでYouTubeやNetflixを見たい\n2. 今あるテレビの動画機能をもっと便利にしたい\n3. 地上波以外の番組や映画を楽しみたい\n\n目的によっては、Fire TV Stick以外の選択肢もあります。",
+      "sources": [
+       {
+        "type": "chat_gpt_source",
+        "title": "Amazon Fire TVとFire TV Stickの見分け方",
+        "snippet": null,
+        "domain": "digprjsurvey.amazon.co.jp",
+        "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/G201640900?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "Amazon Dig Prj Survey",
+        "publication_date": null,
+        "markdown": null
+       },
+       {
+        "type": "chat_gpt_source",
+        "title": "Amazon Fire TVとFire TV Stickの見分け方",
+        "snippet": null,
+        "domain": "digprjsurvey.amazon.co.jp",
+        "url": "https://digprjsurvey.amazon.co.jp/csad/help/node/201640900?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "Amazon Dig Prj Survey",
+        "publication_date": null,
+        "markdown": null
+       }
+      ],
+      "brand_entities": null
+     }
+    ]
+   }
+  ],
+  "error": null
+ }
+}
